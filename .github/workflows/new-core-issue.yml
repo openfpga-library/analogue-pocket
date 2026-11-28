@@ -73,11 +73,11 @@ jobs:
 
       - name: Update Sources
         uses: actions/github-script@v9
-        id: update-sources
         env:
           TEMPLATE_PATH: ".github/ISSUE_TEMPLATE/new-core.yml"
           SOURCES_PATH: "_data/sources.yml"
         with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           result-encoding: json
           script: |
             const script = require('./.github/workflows/auto_core_adder/index.js')
