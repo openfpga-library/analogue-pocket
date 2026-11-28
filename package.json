@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@github/issue-parser": "^2.0.0",
     "eslint": "^10.15.0",
     "eslint-plugin-yml": "^3.10.0",
     "js-yaml": "^5.5.0"
