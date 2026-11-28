@@ -54,8 +54,8 @@ module.exports = ({ github, context, core }) => {
       issue_number: context.issue.number,
       owner: context.repo.owner,
       repo: context.repo.repo,
-      body: `[!NOTE]
-Thank you for your submission! Looks like the core is already being tracked.`
+      body: `> [!NOTE]
+> Thank you for your submission! Looks like the core is already being tracked.`
     });
 
     return { exists: true };
