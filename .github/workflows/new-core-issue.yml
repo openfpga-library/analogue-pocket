@@ -100,6 +100,7 @@ jobs:
           body: |
             > [!NOTE]
             > Triggered by [${{github.workflow}}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) workflow.
+            
             Closes \#${{ github.event.issue.number }}
           committer: openfpga-library-updater[bot] <132828803+openfpga-library-updater[bot]@users.noreply.github.com>
           token: ${{ steps.app-token.outputs.token }}
