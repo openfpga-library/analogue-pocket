@@ -74,6 +74,9 @@ jobs:
       - name: Update Sources
         uses: actions/github-script@v9
         id: update-sources
+        env:
+          TEMPLATE_PATH: ".github/ISSUE_TEMPLATE/new-core.yml"
+          SOURCES_PATH: "_data/sources.yml"
         with:
           result-encoding: json
           script: |
@@ -94,7 +97,7 @@ jobs:
         with:
           branch: create-pull-request/patch-${{github.event.issue.number}}
           title: AUTOMATED PR FOR - ${{ github.event.issue.title }}
-          body: |            
+          body: |
             > [!NOTE]
             > Triggered by [${{github.workflow}}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) workflow.
             Closes \#${{ github.event.issue.number }}
