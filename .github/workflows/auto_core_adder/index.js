@@ -3,14 +3,12 @@ module.exports = ({ github, context, core }) => {
   const yaml = require("js-yaml");
   const fs = require("fs");
 
-  const sourcesPath = process.env.SOURCES_PATH;
-  
   const issue = context.payload.issue.body;
   const templatePath = process.env.TEMPLATE_PATH;
 
   let template;
   if (templatePath) {
-    template = fs.readFileSync(sourcesPath, "utf8")
+    template = fs.readFileSync(templatePath, "utf8")
   }
 
   const result = issueParser.parseIssue(issue, template);
@@ -18,6 +16,7 @@ module.exports = ({ github, context, core }) => {
   const filter = result["asset-filter"];
   const path = result["content-path"];
 
+  const sourcesPath = process.env.SOURCES_PATH;
   const sources = yaml.load(
     fs.readFileSync(sourcesPath, "utf8")
   );
@@ -41,7 +40,6 @@ module.exports = ({ github, context, core }) => {
       yaml.dump(sources, { noRefs: true })
     );
 
-    core.setOutput("close-issue", false);
     return { exists: false };
   }
 
@@ -56,10 +54,10 @@ module.exports = ({ github, context, core }) => {
       issue_number: context.issue.number,
       owner: context.repo.owner,
       repo: context.repo.repo,
-      body: "Thank you for your submission! Looks like the core is already being tracked."
+      body: `[!NOTE]
+Thank you for your submission! Looks like the core is already being tracked.`
     });
 
-    core.setOutput("close-issue", true);
     return { exists: true };
   }
 
@@ -70,6 +68,5 @@ module.exports = ({ github, context, core }) => {
     yaml.dump(sources, { noRefs: true })
   );
 
-  core.setOutput("close-issue", false);
   return { exists: false };
 };
