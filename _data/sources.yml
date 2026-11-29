@@ -471,3 +471,4 @@
     - groucho\.NES_\d.*\.zip
 - repository: buyukcaglar/pocketlotus2
 - repository: syltendo/openfpga-gradius
+- repository: gm0rk/arcade-atari-g1_pocket
