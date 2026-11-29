@@ -1,0 +1,58 @@
+--- !ruby/object:Inventory::Core
+id: Gm0rk.AtariG1_PitFight
+repository: !ruby/object:GitHub::Repository
+  name: arcade-atari-g1_pocket
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: Gm0rk
+  html_url: https://github.com/Gm0rk/arcade-atari-g1_pocket
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-11-29 17:35:57.000000000 Z
+  download_url: https://github.com/Gm0rk/arcade-atari-g1_pocket/releases/download/AtariG1_PitFight_0.3.1/Gm0rk_AtariG1_PitFight_0.3.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - atari_g1
+      shortname: AtariG1_PitFight
+      description: Pit-Fighter on the Atari G1 arcade hardware
+      author: Gm0rk
+      url: https://github.com/Gm0rk/arcade-atari-g1_pocket
+      version: 0.3.1
+      date_release: '2026-11-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |-
+    Atari G1
+
+    Atari Games' G1 arcade board (1990). A port of the Arcade-Atari-G1 MiSTer core by Gm0rk.
+  requires_license: false
+funding:

@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Pit-Fighter
+manufacturer: Atari Games
+year: 1990
