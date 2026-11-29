@@ -470,3 +470,4 @@
   assets:
     - groucho\.NES_\d.*\.zip
 - repository: buyukcaglar/pocketlotus2
+- repository: syltendo/openfpga-gradius
