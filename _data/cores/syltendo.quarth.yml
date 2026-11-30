@@ -1,0 +1,145 @@
+--- !ruby/object:Inventory::Core
+id: syltendo.quarth
+repository: !ruby/object:GitHub::Repository
+  name: openfpga-quarth
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: syltendo
+  html_url: https://github.com/syltendo/openfpga-quarth
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-11-30 17:45:13.000000000 Z
+  download_url: https://github.com/syltendo/openfpga-quarth/releases/download/v0.1.0-beta/quarth-pocket-v0.1.0-beta.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - quarth
+      shortname: quarth
+      description: Block Hole / Quarth for the Analogue Pocket — Konami GX973 arcade
+        hardware (1989), a Pocket port of decoryah's MiSTer core (video/CPU chips
+        and jtframe framework by Jotego). Beta.
+      author: syltendo
+      url: https://patreon.com/jotego
+      version: 0.1.0
+      date_release: '2026-11-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: NVRAM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CRT config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-30 17:53:03.000000000 Z
+  download_url: https://github.com/syltendo/openfpga-quarth/releases/download/v0.1.1/quarth-pocket-v0.1.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - quarth
+      shortname: quarth
+      description: Block Hole / Quarth for the Analogue Pocket — Konami GX973 arcade
+        hardware (1989), a Pocket port of decoryah's MiSTer core (video/CPU chips
+        and jtframe framework by Jotego). Beta.
+      author: syltendo
+      url: https://patreon.com/jotego
+      version: 0.1.1
+      date_release: '2026-11-30'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: NVRAM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CRT config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+funding:
