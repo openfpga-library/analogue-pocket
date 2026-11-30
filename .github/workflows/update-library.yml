@@ -1,6 +1,11 @@
 name: Update openFPGA Library
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - _data/sources.yml
   schedule:
     # Run every 30 minutes
     - cron: '23,53 * * * *'
