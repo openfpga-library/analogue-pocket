@@ -1,7 +1,7 @@
 ---
 layout: post
 author: bertrandom
-title: bertrandom.Traders - 0.1.0
+title: bertrandom.Traders - 0.1.2
 date: 2026-12-01
 categories: [Computer, Traders]
 tags: [bertrandom.Traders]
