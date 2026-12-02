@@ -1,0 +1,68 @@
+--- !ruby/object:Inventory::Core
+id: Gm0rk.AtariG42
+repository: !ruby/object:GitHub::Repository
+  name: arcade-atari-g42_pocket
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: Gm0rk
+  html_url: https://github.com/Gm0rk/arcade-atari-g42_pocket
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-02 03:39:13.000000000 Z
+  download_url: https://github.com/Gm0rk/arcade-atari-g42_pocket/releases/download/AtariG42_1.0.5/Gm0rk_AtariG42_1.0.5.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - atari_g42
+      shortname: AtariG42
+      description: Guardians of the 'Hood and Danger Express
+      author: Gm0rk
+      url: https://github.com/Gm0rk/arcade-atari-g42_pocket
+      version: 1.0.5
+      date_release: '2026-12-01'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: EEPROM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Atari G42
+
+    Arcade hardware by Atari Games, 1991-1992: A port of Gm0rk's Arcade-Atari-G42 MiSTer core.
+  requires_license: false
+funding:
