@@ -421,4 +421,90 @@ releases:
   updaters:
   info:
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-02 00:14:43.000000000 Z
+  download_url: https://github.com/Newsdee/openfpga-apple2e/releases/download/0.4.9/Apple2e_Pocket_0.4.9.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - apple2e
+      shortname: Apple2e
+      description: 'Apple IIe (native 560x192 streaming raster, no frame buffer; WOZ
+        floppy drive via Pocket SDRAM, on-screen keyboard; NTSC color; APF sync contract
+        fix; merged Color Preset option; diagnostics hidden while keyboard is open;
+        joy2key gamepad-to-keystroke presets or .a2k profiles (per-slot Custom option,
+        off.a2k off-profile); docked USB HID keyboard, Player-3 slot; savestate save/load;
+        Mockingboard card (slot 4); synthesized floppy drive sound; Sound Mix menu
+        preset (8 mixes: Mockingboard/floppy/beeper volumes + HDV seek sound); raw
+        .dsk/.po floppy import (on-the-fly WOZ conversion); command-overlay Game page
+        (.a2o profiles: 3x3 key grid, labels, two-key command sequences)'
+      author: Newsdee
+      url: https://github.com/Newsdee
+      version: 0.4.9
+      date_release: '2026-12-01'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.0'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: woz
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: disk
+      extensions:
+      - woz
+    - !ruby/object:Analogue::Data::DataSlot
+      name: dsk, do, po
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - dsk
+      - do
+      - po
+    - !ruby/object:Analogue::Data::DataSlot
+      name: hard disk
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hdv
+    - !ruby/object:Analogue::Data::DataSlot
+      name: joy2key profile
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a2k
+    - !ruby/object:Analogue::Data::DataSlot
+      name: overlay profile
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a2o
+  updaters:
+  info:
+  requires_license: false
 funding:
