@@ -479,3 +479,4 @@
   assets:
     - groucho\.GBC_\d.*\.zip
     - groucho\.GB_\d.*\.zip
+- repository: m4chanic/pocketvgm
