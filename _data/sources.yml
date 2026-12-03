@@ -475,3 +475,6 @@
 - repository: syltendo/openfpga-quarth
 - repository: gm0rk/arcade-atari-g42_pocket
 - repository: bertrandom/traders-pocket
+- repository: grouchoglasses42/openfpga-gbc
+  assets:
+    - groucho\.GBC_\d.*\.zip
