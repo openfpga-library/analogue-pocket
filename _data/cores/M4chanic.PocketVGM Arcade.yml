@@ -1,0 +1,9 @@
+--- !ruby/object:Inventory::Core
+id: M4chanic.PocketVGM Arcade
+repository: !ruby/object:GitHub::Repository
+  name: pocketvgm
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: M4chanic
+  html_url: https://github.com/M4chanic/pocketvgm
+releases: []
+funding:

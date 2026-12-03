@@ -1,0 +1,2942 @@
+--- !ruby/object:Inventory::Core
+id: M4chanic.PocketVGMArcade
+repository: !ruby/object:GitHub::Repository
+  name: pocketvgm
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: M4chanic
+  html_url: https://github.com/M4chanic/pocketvgm
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-07-26 23:05:14.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.0/pocketvgm-v0.2.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.0
+      date_release: '2026-07-27'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Sega
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - gym
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Nintendo
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - nsf
+      - gbs
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Computer
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mid
+      - sid
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-07-28 06:03:57.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.1/pocketvgm-v0.2.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.1
+      date_release: '2026-07-28'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-07-28 17:43:26.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.2/pocketvgm-v0.2.2.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.2
+      date_release: '2026-07-28'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-07-28 19:46:32.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.3/pocketvgm-v0.2.3.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.3
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-07-29 07:34:14.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.4/pocketvgm-v0.2.4.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.4
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-07-29 17:22:11.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.5/pocketvgm-v0.2.5.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.5
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-07-30 21:06:32.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.6/pocketvgm-v0.2.6.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.6
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-08-01 17:00:21.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.7/pocketvgm-v0.2.7.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.7
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-08-02 13:29:43.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.8/pocketvgm-v0.2.8.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.8
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-08-02 15:40:51.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.9/pocketvgm-v0.2.9.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.9
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-09-03 20:53:10.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.10/pocketvgm-v0.2.10.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.10
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-09-05 15:29:30.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.11/pocketvgm-v0.2.11.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.11
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-09-06 16:11:33.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.12/pocketvgm-v0.2.12.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.12
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-10-20 19:35:27.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.13/pocketvgm-v0.2.13.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.13
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-10-22 17:08:53.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.14/pocketvgm-v0.2.14.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.14
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-10-22 18:03:12.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.15/pocketvgm-v0.2.15.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.15
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-10-23 09:02:23.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.16/pocketvgm-v0.2.16.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.16
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-10-23 09:46:17.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.17/pocketvgm-v0.2.17.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.17
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-01 00:56:01.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.18/pocketvgm-v0.2.18.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.18
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-01 10:59:45.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.19/pocketvgm-v0.2.19.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.19
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-03 09:42:06.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.20/pocketvgm-v0.2.20.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.20
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-03 10:49:20.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.21/pocketvgm-v0.2.21.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.21
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-03 11:51:51.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.22/pocketvgm-v0.2.22.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.22
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-03 12:31:33.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.23/pocketvgm-v0.2.23.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.23
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-03 13:08:27.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.24/pocketvgm-v0.2.24.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.24
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-03 18:07:16.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.25/pocketvgm-v0.2.25.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.25
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-04 11:23:54.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.26/pocketvgm-v0.2.26.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.26
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-04 12:11:19.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.27/pocketvgm-v0.2.27.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.27
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-04 13:13:50.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.28/pocketvgm-v0.2.28.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.28
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-04 22:54:21.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.29/pocketvgm-v0.2.29.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.29
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-27 17:05:19.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.30/pocketvgm-v0.2.30.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.30
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-27 22:58:36.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.31/pocketvgm-v0.2.31.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.31
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-27 23:53:14.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.32/pocketvgm-v0.2.32.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.32
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-28 17:09:45.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.33/pocketvgm-v0.2.33.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.33
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-28 17:57:45.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.34/pocketvgm-v0.2.34.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.34
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-28 23:31:10.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.35/pocketvgm-v0.2.35.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.35
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-29 09:49:36.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.36/pocketvgm-v0.2.36.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.36
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-29 10:50:56.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.37/pocketvgm-v0.2.37.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.37
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-11-29 11:37:10.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.38/pocketvgm-v0.2.38.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.38
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-02 00:17:19.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.39/pocketvgm-v0.2.39.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.39
+      date_release: '2026-07-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-02 20:59:29.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.40/pocketvgm-v0.2.40.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMArcade
+      description: Chiptune jukebox, arcade chips. Companion to PocketVGM
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.40
+      date_release: '2026-12-02'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - m3u
+  updaters:
+  info: |
+    PocketVGM Arcade
+
+    Companion core to PocketVGM, carrying the chips that do not fit alongside
+    the console set: YM2151, SegaPCM, MSM6258, OKIM6295 and K053260. Between
+    them they cover Sharp X68000, Sega arcade boards such as OutRun, and
+    Konami arcade.
+
+    Music lives in the same place as for PocketVGM, Assets/pocketvgm/common,
+    and the two cores share it. Load a .vgm or .vgz from any of the menu
+    entries; the file itself says which chips it needs.
+
+    A file written for the console chips will be silent here, and the reverse
+    is also true. Which core a recording needs is not shown anywhere yet.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+funding:
