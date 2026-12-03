@@ -478,3 +478,4 @@
 - repository: grouchoglasses42/openfpga-gbc
   assets:
     - groucho\.GBC_\d.*\.zip
+    - groucho\.GB_\d.*\.zip
