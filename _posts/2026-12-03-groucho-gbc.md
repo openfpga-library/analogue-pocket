@@ -1,7 +1,7 @@
 ---
 layout: post
 author: groucho
-title: groucho.GBC - 1.6.1
+title: groucho.GBC - 1.6.2
 date: 2026-12-03
 categories: [Handheld, Game Boy Color]
 tags: [groucho.GBC]
