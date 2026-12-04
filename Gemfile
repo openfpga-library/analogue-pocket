@@ -42,7 +42,7 @@ gem 'faraday-retry', '~> 2.4.0'
 gem 'json-schema', '~> 6.2.1'
 gem 'netrc', '~> 0.11.0'
 gem 'octokit', '~> 4.25.1'
-gem 'rubyzip', '~> 3.7.0'
+gem 'rubyzip', '~> 3.7.1'
 gem 'slugify', '~> 1.0.7'
 gem 'thor', '~> 1.5.0'
 
