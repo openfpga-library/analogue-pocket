@@ -330,7 +330,7 @@ GEM
       prism (>= 1.7)
       racc
     ruby-progressbar (1.13.0)
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     safe_yaml (1.0.5)
     sass (3.7.4)
       sass-listen (~> 4.0.0)
@@ -381,7 +381,7 @@ DEPENDENCIES
   netrc (~> 0.11.0)
   octokit (~> 4.25.1)
   rubocop (~> 1.93)
-  rubyzip (~> 3.7.0)
+  rubyzip (~> 3.7.1)
   slugify (~> 1.0.7)
   thor (~> 1.5.0)
   tzinfo (~> 1.2)
