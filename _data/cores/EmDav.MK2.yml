@@ -1,0 +1,87 @@
+--- !ruby/object:Inventory::Core
+id: EmDav.MK2
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-MortalKombat2
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-MortalKombat2
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-05 21:28:39.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-MortalKombat2/releases/download/v0.1.0/Mortal.Kombat.II.Pocket.core.v0.1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - mk2
+      shortname: MK2
+      description: 'Mortal Kombat II (Midway T-Unit). Board RTL: Gm0rk, GPL-3.0'
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-MortalKombat2
+      version: 0.1.0
+      date_release: '2026-12-04'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CMOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Mortal Kombat II arcade core for Analogue Pocket
+    Version 0.1.0 (2026-12-04)
+
+    Midway T-Unit hardware (TMS34010, DMA blitter,
+    DCS sound on an ADSP-2105).
+
+    Board RTL derived from Gm0rk's Wolf Unit MiSTer
+    core. Pocket port: EmDav.
+
+    License: GPL-3.0-or-later (see LICENSE).
+    Source: https://github.com/emdavfpga-code/openFPGA-MortalKombat2
+    Based on: https://github.com/Gm0rk/Arcade-Midway-Wolf-Unit_MiSTer
+
+    ROMs are not included. Build mk2.rom from your
+    own MAME mk2 set; see Assets/mk2/common/README.txt.
+
+    Controls: Y High Punch, B Low Punch,
+    X High Kick, A Low Kick, R Block, L Block 2,
+    Select Coin, Start Start.
+    Settings: Core Settings has the DIP switches
+    (Violence, Blood, Low Blows, ...), Service Menu
+    and Service Credit.
+  requires_license: false
+funding:

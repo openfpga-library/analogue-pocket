@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Mortal Kombat 3
+manufacturer: Midway
+year: 1995
