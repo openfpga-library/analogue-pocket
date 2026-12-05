@@ -480,3 +480,6 @@
     - groucho\.GBC_\d.*\.zip
     - groucho\.GB_\d.*\.zip
 - repository: m4chanic/pocketvgm
+- repository: emdavfpga-code/openfpga-mortalkombat3
+  assets:
+    - ^Mortal\.Kombat\.3\.Pocket\.core\.v[0-9.]+\.zip$
