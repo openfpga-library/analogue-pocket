@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: WWF WrestleMania
+manufacturer: Midway
+year: 1995
