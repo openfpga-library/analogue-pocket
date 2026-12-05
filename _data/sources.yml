@@ -483,3 +483,6 @@
 - repository: emdavfpga-code/openfpga-mortalkombat3
   assets:
     - ^Mortal\.Kombat\.3\.Pocket\.core\.v[0-9.]+\.zip$
+- repository: emdavfpga-code/openfpga-mortalkombat2
+  assets:
+    - ^Mortal\.Kombat\.II\.Pocket\.core\.v[0-9.]+\.zip$
