@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Rampage World Tour
+manufacturer: Midway
+year: 1997
