@@ -292,4 +292,5 @@ releases:
     Pocket port by mmnbass (Michael Merida-Nicolich).
     GPL-2.0-or-later. Source: github.com/mmnbass/openfpga-Jaguar
   requires_license: false
-funding:
+funding: !ruby/object:GitHub::Funding
+  ko_fi: https://ko-fi.com/mmnbass
