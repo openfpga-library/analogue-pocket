@@ -495,3 +495,6 @@
     - Chainy.Model1_
 - repository: negenii/prehistorik2-pocket
 - repository: danimanx/littleinstinct
+- repository: uniplexed/milliex68000
+  assets:
+    - uniplexed\.MillieX68000_.*\.zip
