@@ -1,0 +1,165 @@
+--- !ruby/object:Inventory::Core
+id: EmDav.NBAHangtime
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-NBAHangtime
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-NBAHangtime
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-05 23:32:27.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-NBAHangtime/releases/download/v0.1.0/NBA.Hangtime.Pocket.core.v0.1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - nbahangt
+      shortname: NBAHangtime
+      description: NBA Hangtime / Maximum Hangtime (Midway Wolf Unit), GPL-3.0
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-NBAHangtime
+      version: 0.1.0
+      date_release: '2026-12-05'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: nbahangt.rom
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CMOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    NBA Hangtime arcade core for Analogue Pocket
+    Version 0.1.0 (2026-12-05)
+
+    Games: NBA Hangtime (ver L1.3 10-10-96), NBA Maximum Hangtime (ver L1.03 06-09-97).
+
+    Midway Wolf Unit hardware. Game hardware RTL
+    (TMS34010 board, DCS sound, ADSP-2105):
+    Gm0rk's Wolf Unit MiSTer core.
+    Pocket port: EmDav.
+
+    License: GPL-3.0-or-later (see LICENSE).
+    Core: https://github.com/emdavfpga-code/openFPGA-NBAHangtime
+    Source: https://github.com/emdavfpga-code/openFPGA-MortalKombat3
+    Based on: https://github.com/Gm0rk/Arcade-Midway-Wolf-Unit_MiSTer
+
+    ROMs are not included. Build the .rom file
+    from your own MAME set; see
+    Assets/<platform>/common/README.txt.
+
+    Controls: B Shoot / Block, A Pass / Steal, R Turbo,
+    Select Coin, Start Start. Core Settings has
+    the DIP switches, Service Menu and Service Credit.
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-05 23:54:49.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-NBAHangtime/releases/download/v0.1.1/NBA.Hangtime.Pocket.core.v0.1.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - nbahangt
+      shortname: NBAHangtime
+      description: NBA Hangtime / Maximum Hangtime (Midway Wolf Unit), GPL-3.0
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-NBAHangtime
+      version: 0.1.1
+      date_release: '2026-12-05'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: nbahangt.rom
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CMOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    NBA Hangtime arcade core for Analogue Pocket
+    Version 0.1.1 (2026-12-05)
+
+    Games: NBA Hangtime (ver L1.3 10-10-96), NBA Maximum Hangtime (ver L1.03 06-09-97).
+
+    Midway Wolf Unit hardware. Game hardware RTL
+    (TMS34010 board, DCS sound, ADSP-2105):
+    Gm0rk's Wolf Unit MiSTer core.
+    Pocket port: EmDav.
+
+    License: GPL-3.0-or-later (see LICENSE).
+    Core: https://github.com/emdavfpga-code/openFPGA-NBAHangtime
+    Source: https://github.com/emdavfpga-code/openFPGA-MortalKombat3
+    Based on: https://github.com/Gm0rk/Arcade-Midway-Wolf-Unit_MiSTer
+
+    ROMs are not included. Build the .rom file
+    from your own MAME set; see
+    Assets/<platform>/common/README.txt.
+
+    Controls: B Shoot / Block, A Pass / Steal, R Turbo,
+    Select Coin, Start Start. Core Settings has
+    the DIP switches, Service Menu and Service Credit.
+  requires_license: false
+funding:
