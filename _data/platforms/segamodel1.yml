@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Sega Model 1
+manufacturer: Sega
+year: 1992
