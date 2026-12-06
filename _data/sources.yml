@@ -489,3 +489,6 @@
 - repository: emdavfpga-code/openfpga-wwfwrestlemania
 - repository: emdavfpga-code/openfpga-rampageworldtour
 - repository: emdavfpga-code/openfpga-nbahangtime
+- repository: dennisbohn/openfpga-model1
+  assets:
+    - Chainy.Model1_
