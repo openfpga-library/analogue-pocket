@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Computer
+name: Prehistorik 2
+manufacturer: negenii
+year: 2026
