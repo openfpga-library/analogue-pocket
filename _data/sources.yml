@@ -493,3 +493,4 @@
 - repository: dennisbohn/openfpga-model1
   assets:
     - Chainy.Model1_
+- repository: negenii/prehistorik2-pocket
