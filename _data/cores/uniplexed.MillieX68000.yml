@@ -1,0 +1,179 @@
+--- !ruby/object:Inventory::Core
+id: uniplexed.MillieX68000
+repository: !ruby/object:GitHub::Repository
+  name: milliex68000
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: uniplexed
+  html_url: https://github.com/uniplexed/milliex68000
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-06 21:58:43.000000000 Z
+  download_url: https://github.com/uniplexed/milliex68000/releases/download/v0.5.0/uniplexed.MillieX68000_0.5.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - x68000
+      shortname: MillieX68000
+      description: Sharp X68000, from the MiSTer X68000 RTL
+      author: uniplexed
+      url: https://github.com/uniplexed/milliex68000
+      version: 0.5.0
+      date_release: '2026-12-06'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.0'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Boot ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: FDD0
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: FDD1
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Disk 3
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Disk 4
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Disk 5
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Disk 6
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Disk 7
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: SASI HD
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hdf
+    - !ruby/object:Analogue::Data::DataSlot
+      name: SxSI HD
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hds
+    - !ruby/object:Analogue::Data::DataSlot
+      name: SRAM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sram.sav
+      extensions:
+      - sav
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude Code
+  info:
+  requires_license: false
+funding:
