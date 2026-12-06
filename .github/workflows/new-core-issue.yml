@@ -47,7 +47,7 @@ jobs:
 
       - name: Add Issue Comment
         if: ${{ failure() && steps.download-file.outcome == 'failure' }}
-        run: gh issue --repo "${{ github.repository }}" comment "${{ github.event.issue.number }}" --body "$BODY"
+        run: gh issue comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" --body "$BODY"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BODY: |
