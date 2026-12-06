@@ -176,4 +176,6 @@ releases:
     - Claude Code
   info:
   requires_license: false
-funding:
+funding: !ruby/object:GitHub::Funding
+  custom:
+  - https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628
