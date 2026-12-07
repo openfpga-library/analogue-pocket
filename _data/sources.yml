@@ -498,3 +498,6 @@
 - repository: uniplexed/milliex68000
   assets:
     - uniplexed\.MillieX68000_.*\.zip
+- repository: emdavfpga-code/openfpga-alpha96v
+  assets:
+    - ^AR\.Alpha96V-v[0-9.]+\.zip$
