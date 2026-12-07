@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Alpha Denshi 68K96V
+manufacturer: Alpha Denshi
+year: 1989
