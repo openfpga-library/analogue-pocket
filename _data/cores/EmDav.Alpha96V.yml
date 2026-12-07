@@ -1,0 +1,9 @@
+--- !ruby/object:Inventory::Core
+id: EmDav.Alpha96V
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-Alpha96V
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-Alpha96V
+releases: []
+funding:
