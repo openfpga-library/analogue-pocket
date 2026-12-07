@@ -1,0 +1,48 @@
+--- !ruby/object:Inventory::Core
+id: AR.Alpha96V
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-Alpha96V
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-Alpha96V
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-07 02:13:38.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Alpha96V/releases/download/v0.2.1/AR.Alpha96V-v0.2.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - alpha96v
+      shortname: Alpha96V
+      description: Alpha Denshi 68K96V arcade hardware
+      author: AR
+      url: https://github.com/MiSTer-devel/Arcade-Alpha68k_MiSTer
+      version: 0.2.1
+      date_release: '2026-12-05'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Alpha Denshi 68K96V
+    Choose Gang Wars, Sky Adventure or Super Champion Baseball.
+    Select inserts a coin. Start begins play.
+  requires_license: false
+funding:
