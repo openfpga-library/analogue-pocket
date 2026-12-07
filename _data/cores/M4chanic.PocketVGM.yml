@@ -4896,4 +4896,82 @@ releases:
     Chiptune jukebox for Analogue Pocket
     https://github.com/M4chanic/pocketvgm
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-07 17:23:13.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.2.43/pocketvgm-v0.2.43.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGM
+      description: Chiptune jukebox for consoles and home computers
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.2.43
+      date_release: '2026-12-07'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: VGM & playlists
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - gym
+      - m3u
+    - !ruby/object:Analogue::Data::DataSlot
+      name: NSF & GBS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - nsf
+      - gbs
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vgm
+      - vgz
+      - nsf
+      - gbs
+  updaters:
+  info: |
+    PocketVGM by M4chanic
+    Chiptune jukebox for Analogue Pocket
+    https://github.com/M4chanic/pocketvgm
+  requires_license: false
 funding:
