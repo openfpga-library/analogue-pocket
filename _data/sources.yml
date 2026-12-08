@@ -520,3 +520,4 @@
 - repository: emdavfpga-code/openfpga-polygamemaster
   assets:
     - ^EmDav-PGM-Catalog-.*\.zip$
+- repository: alfatreze/spectrumdeck
