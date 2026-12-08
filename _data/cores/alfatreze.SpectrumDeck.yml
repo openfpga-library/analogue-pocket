@@ -1,0 +1,201 @@
+--- !ruby/object:Inventory::Core
+id: alfatreze.SpectrumDeck
+repository: !ruby/object:GitHub::Repository
+  name: SpectrumDeck
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: alfatreze
+  html_url: https://github.com/alfatreze/SpectrumDeck
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-08 22:55:12.000000000 Z
+  download_url: https://github.com/alfatreze/SpectrumDeck/releases/download/v1.0.0/alfatreze.SpectrumDeck_1.0.0_2026-12-08.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - spectrumdeck
+      shortname: SpectrumDeck
+      description: ZX Spectrum core with Cover UI & PicoRV32 Companion
+      author: alfatreze
+      url: https://github.com/alfatreze/SpectrumDeck
+      version: 1.0.0
+      date_release: '2026-12-08'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: " Disk"
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - trd
+      - img
+      - dsk
+      - mgt
+    - !ruby/object:Analogue::Data::DataSlot
+      name: " Tape"
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - tap
+      - csw
+      - tzx
+    - !ruby/object:Analogue::Data::DataSlot
+      name: " Snapshot"
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - z80
+      - sna
+    - !ruby/object:Analogue::Data::DataSlot
+      name: " DivMMC"
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - vhd
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CFG
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - cfg
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Library Index
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: index.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cover Artwork
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: artwork.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Font 12R
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-12-regular.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Font 12B
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-12-bold.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Font 14B
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-14-bold.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Font 20B
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-20-bold.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Control Saves
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: controls.sav
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Boot Splash
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: splash.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Quick Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - ss0
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai: []
+  info: |
+    SpectrumDeck (1.0.0)
+    Author: alfatreze
+
+    * 320x288 Cover-Art Library, Action Tray, Virtual Keyboard & Per-Game Settings
+    * Multi-Tape Swap, Hardware Save States / Memories & Sleep/Wake support
+    * 16 Screen FX (2x Scalers/CRT/PAL/Phosphor) & 14 Audio FX (x3 Strengths, Pocket Spk), ULA+ & 48K/128K/+2A/+3/Pentagon
+    * Supports TAP / TZX / Z80 / SNA with non-blocking boot.rom recovery
+    * Durable dual-gen A/B controls & per-game overrides saved to controls.sav
+  requires_license: false
+funding:
