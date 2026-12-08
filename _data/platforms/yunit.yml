@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Midway Y-Unit
+manufacturer: Midway
+year: 1990
