@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Midway T-Unit
+manufacturer: Midway
+year: 1992

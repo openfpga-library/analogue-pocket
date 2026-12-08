@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: NBA Jam Tournament Edition
+manufacturer: Midway
+year: 1994
