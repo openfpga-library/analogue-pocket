@@ -517,3 +517,6 @@
     - ^smashtv-Pocket\.zip$
     - ^trog-Pocket\.zip$
     - ^totcarn-Pocket\.zip$
+- repository: emdavfpga-code/openfpga-polygamemaster
+  assets:
+    - ^EmDav-PGM-Catalog-.*\.zip$
