@@ -3,7 +3,7 @@ layout: post
 author: akoaysigod
 title: akoaysigod.Saturn - 0.1.4
 date: 2026-11-29
-categories: [Console, Sega Saturn]
+categories: [Console, Saturn]
 tags: [akoaysigod.Saturn]
 ---
 Sega Saturn for the Analogue Pocket, version 0.1.4
