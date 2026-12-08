@@ -513,3 +513,4 @@
 - repository: emdavfpga-code/openfpga-midway-yunit
   assets:
     - ^yunit-Pocket\.zip$
+    - ^term2-Pocket\.zip$
