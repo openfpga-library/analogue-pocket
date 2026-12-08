@@ -504,3 +504,6 @@
 - repository: emdavfpga-code/openfpga-namcos2
   assets:
     - ^EmDav\.NamcoS2-v.*\.zip$
+- repository: emdavfpga-code/openfpga-midway-tunit
+  assets:
+    - ^nbajam-Pocket\.zip$
