@@ -507,3 +507,6 @@
 - repository: emdavfpga-code/openfpga-midway-tunit
   assets:
     - ^mk-Pocket\.zip$
+- repository: emdavfpga-code/openfpga-midway-yunit
+  assets:
+    - ^yunit-Pocket\.zip$
