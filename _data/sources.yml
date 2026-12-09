@@ -528,3 +528,4 @@
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
+- repository: tortugaveloz/pocket-dreamcast
