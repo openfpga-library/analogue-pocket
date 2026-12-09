@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Console
+name: Dreamcast
+manufacturer: Sega
+year: 1998
