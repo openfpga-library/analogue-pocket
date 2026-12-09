@@ -524,3 +524,4 @@
 - repository: bazset/openfpga_bazset
   contents:
     - Chack_n_Pop/ChacknPop_Pocket.zip
+    - Turtle_Ship/TurtleShip_Pocket.zip
