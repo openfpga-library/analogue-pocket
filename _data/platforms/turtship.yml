@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Turtle Ship
+manufacturer: Philko
+year: 1988
