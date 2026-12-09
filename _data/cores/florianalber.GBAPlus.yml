@@ -1,0 +1,95 @@
+--- !ruby/object:Inventory::Core
+id: florianalber.GBAPlus
+repository: !ruby/object:GitHub::Repository
+  name: gba-plus
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: florianalber
+  html_url: https://github.com/florianalber/gba-plus
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-08 18:53:07.000000000 Z
+  download_url: https://github.com/florianalber/gba-plus/releases/download/v0.2.0/florianalber.GBAPlus_0.2.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gba
+      shortname: GBAPlus
+      description: 'GBA Plus: K3V GBA fork with rewind and 2x fast forward'
+      author: florianalber
+      url: https://github.com/florianalber/k3v-gba
+      version: 0.2.0
+      date_release: '2026-12-08'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - !ruby/object:Analogue::Data::DataSlot
+      name: BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: RTC
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rtc
+  updaters:
+  info: |
+    GBA Plus
+
+    Open-source Game Boy Advance FPGA core for Analogue Pocket.
+    Fork of K3V GBA (https://github.com/K3v-68/k3v-gba).
+
+    Adds rewind (hold X, about 15 seconds back), fast forward throttled to
+    1.5x, 2x or 3x, phase-locked video with less input lag, protection against
+    corrupted saves on exit, datasheet SDRAM timing and a Color Correction
+    setting. Also includes K3V's RTC, save states, sleep, button turbo and
+    display modes.
+
+    Not supported: link cable (removed to make room for rewind), fast-forward
+    audio, solar, gyro, tilt and rumble cartridges.
+
+    Source and issue tracker:
+    https://github.com/florianalber/k3v-gba
+
+    Third-party components retain their original licenses and notices. See LICENSE
+    and NOTICE in the source repository.
+  requires_license: false
+funding:
