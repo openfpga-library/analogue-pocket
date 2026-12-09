@@ -1,0 +1,48 @@
+--- !ruby/object:Inventory::Core
+id: bazset.CPS3
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-09 16:53:56.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/5af362fb2ba28e56c8c250cb8f77e11d1d26dd19/CPS3/CPS3_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - cps3
+      shortname: CPS3
+      description: Capcom CPS 3
+      author: bazset
+      url: https://github.com/bazset
+      version: 0.66.0
+      date_release: '2026-12-07'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: false
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CPS3 ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Capcom CPS 3 (Capcom, 1996-1999)\r\n\r\nAnalogue Pocket port by BAZSET\r\n\r\nBased
+    on CPS3-FPGA by javi-ivaj:\r\nhttps://github.com/javi-ivaj/cps3-fpga\r\n\r\nFollow
+    me:\r\nPatreon: https://www.patreon.com/bazset\r\nX: https://x.com/bazset_\r\n\r\nHappy
+    Gaming!\r\n"
+  requires_license: false
+funding:

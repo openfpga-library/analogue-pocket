@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Capcom CPS 3
+manufacturer: Capcom
+year: 1996
