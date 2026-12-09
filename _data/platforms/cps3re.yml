@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Red Earth
+manufacturer: Capcom
+year: 1996
