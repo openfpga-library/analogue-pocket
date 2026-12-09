@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Pack'n Bang Bang
+manufacturer: Kaneko
+year: 1994
