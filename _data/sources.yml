@@ -529,3 +529,6 @@
   assets:
     - florianalber\.GBAPlus_.*\.zip$
 - repository: tortugaveloz/pocket-dreamcast
+- repository: emdavfpga-code/openfpga-cps3
+  assets:
+    - ^EmDav-CPS3-Pocket-v[0-9.]+\.zip$
