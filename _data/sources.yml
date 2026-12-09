@@ -521,3 +521,6 @@
   assets:
     - ^EmDav-PGM-Catalog-.*\.zip$
 - repository: alfatreze/spectrumdeck
+- repository: bazset/openfpga_bazset
+  contents:
+    - Chack_n_Pop/ChacknPop_Pocket.zip
