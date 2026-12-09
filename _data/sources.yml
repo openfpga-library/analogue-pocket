@@ -526,6 +526,7 @@
     - Chack_n_Pop/ChacknPop_Pocket.zip
     - Turtle_Ship/TurtleShip_Pocket.zip
     - CPS3/CPS3_Pocket.zip
+    - Pack_n_Bang_Bang/PackNBangBang_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
