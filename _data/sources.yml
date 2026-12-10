@@ -530,6 +530,7 @@
     - B_Rap_Boys/BRapBoys_Pocket.zip
     - Blood_Warrior/BloodWarrior_Pocket.zip
     - Toki/Toki_Pocket.zip
+    - Bonze_Adventure/BonzeAdventure_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
