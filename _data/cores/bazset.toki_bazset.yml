@@ -1,0 +1,65 @@
+--- !ruby/object:Inventory::Core
+id: bazset.toki_bazset
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-10 18:49:09.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ccdd927333a00acad795c5bb916b4cb19c033d80/Toki/Toki_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - toki
+      shortname: toki_bazset
+      description: Toki (TAD Corporation, 1989)
+      author: bazset
+      url: https://github.com/bazset
+      version: 0.24.4
+      date_release: '2026-12-10'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Toki ROM image
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: High Scores
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hi
+  updaters:
+  info: |
+    Toki (TAD Corporation, 1989)
+
+    SAVE HIGH SCORES
+    Finish initials, select Save High Scores, resume for a few seconds, then Quit. Physical SD persistence not yet verified.
+
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+funding:
