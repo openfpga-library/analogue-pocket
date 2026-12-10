@@ -528,6 +528,7 @@
     - CPS3/CPS3_Pocket.zip
     - Pack_n_Bang_Bang/PackNBangBang_Pocket.zip
     - B_Rap_Boys/BRapBoys_Pocket.zip
+    - Blood_Warrior/BloodWarrior_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
