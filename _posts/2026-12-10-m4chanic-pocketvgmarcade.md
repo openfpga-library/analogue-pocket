@@ -1,7 +1,7 @@
 ---
 layout: post
 author: M4chanic
-title: M4chanic.PocketVGMArcade - 0.2.46
+title: M4chanic.PocketVGMArcade - 0.2.49
 date: 2026-12-10
 categories: [Music, PocketVGM]
 tags: [M4chanic.PocketVGMArcade]
