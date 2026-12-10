@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: B.Rap Boys
+manufacturer: Kaneko
+year: 1992
