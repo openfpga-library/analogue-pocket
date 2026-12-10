@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Toki
+manufacturer: TAD Corporation
+year: 1989
