@@ -1,0 +1,76 @@
+--- !ruby/object:Inventory::Core
+id: Gorek.TamagotchiColor
+repository: !ruby/object:GitHub::Repository
+  name: Tamaemu-FPGA-Pocket
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: Gorek-DMG
+  html_url: https://github.com/Gorek-DMG/Tamaemu-FPGA-Pocket
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-10 12:05:04.000000000 Z
+  download_url: https://github.com/Gorek-DMG/Tamaemu-FPGA-Pocket/releases/download/0.5.1/Gorek.TamagotchiColor_0.5.1_2026-12-10.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - tamagotchi
+      shortname: TamagotchiColor
+      description: Colour Tamagotchi (Epson S1C33). Hardware port of tamaemu
+      author: Gorek
+      url: https://github.com/maragotchi/tamaemu
+      version: 0.5.1
+      date_release: '2026-12-10'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: IR Log
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - irlog
+  updaters:
+  info: |
+    Tamagotchi Color for Analogue Pocket
+    Unofficial hardware port of tamaemu by maragotchi.
+    Pocket port by Gorek.
+    https://github.com/maragotchi/tamaemu  (GPL-3.0)
+
+    Devices: P's, iD L, iD, iD Melody, 4U+, 4U, Plus Color, Hexagontchi.
+    No firmware included. Put a dump of a device you own in /Assets/tamagotchi/common/.
+    Model is detected automatically (Core Settings > Model > Auto).
+
+    Controls: Y / D-pad left = A, B (or X) / D-pad down = B, A / D-pad right = C.
+    The .sav is the full flash image, same format as tamaemu's .sav.
+  requires_license: false
+funding:
