@@ -527,6 +527,7 @@
     - Turtle_Ship/TurtleShip_Pocket.zip
     - CPS3/CPS3_Pocket.zip
     - Pack_n_Bang_Bang/PackNBangBang_Pocket.zip
+    - B_Rap_Boys/BRapBoys_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
