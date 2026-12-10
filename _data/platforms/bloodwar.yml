@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Blood Warrior
+manufacturer: Kaneko
+year: 1994
