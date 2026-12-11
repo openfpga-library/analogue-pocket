@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Asuka & Asuka
+manufacturer: Taito
+year: 1988
