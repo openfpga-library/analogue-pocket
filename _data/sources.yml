@@ -542,3 +542,4 @@
   assets:
     - ^EmDav-CPS3-Pocket-v[0-9.]+\.zip$
 - repository: gorek-dmg/tamaemu-fpga-pocket
+- repository: nulliocaesar/atetris-pocket
