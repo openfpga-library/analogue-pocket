@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Universal Do! Castle Hardware
+manufacturer: Universal
+year: 1983
