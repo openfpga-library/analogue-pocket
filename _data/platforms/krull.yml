@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Krull
+manufacturer: Gottlieb
+year: 1983
