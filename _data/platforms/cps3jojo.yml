@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: JoJo's Venture
+manufacturer: Capcom
+year: 1998

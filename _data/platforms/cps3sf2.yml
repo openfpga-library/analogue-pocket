@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: 'Street Fighter III: 2nd Impact'
+manufacturer: Capcom
+year: 1997
