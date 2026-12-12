@@ -539,6 +539,7 @@
     - Sega_System_1_2/SegaSystem12_Pocket.zip
     - Solomons_Key/SolomonsKey_Pocket.zip
     - Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip
+    - Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
