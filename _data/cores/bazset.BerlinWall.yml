@@ -1,0 +1,61 @@
+--- !ruby/object:Inventory::Core
+id: bazset.BerlinWall
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-12 02:21:34.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1421407ea327cfe438400240cc5d82aaef65e3b3/The_Berlin_Wall/BerlinWall_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - berlwall
+      shortname: BerlinWall
+      description: BAZSET The Berlin Wall - Arcade
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-11'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Berlin Wall ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: berlwall.rom
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Crash Report
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: BAZSET_BW_CRASH.txt
+      extensions:
+      - txt
+  updaters:
+  info: |
+    The Berlin Wall (Kaneko, 1991)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+funding:

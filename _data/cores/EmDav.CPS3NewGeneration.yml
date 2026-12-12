@@ -55,4 +55,55 @@ releases:
     Pocket port by EmDav. CPS-3 FPGA by javi-ivaj and contributors. Select inserts
     credit; Start begins.\r\n"
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-12 01:51:20.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-CPS3/releases/download/v0.2.0/EmDav-CPS3-Pocket-v0.2.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - cps3sf1
+      shortname: CPS3NewGeneration
+      description: 'Street Fighter III: New Generation. By EmDav.'
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-CPS3
+      version: 0.2.0
+      date_release: '2026-12-11'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CPS-3 image
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Startup log
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CPS3-boot.log
+      extensions:
+      - log
+  updaters:
+  info: 'Street Fighter III: New Generation | Capcom CPS-3 | v0.2.0. Pocket port by
+    EmDav. CPS-3 FPGA by javi-ivaj and contributors. Select inserts credit; Start
+    begins. Loading can take up to two minutes. Keep the card inserted while playing.
+    Settings and unlocks are not saved after power-off.
+
+    '
+  requires_license: false
 funding:
