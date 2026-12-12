@@ -46,7 +46,7 @@
   const TAB_LIST = 'list';
 
   const GALLERY_ITEM_SELECTOR = '.col';
-  const GALLERY_PLATFORM_SELECTOR = '.card-title';
+  const GALLERY_PLATFORM_SELECTOR = '.card-title > span';
   const GALLERY_AUTHOR_SELECTOR = '.card-text';
   const GALLERY_DESCRIPTION_SELECTOR = '.card-subtitle';
   const GALLERY_CATEGORY_SELECTOR = '.card-link';
@@ -178,6 +178,33 @@
       return compare(aPlatform, bPlatform);
     };
 
+    // Ratings and player counts come from data attributes set by ratings.js.
+    // Unrated cores sort last in either direction.
+    const itemNumber = (item, key) => {
+      const value = parseFloat(item.dataset[key]);
+      return isNaN(value) ? null : value;
+    };
+    const compareNumbers = (a, b, descending) => {
+      if (a === null || b === null)
+        return (a === null) - (b === null);
+      return descending ? b - a : a - b;
+    };
+
+    const byRating = (tab) => function (a, b) {
+      return compareNumbers(itemNumber(a, 'rating'), itemNumber(b, 'rating'), order)
+        || compareNumbers(itemNumber(a, 'ratings'), itemNumber(b, 'ratings'), order);
+    };
+
+    // Within each platform, the best rated core comes first.
+    const byPlatformRating = (tab) => function (a, b) {
+      return byPlatform(tab)(a, b)
+        || compareNumbers(itemNumber(a, 'rating'), itemNumber(b, 'rating'), true);
+    };
+
+    const byPlayers = (tab) => function (a, b) {
+      return compareNumbers(itemNumber(a, 'players') || 0, itemNumber(b, 'players') || 0, order);
+    };
+
     const field = document.getElementById('sort')?.value;
     let method = byLatestRelease;
 
@@ -190,6 +217,15 @@
         break;
       case 'platform':
         method = byPlatform;
+        break;
+      case 'platform_rating':
+        method = byPlatformRating;
+        break;
+      case 'players':
+        method = byPlayers;
+        break;
+      case 'rating':
+        method = byRating;
         break;
       case 'latest_release':
       default:

@@ -22,6 +22,9 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
         <option value="category">Category</option>
         <option value="latest_release" selected="selected">Latest Release</option>
         <option value="platform">Platform</option>
+        <option value="platform_rating">Platform, then Rating</option>
+        <option value="players">Players</option>
+        <option value="rating">Rating</option>
       </select>
       <button id="btn-sort" class="btn btn-secondary" type="button"><i class="bi bi-sort-down" role="img" aria-label="Descending"></i></button>
     </div>
@@ -65,11 +68,11 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
       {%- assign post_url = site.posts | where: 'slug', core_slug | map: 'url' | first -%}
       {%- assign icon_path = core.id | prepend: '/assets/images/authors/' | append: '.png' -%}
       {%- assign icon_exists = site.static_files | where: 'path', icon_path | first -%}
-      <div class="col d-block">
+      <div class="col d-block" data-core-id="{{ core.id }}">
         <div class="card h-100">
           <a href="{{ core.repository.html_url }}"><img src="{{ platform_id | prepend: '/assets/images/platforms/' | append: '.png' | relative_url }}" class="card-img-top" alt="{{ platform.name }}" /></a>
           <div class="card-body">
-            <h5 class="card-title"><span class="me-2">{{ platform.name }}</span>{%- if release.requires_license -%}<i class="bi bi-lock-fill" data-bs-toggle="tooltip" data-bs-title="License Required"></i>{%- endif -%}</h5>
+            <h5 class="card-title d-flex align-items-start"><span class="me-2">{{ platform.name }}</span>{%- if release.requires_license -%}<i class="bi bi-lock-fill" data-bs-toggle="tooltip" data-bs-title="License Required"></i>{%- endif -%}<span class="core-score ms-auto"></span></h5>
             <h6 class="card-subtitle mb-2 text-body-secondary">
               {{ release.core.metadata.description }}
             </h6>        
@@ -80,6 +83,7 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
               </a>
             </p>
             <a href="#" class="card-link"><span class="badge bg-secondary">{{ platform.category }}</span></a>
+            <div class="core-rating"></div>
           </div>
           <div class="card-footer">
             <div class="d-flex justify-content-between align-items-center">
@@ -128,6 +132,8 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
             <th>Author</th>
             <th>Version</th>
             <th>Date</th>
+            <th class="text-end">Rating</th>
+            <th class="text-end">Players</th>
           </tr>
         </thead>
         <tbody>
@@ -136,12 +142,14 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
           {%- assign release = core.releases | last -%}
           {%- assign platform_id = release.core.metadata.platform_ids | first -%}
           {%- assign platform = site.data.platforms[platform_id] -%}
-          <tr class="d-table-row">
+          <tr class="d-table-row" data-core-id="{{ core.id }}">
             <td><a href="{{ core.repository.html_url }}">{{ platform.name }}</a></td>
             <td>{{ platform.category }}</td>
             <td>{{ release.core.metadata.author }}</td>
             <td><a href="{{ release.download_url }}">{{ release.core.metadata.version }}</a></td>
             <td>{{ release.core.metadata.date_release | date: date_format }}</td>
+            <td class="core-score text-end text-nowrap"></td>
+            <td class="core-players text-end"></td>
           </tr>
         {%- endfor -%}
         </tbody>
