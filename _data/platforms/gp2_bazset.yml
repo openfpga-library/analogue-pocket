@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Gals Panic II (Test)
+manufacturer: Kaneko
+year: 1993
