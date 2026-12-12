@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Sunsoft Arcade Collection
+manufacturer: Sun Electronics
+year: 1983
