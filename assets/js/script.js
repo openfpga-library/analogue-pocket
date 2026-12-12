@@ -178,7 +178,6 @@
       return compare(aPlatform, bPlatform);
     };
 
-    // Ratings and player counts come from data attributes set by ratings.js.
     // Unrated cores sort last in either direction.
     const itemNumber = (item, key) => {
       const value = parseFloat(item.dataset[key]);
@@ -195,7 +194,6 @@
         || compareNumbers(itemNumber(a, 'ratings'), itemNumber(b, 'ratings'), order);
     };
 
-    // Within each platform, the best rated core comes first.
     const byPlatformRating = (tab) => function (a, b) {
       return byPlatform(tab)(a, b)
         || compareNumbers(itemNumber(a, 'rating'), itemNumber(b, 'rating'), true);

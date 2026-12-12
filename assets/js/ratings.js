@@ -1,7 +1,3 @@
-// Community star ratings and player counts from the openFPGA cores service
-// (https://github.com/mattpannella/openfpga-cores). Fills in the gallery cards
-// and list rows that carry data-core-id, and sets data-rating, data-ratings and
-// data-players for script.js to sort by.
 (function () {
   const API = document.currentScript?.dataset.api;
   if (!API) return;
@@ -10,9 +6,9 @@
   const STARS = 5;
   const RATING_SORTS = ['rating', 'platform_rating', 'players'];
 
-  const counts = {};   // core id -> { '1': n, ... '5': n }
-  const players = {};  // core id -> { players, share }
-  let mine = {};       // 'core id|rating' -> '1'..'5'
+  const counts = {};
+  const players = {};
+  let mine = {};
   let canVote = false;
   const messages = {};
 
@@ -90,14 +86,12 @@
     const rating = item.querySelector('.core-rating');
     const playersCell = item.querySelector('.core-players');
 
-    // List row
     if (playersCell) {
       score.textContent = s.score === null ? '' : s.score.toFixed(1) + ' (' + s.n + ')';
       playersCell.textContent = p ? p.players : '';
       return;
     }
 
-    // Gallery card
     score?.replaceChildren(...(s.score === null ? [] : [scoreBadge(s)]));
     if (!rating) return;
     const row = el('div', 'd-flex align-items-center justify-content-between gap-2 mt-2');
@@ -158,7 +152,6 @@
 
     document.querySelectorAll('[data-core-id]').forEach(render);
 
-    // Re-run the sort if it depends on what just arrived.
     const sort = document.getElementById('sort');
     if (sort && RATING_SORTS.includes(sort.value))
       sort.dispatchEvent(new Event('change'));
