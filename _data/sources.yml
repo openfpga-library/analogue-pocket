@@ -545,6 +545,7 @@
     - Irem_M62/IremM62_Pocket.zip
     - Seicross/Seicross_Pocket.zip
     - Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip
+    - Sega_System_E/Sega_System_E_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
