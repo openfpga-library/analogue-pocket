@@ -536,6 +536,7 @@
     - Gorf/Gorf_Pocket.zip
     - The_Berlin_Wall/BerlinWall_Pocket.zip
     - Bonks_Adventure/BonksAdventure_Pocket.zip
+    - Sega_System_1_2/SegaSystem12_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
