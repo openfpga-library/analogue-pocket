@@ -534,6 +534,7 @@
     - Mug_Smashers/MugSmashers_Pocket.zip
     - Asuka_and_Asuka/Asuka_Pocket.zip
     - Gorf/Gorf_Pocket.zip
+    - The_Berlin_Wall/BerlinWall_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
