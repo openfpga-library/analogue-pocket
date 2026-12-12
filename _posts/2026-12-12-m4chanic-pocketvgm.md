@@ -1,7 +1,7 @@
 ---
 layout: post
 author: M4chanic
-title: M4chanic.PocketVGM - 0.2.57
+title: M4chanic.PocketVGM - 0.2.58
 date: 2026-12-12
 categories: [Music, PocketVGM]
 tags: [M4chanic.PocketVGM]
