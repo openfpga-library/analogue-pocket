@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Seicross
+manufacturer: Nichibutsu / Alice
+year: 1984
