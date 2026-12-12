@@ -543,6 +543,7 @@
     - Krull/Krull_Pocket.zip
     - Mysterious_Stones/MysteriousStones_Pocket.zip
     - Irem_M62/IremM62_Pocket.zip
+    - Seicross/Seicross_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
