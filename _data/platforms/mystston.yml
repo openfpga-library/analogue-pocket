@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Mysterious Stones
+manufacturer: Technos Japan
+year: 1984
