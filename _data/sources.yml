@@ -546,6 +546,7 @@
     - Seicross/Seicross_Pocket.zip
     - Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip
     - Sega_System_E/Sega_System_E_Pocket.zip
+    - Mr_Do/MrDo_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
