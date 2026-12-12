@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Taito L System
+manufacturer: Taito
+year: 1988
