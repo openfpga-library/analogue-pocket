@@ -1,0 +1,4 @@
+.core-score-badge { font-variant-numeric: tabular-nums; font-size: .75rem; }
+.core-star { --bs-btn-padding-x: .1rem; --bs-btn-padding-y: 0; border: 0; font-size: 1.1rem; color: var(--bs-secondary-color); opacity: .35; }
+.core-star.on, .core-stars:hover .core-star { color: var(--bs-warning); opacity: 1; }
+.core-stars .core-star:hover ~ .core-star { color: var(--bs-secondary-color); opacity: .35; }
