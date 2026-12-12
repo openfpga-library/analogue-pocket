@@ -1,0 +1,60 @@
+--- !ruby/object:Inventory::Core
+id: silverspork.PowderToy
+repository: !ruby/object:GitHub::Repository
+  name: PowderToy_OpenFPGA
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: SilverSpork
+  html_url: https://github.com/SilverSpork/PowderToy_OpenFPGA
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-11 22:25:40.000000000 Z
+  download_url: https://github.com/SilverSpork/PowderToy_OpenFPGA/releases/download/openfpga/ThePowderToy_v1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - powdertoy
+      shortname: PowderToy
+      description: The Powder Toy — Hardware Physics Sandbox (60 FPS)
+      author: silverspork
+      url: ''
+      version: 2.1.0
+      date_release: '2026-12-11'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Load World (.ptw)
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ptw
+      - sta
+  updaters:
+  info: |
+    The Powder Toy — Native Hardware openFPGA Core by silverspork
+    60 FPS hardware particle physics (93 elements, 15 textured 1px walls,
+    Air CFD, Ambient Heat, Newtonian Gravity, 2D Bloom, Sand Effect,
+    Canvas Color Wheel, Favorites, Playable Stickmen, Console & OSK).
+
+    On the Canvas:
+
+    D-Pad Controls the Cursor X Button Brings Up the Element Menu A/B/Y are the Element Buttons L/R are the cursor size. Start Pauses the Movement/Animation Select will bring up The Powder Toy's internal Terminal.
+
+    Controls can be mapped in the Core's Settings.
+
+    When pressing the Element Menu, Elements can be mapped to A/B/Y Buttons. L/R will change categories.
+
+    Pressing Start in the Element Menu will let you change the Canvas Color.
+  requires_license: false
+funding:
