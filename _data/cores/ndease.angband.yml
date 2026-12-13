@@ -1,0 +1,9 @@
+--- !ruby/object:Inventory::Core
+id: ndease.angband
+repository: !ruby/object:GitHub::Repository
+  name: PocketAngband
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: ndease
+  html_url: https://github.com/ndease/PocketAngband
+releases: []
+funding:
