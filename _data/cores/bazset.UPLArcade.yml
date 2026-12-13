@@ -1,0 +1,62 @@
+--- !ruby/object:Inventory::Core
+id: bazset.UPLArcade
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-13 20:11:38.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/48d474aaa9348a619c64058e36d3b9e63c15bb69/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - uplarcade
+      shortname: UPLArcade
+      description: UPL Arcade Collection
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: false
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: UPL Arcade ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    UPL Arcade Collection - 1.0.0 (P010)
+    16 selectable sets
+    Owner-tested on Analogue Pocket.
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+    Happy Gaming!
+  requires_license: false
+funding:
