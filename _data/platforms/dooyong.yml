@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Dooyong Arcade
+manufacturer: Dooyong
+year: 1990
