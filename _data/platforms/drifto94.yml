@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Drift Out '94
+manufacturer: Visco
+year: 1994
