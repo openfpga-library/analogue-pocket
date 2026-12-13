@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Diamond Run
+manufacturer: KH Video
+year: 1989

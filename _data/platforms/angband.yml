@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Computer
+name: Angband
+manufacturer: ndease
+year: 2026
