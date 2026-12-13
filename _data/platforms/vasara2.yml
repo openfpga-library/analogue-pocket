@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Vasara 2
+manufacturer: Visco
+year: 2001
