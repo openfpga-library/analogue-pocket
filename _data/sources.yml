@@ -554,6 +554,7 @@
     - Diamond_Run/Diamond_Run_Pocket.zip
     - UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip
     - Taito_F2/Taito_F2_Pocket.zip
+    - Dyger/Dyger_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
