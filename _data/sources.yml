@@ -550,6 +550,7 @@
     - Nintendo_8080/Nintendo8080_Pocket.zip
     - Taito_L_System/Taito_L_System_Pocket.zip
     - Gals_Panic_II/GalsPanicII_Pocket.zip
+    - Dooyong_Arcade/Dooyong_Arcade_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
