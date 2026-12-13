@@ -1,0 +1,67 @@
+--- !ruby/object:Inventory::Core
+id: RndMnkIII.AnalogizerToolbox
+repository: !ruby/object:GitHub::Repository
+  name: AnalogizerToolbox
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: RndMnkIII
+  html_url: https://github.com/RndMnkIII/AnalogizerToolbox
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-13 18:16:40.000000000 Z
+  download_url: https://github.com/RndMnkIII/AnalogizerToolbox/releases/download/1.0.0/RndMnkIII.AnalogizerToolbox.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - analogizertool
+      - analogizer
+      - jtpatreon
+      shortname: AnalogizerToolbox
+      description: Analogizer settings and controller/video tests
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: 1.0.0
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Analogizer
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Jotego CRT
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 2
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Analogizer Toolbox
+
+    Creates the Analogizer settings files:
+    analogizer.bin and jtcores crtcfg.bin.
+
+    L,R: change tab    UP,DOWN: move
+    A: select          START: save
+    SELECT: show the saved settings
+    PADS: test the controllers
+    CRT: test video modes and timings
+  requires_license: false
+funding:
