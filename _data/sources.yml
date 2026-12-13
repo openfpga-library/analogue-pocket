@@ -552,6 +552,7 @@
     - Gals_Panic_II/GalsPanicII_Pocket.zip
     - Dooyong_Arcade/Dooyong_Arcade_Pocket.zip
     - Diamond_Run/Diamond_Run_Pocket.zip
+    - UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
