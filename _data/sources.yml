@@ -563,3 +563,4 @@
 - repository: silverspork/powdertoy_openfpga
   assets:
     - ThePowderToy_v.*\.zip
+- repository: ndease/pocketangband
