@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.Asuka - 1.0.0
 date: 2026-12-11
-categories: [Arcade, Asuka & Asuka]
+categories: [Arcade, Asuka Shoot 'em Up Collection]
 tags: [bazset.Asuka]
 ---
 Asuka & Asuka (Taito, 1988)
