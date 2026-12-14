@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Galaxian Hardware
+manufacturer: Namco
+year: 1979
