@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.VideoBrain - 1.0.0
 date: 2022-10-30
-categories: [Computer, VideoBrain Family Computer]
+categories: ["Computer", "VideoBrain Family Computer"]
 tags: [Spiritualized.VideoBrain]
 ---
 Spiritualized Video Brain

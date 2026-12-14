@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.supervision - 0.1.1
 date: 2022-10-15
-categories: [Handheld, Supervision]
+categories: ["Handheld", "Supervision"]
 tags: [boogermann.supervision]
 ---
 Supervision © 1992 Watara.

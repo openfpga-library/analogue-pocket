@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: agg23.PC Engine_Analogizer - 1.6
 date: 2024-05-14
-categories: [Console, PC Engine]
+categories: ["Console", "PC Engine"]
 tags: [agg23.PC Engine_Analogizer]
 ---
 Port by agg23. Core by Gregory Estrade, srg320, and greyrogue

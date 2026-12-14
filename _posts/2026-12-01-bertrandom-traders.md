@@ -3,7 +3,7 @@ layout: post
 author: bertrandom
 title: bertrandom.Traders - 0.1.2
 date: 2026-12-01
-categories: [Computer, Traders]
+categories: ["Computer", "Traders"]
 tags: [bertrandom.Traders]
 ---
 Traders: The Intergalactic Trading Game (c) 1992 Linel.

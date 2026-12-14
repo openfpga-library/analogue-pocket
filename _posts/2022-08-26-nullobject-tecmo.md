@@ -3,7 +3,7 @@ layout: post
 author: nullobject
 title: nullobject.tecmo - 2.0
 date: 2022-08-26
-categories: [Arcade, Tecmo]
+categories: ["Arcade", "Tecmo"]
 tags: [nullobject.tecmo]
 ---
 Made with love by Josh Bassett, 2022.

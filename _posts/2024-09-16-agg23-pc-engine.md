@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: agg23.PC Engine - 1.0.1
 date: 2024-09-16
-categories: [Console, PC Engine]
+categories: ["Console", "PC Engine"]
 tags: [agg23.PC Engine]
 ---
 Port by agg23. Core by Gregory Estrade, srg320, and greyrogue

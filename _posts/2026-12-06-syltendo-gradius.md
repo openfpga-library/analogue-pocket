@@ -3,7 +3,7 @@ layout: post
 author: syltendo
 title: syltendo.gradius - 0.2.1
 date: 2026-12-06
-categories: [Arcade, Gradius]
+categories: ["Arcade", "Gradius"]
 tags: [syltendo.gradius]
 ---
 Gradius (Nemesis) for Analogue Pocket

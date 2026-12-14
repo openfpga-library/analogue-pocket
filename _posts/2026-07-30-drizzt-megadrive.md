@@ -3,7 +3,7 @@ layout: post
 author: drizzt
 title: drizzt.MegaDrive - 0.1.0
 date: 2026-07-30
-categories: [Console, Genesis]
+categories: ["Console", "Genesis"]
 tags: [drizzt.MegaDrive]
 ---
 Sega Mega Drive / Genesis for Analogue Pocket.

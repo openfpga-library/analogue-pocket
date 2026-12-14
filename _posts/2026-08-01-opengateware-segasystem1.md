@@ -3,7 +3,7 @@ layout: post
 author: opengateware
 title: opengateware.segasystem1 - 0.9.0
 date: 2026-08-01
-categories: [Arcade Multi, Sega System 1/2]
+categories: ["Arcade Multi", "Sega System 1/2"]
 tags: [opengateware.segasystem1]
 ---
 Sega System 1 / 2

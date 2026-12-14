@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.cadash - 0.2.0
 date: 2026-09-19
-categories: [Arcade, Cadash]
+categories: ["Arcade", "Cadash"]
 tags: [plasticbugs.cadash]
 ---
 Cadash

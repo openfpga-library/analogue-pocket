@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.toobin - 1.0.0
 date: 2026-10-17
-categories: [Arcade, Toobin']
+categories: ["Arcade", "Toobin'"]
 tags: [plasticbugs.toobin]
 ---
 Toobin'

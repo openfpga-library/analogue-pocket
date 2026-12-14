@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtajax - 529cc57
 date: 2025-09-26
-categories: [Arcade, jtajax]
+categories: ["Arcade", "jtajax"]
 tags: [jotego.jtajax]
 ---
 

@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.RampageWT - 0.1.0
 date: 2026-12-05
-categories: [Arcade, Rampage World Tour]
+categories: ["Arcade", "Rampage World Tour"]
 tags: [EmDav.RampageWT]
 ---
 Rampage World Tour arcade core for Analogue Pocket

@@ -3,7 +3,7 @@ layout: post
 author: fugudaro
 title: fugudaro.BrickBoy - 0.1.0
 date: 2026-08-05
-categories: [Handheld, Game Boy]
+categories: ["Handheld", "Game Boy"]
 tags: [fugudaro.BrickBoy]
 ---
 BrickBoy LCD simulation build.

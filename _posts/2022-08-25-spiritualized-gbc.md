@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.GBC - 1.3.0
 date: 2022-8-25
-categories: [Handheld, Game Boy Color]
+categories: ["Handheld", "Game Boy Color"]
 tags: [Spiritualized.GBC]
 ---
 Spiritualized GBC

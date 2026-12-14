@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.moomesa - 0.3.1
 date: 2026-10-13
-categories: [Arcade, Wild West C.O.W.-Boys of Moo Mesa]
+categories: ["Arcade", "Wild West C.O.W.-Boys of Moo Mesa"]
 tags: [plasticbugs.moomesa]
 ---
 Wild West C.O.W.-Boys of Moo Mesa

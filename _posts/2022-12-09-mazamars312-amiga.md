@@ -3,7 +3,7 @@ layout: post
 author: Mazamars312
 title: Mazamars312.Amiga - 0.0.6
 date: 2022-12-9
-categories: [Computer, Amiga]
+categories: ["Computer", "Amiga"]
 tags: [Mazamars312.Amiga]
 ---
 The Amiga 500 Core - Alpha core 0.0.5

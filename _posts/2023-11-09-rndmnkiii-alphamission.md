@@ -3,7 +3,7 @@ layout: post
 author: RndMnkIII
 title: RndMnkIII.alphamission - 1.0.0
 date: 2023-11-09
-categories: [Arcade, ASO - Armored Scrum Object]
+categories: ["Arcade", "ASO - Armored Scrum Object"]
 tags: [RndMnkIII.alphamission]
 ---
 alphamission

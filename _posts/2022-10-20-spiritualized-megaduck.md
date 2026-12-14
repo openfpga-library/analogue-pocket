@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Megaduck - 1.0.2
 date: 2022-10-20
-categories: [Handheld, Mega Duck]
+categories: ["Handheld", "Mega Duck"]
 tags: [Spiritualized.Megaduck]
 ---
 Spiritualized Megaduck

@@ -3,7 +3,7 @@ layout: post
 author: HtheB
 title: HtheB.Dstroy - 1.0.0
 date: 2026-10-13
-categories: [Others, Dstroy]
+categories: ["Others", "Dstroy"]
 tags: [HtheB.Dstroy]
 ---
 Dstroy is a fast maze-battle game about bombs, power-ups, monsters, and beautifully bad decisions. Break soft walls, collect bonuses, avoid your own explosions, and try to survive the chaos.

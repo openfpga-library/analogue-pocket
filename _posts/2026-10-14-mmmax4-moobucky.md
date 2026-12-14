@@ -3,7 +3,7 @@ layout: post
 author: mmmax4
 title: mmmax4.moobucky - 0.4.1
 date: 2026-10-14
-categories: [Arcade, moobucky]
+categories: ["Arcade", "moobucky"]
 tags: [mmmax4.moobucky]
 ---
 MooBucky 0.4.1 by mmmax4

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtsbaskt - 2d8b68f
 date: 2025-09-12
-categories: [Arcade, jtsbaskt]
+categories: ["Arcade", "jtsbaskt"]
 tags: [jotego.jtsbaskt]
 ---
 

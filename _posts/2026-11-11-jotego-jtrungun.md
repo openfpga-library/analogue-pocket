@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtrungun - ea0ef4e
 date: 2026-11-11
-categories: [Arcade, jtrungun]
+categories: ["Arcade", "jtrungun"]
 tags: [jotego.jtrungun]
 ---
 

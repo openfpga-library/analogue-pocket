@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtdd - 3166e72
 date: 2025-06-20
-categories: [Arcade, jtdd]
+categories: ["Arcade", "jtdd"]
 tags: [jotego.jtdd]
 ---
 

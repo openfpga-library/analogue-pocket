@@ -3,7 +3,7 @@ layout: post
 author: Mazamars312
 title: Mazamars312.Amiga_Analogizer - 0.3.2
 date: 2025-02-01
-categories: [Computer, Amiga]
+categories: ["Computer", "Amiga"]
 tags: [Mazamars312.Amiga_Analogizer]
 ---
 The Amiga Core - 0.2.1

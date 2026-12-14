@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtrastan - da8d0eb
 date: 2025-02-07
-categories: [Arcade, jtrastan]
+categories: ["Arcade", "jtrastan"]
 tags: [jotego.jtrastan]
 ---
 

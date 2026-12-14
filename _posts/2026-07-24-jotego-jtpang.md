@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtpang - 1312d91
 date: 2026-07-24
-categories: [Arcade, jtpang]
+categories: ["Arcade", "jtpang"]
 tags: [jotego.jtpang]
 ---
 

@@ -3,7 +3,7 @@ layout: post
 author: GuardianSoul
 title: GuardianSoul.PlayStation - 0.6.2
 date: 2026-12-05
-categories: [Console, PlayStation]
+categories: ["Console", "PlayStation"]
 tags: [GuardianSoul.PlayStation]
 ---
 PlayStation core for Analogue Pocket by GuardianSoul, based on the MiSTer PSX core.

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtflane - 38ddf4f
 date: 2026-07-05
-categories: [Arcade, jtflane]
+categories: ["Arcade", "jtflane"]
 tags: [jotego.jtflane]
 ---
 

@@ -3,7 +3,7 @@ layout: post
 author: Chainy
 title: Chainy.Model1 - 1.0.0
 date: 2026-12-06
-categories: [Arcade, Sega Model 1]
+categories: ["Arcade", "Sega Model 1"]
 tags: [Chainy.Model1]
 ---
 Sega Model 1 for the Analogue Pocket: Virtua Racing,

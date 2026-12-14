@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: agg23.GameAndWatch - 0.2.0
 date: 2023-06-30
-categories: [Handheld, Game and Watch]
+categories: ["Handheld", "Game and Watch"]
 tags: [agg23.GameAndWatch]
 ---
 Game and Watch

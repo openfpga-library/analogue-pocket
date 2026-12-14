@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Arcadia - 1.0.2
 date: 2022-10-20
-categories: [Console, Arcadia 2001]
+categories: ["Console", "Arcadia 2001"]
 tags: [Spiritualized.Arcadia]
 ---
 Spiritualized Arcadia 2001

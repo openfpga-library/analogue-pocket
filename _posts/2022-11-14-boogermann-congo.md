@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.congo - 0.1.0
 date: 2022-11-14
-categories: [Arcade, Congo Bongo]
+categories: ["Arcade", "Congo Bongo"]
 tags: [boogermann.congo]
 ---
 Congo Bongo is an isometric platform game and is Sega's take on Nintendo's legendary "Donkey Kong".

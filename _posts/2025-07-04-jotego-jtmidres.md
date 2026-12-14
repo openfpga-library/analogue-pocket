@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtmidres - 7525244
 date: 2025-07-04
-categories: [Arcade, jtmidres]
+categories: ["Arcade", "jtmidres"]
 tags: [jotego.jtmidres]
 ---
 

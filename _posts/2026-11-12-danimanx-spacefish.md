@@ -3,7 +3,7 @@ layout: post
 author: danimanx
 title: danimanx.SpaceFish - 1.0.0
 date: 2026-11-12
-categories: [Arcade, Taito F3 System]
+categories: ["Arcade", "Taito F3 System"]
 tags: [danimanx.SpaceFish]
 ---
 SpaceFish - Taito F3 System for Analogue Pocket

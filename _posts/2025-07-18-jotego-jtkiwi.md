@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtkiwi - b1d67ef
 date: 2025-07-18
-categories: [Arcade, jtkiwi]
+categories: ["Arcade", "jtkiwi"]
 tags: [jotego.jtkiwi]
 ---
 

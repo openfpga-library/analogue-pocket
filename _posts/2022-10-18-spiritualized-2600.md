@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.2600 - 1.0.0
 date: 2022-10-18
-categories: [Console, Atari VCS (2600)]
+categories: ["Console", "Atari VCS (2600)"]
 tags: [Spiritualized.2600]
 ---
 Spiritualized Atari 2600

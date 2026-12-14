@@ -3,7 +3,7 @@ layout: post
 author: janisc
 title: janisc.NGPC - 1.1.1
 date: 2026-10-06
-categories: [Handheld, Neo Geo Pocket Color]
+categories: ["Handheld", "Neo Geo Pocket Color"]
 tags: [janisc.NGPC]
 ---
 Neo Geo Pocket / Neo Geo Pocket Color

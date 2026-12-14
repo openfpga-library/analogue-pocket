@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: RndMnkIII.NES_Analogizer - 1.0.2
 date: 2025-02-11
-categories: [Console, NES]
+categories: ["Console", "NES"]
 tags: [RndMnkIII.NES_Analogizer]
 ---
 Modified to support the Analogizer adapter.

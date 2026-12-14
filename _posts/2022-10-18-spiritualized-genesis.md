@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Genesis - 1.0.8
 date: 2022-10-18
-categories: [Console, Genesis]
+categories: ["Console", "Genesis"]
 tags: [Spiritualized.Genesis]
 ---
 Spiritualized Genesis

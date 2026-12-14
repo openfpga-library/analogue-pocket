@@ -3,7 +3,7 @@ layout: post
 author: mmnbass
 title: mmnbass.System32 - 0.2.0
 date: 2026-11-24
-categories: [Arcade, Sega System 32]
+categories: ["Arcade", "Sega System 32"]
 tags: [mmnbass.System32]
 ---
 Sega System 32 for Analogue Pocket, v0.2.0.

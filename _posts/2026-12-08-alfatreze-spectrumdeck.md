@@ -3,7 +3,7 @@ layout: post
 author: alfatreze
 title: alfatreze.SpectrumDeck - 1.0.0
 date: 2026-12-08
-categories: [Computer, SpectrumDeck]
+categories: ["Computer", "SpectrumDeck"]
 tags: [alfatreze.SpectrumDeck]
 ---
 SpectrumDeck (1.0.0)

@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.galaga - 0.1.0
 date: 2022-09-03
-categories: [Arcade, Galaga]
+categories: ["Arcade", "Galaga"]
 tags: [boogermann.galaga]
 ---
 Galaga is a 1981 fixed shooter arcade video game developed and published by Namco. In North America, it was released by Midway Manufacturing.

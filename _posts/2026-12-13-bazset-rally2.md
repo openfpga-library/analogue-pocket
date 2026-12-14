@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.Rally2 - 1.0.1
 date: 2026-12-13
-categories: [Arcade, Great 1000 Miles Rally 2]
+categories: ["Arcade", "Great 1000 Miles Rally 2"]
 tags: [bazset.Rally2]
 ---
 Great 1000 Miles Rally 2 (Kaneko, 1995)

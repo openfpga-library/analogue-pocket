@@ -3,7 +3,7 @@ layout: post
 author: bertrandom
 title: bertrandom.SkyRoads - 0.2.3
 date: 2026-11-24
-categories: [Computer, SkyRoads]
+categories: ["Computer", "SkyRoads"]
 tags: [bertrandom.SkyRoads]
 ---
 SkyRoads (c) 1993 Bluemoon Interactive, freeware: the full game is a free

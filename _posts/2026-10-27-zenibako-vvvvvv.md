@@ -3,7 +3,7 @@ layout: post
 author: zenibako
 title: zenibako.vvvvvv - 0.1.1
 date: 2026-10-27
-categories: [Computer, VVVVVV]
+categories: ["Computer", "VVVVVV"]
 tags: [zenibako.vvvvvv]
 ---
 VVVVVV for Analogue Pocket / openfpgaOS (altered port).

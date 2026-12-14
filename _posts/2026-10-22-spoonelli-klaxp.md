@@ -3,7 +3,7 @@ layout: post
 author: spoonelli
 title: spoonelli.klaxp - 0.3.0
 date: 2026-10-22
-categories: [Arcade, Klax (proto)]
+categories: ["Arcade", "Klax (proto)"]
 tags: [spoonelli.klaxp]
 ---
 Klax - Atari's unreleased prototypes (1989), on the "Escape" hardware

@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Gamate - 1.0.2
 date: 2022-10-22
-categories: [Handheld, Gamate]
+categories: ["Handheld", "Gamate"]
 tags: [Spiritualized.Gamate]
 ---
 Spiritualized Gamate

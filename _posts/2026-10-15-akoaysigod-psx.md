@@ -3,7 +3,7 @@ layout: post
 author: akoaysigod
 title: akoaysigod.PSX - 0.1.4
 date: 2026-10-15
-categories: [Console, PlayStation]
+categories: ["Console", "PlayStation"]
 tags: [akoaysigod.PSX]
 ---
 PlayStation for the Analogue Pocket, based on the PSX_MiSTer core (GPL-2), trimmed to fit the Pocket's FPGA:

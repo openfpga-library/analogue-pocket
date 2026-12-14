@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtcontra - f8194e6
 date: 2026-06-12
-categories: [Arcade, jtcontra]
+categories: ["Arcade", "jtcontra"]
 tags: [jotego.jtcontra]
 ---
 

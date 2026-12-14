@@ -3,7 +3,7 @@ layout: post
 author: antongale
 title: antongale.performan - 0.1.1
 date: 2023-01-22
-categories: [Arcade, Performan]
+categories: ["Arcade", "Performan"]
 tags: [antongale.performan]
 ---
 Note: You must provide your own roms to use this core.

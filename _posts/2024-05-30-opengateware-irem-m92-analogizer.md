@@ -3,7 +3,7 @@ layout: post
 author: opengateware
 title: opengateware.irem_m92_Analogizer - 1.0.1
 date: 2024-05-30
-categories: [Arcade Multi, Irem M92]
+categories: ["Arcade Multi", "Irem M92"]
 tags: [opengateware.irem_m92_Analogizer]
 ---
 Launched by Irem in 1991, the M92 was an advanced arcade system that offered robust graphics and sound capabilities.

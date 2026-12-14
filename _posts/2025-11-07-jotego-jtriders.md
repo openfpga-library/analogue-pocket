@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtriders - 3a50caa
 date: 2025-11-07
-categories: [Arcade, jtriders]
+categories: ["Arcade", "jtriders"]
 tags: [jotego.jtriders]
 ---
 

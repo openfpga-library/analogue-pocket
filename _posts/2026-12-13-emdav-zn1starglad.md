@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.ZN1StarGlad - 0.3.0
 date: 2026-12-13
-categories: [Arcade, Star Gladiator]
+categories: ["Arcade", "Star Gladiator"]
 tags: [EmDav.ZN1StarGlad]
 ---
 Star Gladiator

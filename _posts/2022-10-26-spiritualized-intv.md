@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Intv - 1.0.2
 date: 2022-10-26
-categories: [Console, Intellivision]
+categories: ["Console", "Intellivision"]
 tags: [Spiritualized.Intv]
 ---
 Spiritualized Intellivision

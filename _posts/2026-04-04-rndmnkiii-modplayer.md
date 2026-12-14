@@ -3,7 +3,7 @@ layout: post
 author: RndMnkIII
 title: RndMnkIII.ModPlayer - 0.1
 date: 2026-04-04
-categories: [Computer, ModPlayer]
+categories: ["Computer", "ModPlayer"]
 tags: [RndMnkIII.ModPlayer]
 ---
 ModPlayer by RndMnkIII. 2026

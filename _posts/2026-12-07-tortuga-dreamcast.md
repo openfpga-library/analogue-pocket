@@ -3,7 +3,7 @@ layout: post
 author: tortuga
 title: tortuga.Dreamcast - 0.1
 date: 2026-12-07
-categories: [Console, Dreamcast]
+categories: ["Console", "Dreamcast"]
 tags: [tortuga.Dreamcast]
 ---
 Pocket Dreamcast v0.1: Proof of Concept

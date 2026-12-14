@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtkunio - d4502bb
 date: 2026-01-02
-categories: [Arcade, jtkunio]
+categories: ["Arcade", "jtkunio"]
 tags: [jotego.jtkunio]
 ---
 

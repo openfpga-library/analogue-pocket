@@ -3,7 +3,7 @@ layout: post
 author: M4chanic
 title: M4chanic.PocketVGM - 0.2.60
 date: 2026-12-12
-categories: [Music, PocketVGM]
+categories: ["Music", "PocketVGM"]
 tags: [M4chanic.PocketVGM]
 ---
 PocketVGM by M4chanic

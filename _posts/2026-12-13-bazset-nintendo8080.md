@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.Nintendo8080 - 1.0.1
 date: 2026-12-13
-categories: [Arcade Multi, Nintendo 8080 Arcade Collection]
+categories: ["Arcade Multi", "Nintendo 8080 Arcade Collection"]
 tags: [bazset.Nintendo8080]
 ---
 Nintendo 8080 Arcade Collection (1979-1980)

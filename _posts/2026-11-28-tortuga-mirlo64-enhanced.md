@@ -3,7 +3,7 @@ layout: post
 author: tortuga
 title: tortuga.Mirlo64 Enhanced - 1.0.2 Enhanced
 date: 2026-11-28
-categories: [Console, Nintendo 64]
+categories: ["Console", "Nintendo 64"]
 tags: [tortuga.Mirlo64 Enhanced]
 ---
 MIRLO 64 Enhanced: A Nintendo 64 core for the Analogue Pocket, with the RSP at 93.75 MHz and twice the VR4300's CPU caches.

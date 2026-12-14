@@ -3,7 +3,7 @@ layout: post
 author: syltendo
 title: syltendo.quarth - 0.1.2
 date: 2026-12-06
-categories: [Arcade, Quarth]
+categories: ["Arcade", "Quarth"]
 tags: [syltendo.quarth]
 ---
 Quarth (Block Hole) for Analogue Pocket

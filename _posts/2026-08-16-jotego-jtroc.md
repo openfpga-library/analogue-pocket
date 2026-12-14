@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtroc - 1ef3a7b
 date: 2026-08-16
-categories: [Arcade, jtroc]
+categories: ["Arcade", "jtroc"]
 tags: [jotego.jtroc]
 ---
 

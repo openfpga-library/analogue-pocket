@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.IkkiSunsoft - 1.0.0
 date: 2026-12-12
-categories: [Arcade Multi, Sunsoft Arcade Collection]
+categories: ["Arcade Multi", "Sunsoft Arcade Collection"]
 tags: [bazset.IkkiSunsoft]
 ---
 Sunsoft Arcade Collection (1983-1985)

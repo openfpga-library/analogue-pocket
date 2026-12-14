@@ -3,7 +3,7 @@ layout: post
 author: Miasmark
 title: Miasmark.Intellivision - 1.0.6
 date: 2026-11-11
-categories: [Console, Intellivision]
+categories: ["Console", "Intellivision"]
 tags: [Miasmark.Intellivision]
 ---
 Mattel Intellivision for Analogue Pocket

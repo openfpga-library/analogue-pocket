@@ -3,7 +3,7 @@ layout: post
 author: drizzt
 title: drizzt.SMS - 1.2.2
 date: 2026-06-18
-categories: [Console, Master System]
+categories: ["Console", "Master System"]
 tags: [drizzt.SMS]
 ---
 Sega Master System / Game Gear / SG-1000 for Analogue Pocket.

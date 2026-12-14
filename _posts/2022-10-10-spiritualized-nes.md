@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.NES - 1.0.0
 date: 2022-10-10
-categories: [Console, NES]
+categories: ["Console", "NES"]
 tags: [Spiritualized.NES]
 ---
 Spiritualized NES

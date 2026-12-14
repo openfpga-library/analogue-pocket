@@ -3,7 +3,7 @@ layout: post
 author: armyofgnomes
 title: armyofgnomes.32X - 0.4.3
 date: 2026-10-02
-categories: [Console, 32X]
+categories: ["Console", "32X"]
 tags: [armyofgnomes.32X]
 ---
 Sega 32X and Genesis / Mega Drive core for Analogue Pocket (work in progress).

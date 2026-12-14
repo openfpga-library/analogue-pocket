@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.Dooyong - 1.0.0
 date: 2026-12-12
-categories: [Arcade Multi, Dooyong Arcade]
+categories: ["Arcade Multi", "Dooyong Arcade"]
 tags: [bazset.Dooyong]
 ---
 Dooyong Arcade (Dooyong, 1990)

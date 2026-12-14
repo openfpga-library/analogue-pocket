@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.bbcmicro - 0.4.1
 date: 2026-10-13
-categories: [Computer, BBC Micro]
+categories: ["Computer", "BBC Micro"]
 tags: [plasticbugs.bbcmicro]
 ---
 BBC Micro

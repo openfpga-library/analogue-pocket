@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.SuperGB - 1.0.3
 date: 2022-10-28
-categories: [Console, Super Gameboy]
+categories: ["Console", "Super Gameboy"]
 tags: [Spiritualized.SuperGB]
 ---
 Spiritualized Super Gameboy

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtninja - 1be22f1
 date: 2026-08-09
-categories: [Arcade, jtninja]
+categories: ["Arcade", "jtninja"]
 tags: [jotego.jtninja]
 ---
 

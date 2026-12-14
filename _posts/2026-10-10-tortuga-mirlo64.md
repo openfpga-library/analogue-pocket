@@ -3,7 +3,7 @@ layout: post
 author: tortuga
 title: tortuga.Mirlo64 - 0.1
 date: 2026-10-10
-categories: [Console, Mirlo]
+categories: ["Console", "Mirlo"]
 tags: [tortuga.Mirlo64]
 ---
 MIRLO64: Nintendo 64 games on the Analogue Pocket.

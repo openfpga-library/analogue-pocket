@@ -3,7 +3,7 @@ layout: post
 author: Mazamars312
 title: Mazamars312.Amiga - 0.2.3
 date: 2024-01-18
-categories: [Computer, Amiga]
+categories: ["Computer", "Amiga"]
 tags: [Mazamars312.Amiga]
 ---
 Amiga Core for Analogue Pocket

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtcps15 - 3eb462a
 date: 2025-10-31
-categories: [Arcade, jtcps15]
+categories: ["Arcade", "jtcps15"]
 tags: [jotego.jtcps15]
 ---
 

@@ -24,7 +24,7 @@ module Jekyll
         author: #{@author}
         title: #{@title}
         date: #{@date}
-        categories: [#{@categories.join(', ')}]
+        categories: [#{@categories.map(&:dump).join(', ')}]
         tags: [#{@tags.join(', ')}]
         ---
         #{@content}

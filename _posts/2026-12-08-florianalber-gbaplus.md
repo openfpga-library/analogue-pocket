@@ -3,7 +3,7 @@ layout: post
 author: florianalber
 title: florianalber.GBAPlus - 0.2.0
 date: 2026-12-08
-categories: [Handheld, Game Boy Advance]
+categories: ["Handheld", "Game Boy Advance"]
 tags: [florianalber.GBAPlus]
 ---
 GBA Plus

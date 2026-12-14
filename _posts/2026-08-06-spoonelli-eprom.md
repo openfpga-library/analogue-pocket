@@ -3,7 +3,7 @@ layout: post
 author: spoonelli
 title: spoonelli.eprom - 0.1.0
 date: 2026-08-06
-categories: [Arcade, Esc Robot Monst]
+categories: ["Arcade", "Esc Robot Monst"]
 tags: [spoonelli.eprom]
 ---
 Atari Dual 68k (Escape from the Planet of the Robot Monsters, 1989)

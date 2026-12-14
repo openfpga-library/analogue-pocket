@@ -3,7 +3,7 @@ layout: post
 author: frazilpop
 title: frazilpop.Genesis - 1.0.1
 date: 2026-11-16
-categories: [Console, Genesis]
+categories: ["Console", "Genesis"]
 tags: [frazilpop.Genesis]
 ---
 Sega Genesis / Mega Drive core

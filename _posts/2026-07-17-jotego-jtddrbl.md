@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtddrbl - 37de44e
 date: 2026-07-17
-categories: [Arcade, jtddrbl]
+categories: ["Arcade", "jtddrbl"]
 tags: [jotego.jtddrbl]
 ---
 

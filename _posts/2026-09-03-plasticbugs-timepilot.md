@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.timepilot - 0.2.0
 date: 2026-09-03
-categories: [Arcade, Time Pilot]
+categories: ["Arcade", "Time Pilot"]
 tags: [plasticbugs.timepilot]
 ---
 Time Pilot (Konami, 1982)

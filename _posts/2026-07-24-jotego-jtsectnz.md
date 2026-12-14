@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtsectnz - 1312d91
 date: 2026-07-24
-categories: [Arcade, jtsectnz]
+categories: ["Arcade", "jtsectnz"]
 tags: [jotego.jtsectnz]
 ---
 

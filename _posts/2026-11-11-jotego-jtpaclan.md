@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtpaclan - ea0ef4e
 date: 2026-11-11
-categories: [Arcade, jtpaclan]
+categories: ["Arcade", "jtpaclan"]
 tags: [jotego.jtpaclan]
 ---
 

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtajax - 87c63b9
 date: 2025-10-24
-categories: [Arcade, jtajax]
+categories: ["Arcade", "jtajax"]
 tags: [jotego.jtajax]
 ---
 

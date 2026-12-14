@@ -3,7 +3,7 @@ layout: post
 author: kroy
 title: kroy.CartTools - 0.9999.ed18b9b
 date: 2026-09-02
-categories: [Tools, Cartridge Tools]
+categories: ["Tools", "Cartridge Tools"]
 tags: [kroy.CartTools]
 ---
 openFPGA-CartTools

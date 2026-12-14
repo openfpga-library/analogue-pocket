@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.BonzeAdventure - 1.0.1
 date: 2026-12-13
-categories: [Arcade, Bonze Adventure]
+categories: ["Arcade", "Bonze Adventure"]
 tags: [bazset.BonzeAdventure]
 ---
 Bonze Adventure (Taito, 1988)

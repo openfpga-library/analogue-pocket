@@ -3,7 +3,7 @@ layout: post
 author: frazilpop
 title: frazilpop.Great 1000 Miles Rally - 1.1.1
 date: 2026-11-17
-categories: [Arcade, Great 1000 Miles Rally]
+categories: ["Arcade", "Great 1000 Miles Rally"]
 tags: [frazilpop.Great 1000 Miles Rally]
 ---
 Kaneko 16-bit arcade hardware (Great 1000 Miles Rally board)

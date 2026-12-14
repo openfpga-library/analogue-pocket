@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Adventurevision - 1.0.2
 date: 2022-10-22
-categories: [Handheld, Adventure Vision]
+categories: ["Handheld", "Adventure Vision"]
 tags: [Spiritualized.Adventurevision]
 ---
 Spiritualized Adventure Vision

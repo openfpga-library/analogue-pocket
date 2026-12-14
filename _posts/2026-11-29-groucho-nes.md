@@ -3,7 +3,7 @@ layout: post
 author: groucho
 title: groucho.NES - 1.2.0
 date: 2026-11-29
-categories: [Console, NES]
+categories: ["Console", "NES"]
 tags: [groucho.NES]
 ---
 NES by groucho: derivative of agg23's Pocket port and MiSTer's NES core.

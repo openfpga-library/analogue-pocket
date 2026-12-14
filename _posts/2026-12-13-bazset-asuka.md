@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.Asuka - 1.0.3
 date: 2026-12-13
-categories: [Arcade, Asuka Shoot 'em Up Collection]
+categories: ["Arcade", "Asuka Shoot 'em Up Collection"]
 tags: [bazset.Asuka]
 ---
 Asuka Shoot 'em Up Collection 1.0.3

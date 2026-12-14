@@ -3,7 +3,7 @@ layout: post
 author: neoge
 title: neoge.MP3Player - 0.3.2
 date: 2026-07-19
-categories: [Media, MP3 Player]
+categories: ["Media", "MP3 Player"]
 tags: [neoge.MP3Player]
 ---
 A pure hardware MP3 player for the Analogue Pocket. The FPGA does all of the decoding. There is no soft CPU and no firmware.

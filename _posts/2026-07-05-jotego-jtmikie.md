@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtmikie - 38ddf4f
 date: 2026-07-05
-categories: [Arcade, jtmikie]
+categories: ["Arcade", "jtmikie"]
 tags: [jotego.jtmikie]
 ---
 

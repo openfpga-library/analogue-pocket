@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.GG - 1.2.0
 date: 2022-08-25
-categories: [Handheld, Game Gear]
+categories: ["Handheld", "Game Gear"]
 tags: [Spiritualized.GG]
 ---
 Spiritualized GG

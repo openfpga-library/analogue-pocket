@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.IremM62 - 1.0.0
 date: 2026-12-12
-categories: [Arcade Multi, Irem M62]
+categories: ["Arcade Multi", "Irem M62"]
 tags: [bazset.IremM62]
 ---
 Irem M62 (Irem, 1984-1986)

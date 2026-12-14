@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.PGMType1 - 0.0.2
 date: 2026-12-08
-categories: [Arcade Multi, IGS PolyGame Master]
+categories: ["Arcade Multi", "IGS PolyGame Master"]
 tags: [EmDav.PGMType1]
 ---
 **IGS PolyGame Master for Analogue Pocket** by EmDav and wolf.

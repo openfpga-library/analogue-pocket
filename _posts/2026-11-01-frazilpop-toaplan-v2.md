@@ -3,7 +3,7 @@ layout: post
 author: frazilpop
 title: frazilpop.Toaplan V2 - 1.0.1
 date: 2026-11-01
-categories: [Arcade Multi, Toaplan V2]
+categories: ["Arcade Multi", "Toaplan V2"]
 tags: [frazilpop.Toaplan V2]
 ---
 Toaplan Version 2 board with V25 sound.

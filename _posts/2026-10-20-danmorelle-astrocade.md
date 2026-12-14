@@ -3,7 +3,7 @@ layout: post
 author: danmorelle
 title: danmorelle.Astrocade - 0.1.0
 date: 2026-10-20
-categories: [Console, Astrocade]
+categories: ["Console", "Astrocade"]
 tags: [danmorelle.Astrocade]
 ---
 Bally Astrocade for Analogue Pocket.

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtbubl - 1312d91
 date: 2026-07-24
-categories: [Arcade, jtbubl]
+categories: ["Arcade", "jtbubl"]
 tags: [jotego.jtbubl]
 ---
 

@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Gameking - 1.0.3
 date: 2022-10-22
-categories: [Handheld, GameKing]
+categories: ["Handheld", "GameKing"]
 tags: [Spiritualized.Gameking]
 ---
 Spiritualized Game King

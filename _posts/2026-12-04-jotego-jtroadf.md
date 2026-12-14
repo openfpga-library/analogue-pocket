@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtroadf - e379464
 date: 2026-12-04
-categories: [Arcade, jtroadf]
+categories: ["Arcade", "jtroadf"]
 tags: [jotego.jtroadf]
 ---
 

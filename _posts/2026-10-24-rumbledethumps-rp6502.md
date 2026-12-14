@@ -3,7 +3,7 @@ layout: post
 author: Rumbledethumps
 title: Rumbledethumps.RP6502 - 0.41
 date: 2026-10-24
-categories: [Computer, Picocomputer 6502]
+categories: ["Computer", "Picocomputer 6502"]
 tags: [Rumbledethumps.RP6502]
 ---
 Rumbledethumps' Picocomputer 6502

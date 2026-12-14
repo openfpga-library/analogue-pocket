@@ -3,7 +3,7 @@ layout: post
 author: cjchand
 title: cjchand.Mattel Football II - 1.0.1
 date: 2026-08-07
-categories: [Handheld, Mattel Football II]
+categories: ["Handheld", "Mattel Football II"]
 tags: [cjchand.Mattel Football II]
 ---
 Mattel Football II

@@ -3,7 +3,7 @@ layout: post
 author: antongale
 title: antongale.slapfight_Analogizer - <1.0.1>
 date: <2024-11-27>
-categories: [Arcade, Slap Fight]
+categories: ["Arcade", "Slap Fight"]
 tags: [antongale.slapfight_Analogizer]
 ---
 Note: You must provide your own roms to use this core.

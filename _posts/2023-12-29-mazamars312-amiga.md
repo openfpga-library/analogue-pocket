@@ -3,7 +3,7 @@ layout: post
 author: Mazamars312
 title: Mazamars312.Amiga - 0.1.2
 date: 2023-12-29
-categories: [Computer, Amiga]
+categories: ["Computer", "Amiga"]
 tags: [Mazamars312.Amiga]
 ---
 The Amiga Core - Alpha core 0.1.0

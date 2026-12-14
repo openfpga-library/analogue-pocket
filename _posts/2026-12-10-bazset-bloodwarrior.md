@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.BloodWarrior - 0.1.0
 date: 2026-12-10
-categories: [Arcade, Blood Warrior]
+categories: ["Arcade", "Blood Warrior"]
 tags: [bazset.BloodWarrior]
 ---
 Blood Warrior (Kaneko, 1994)

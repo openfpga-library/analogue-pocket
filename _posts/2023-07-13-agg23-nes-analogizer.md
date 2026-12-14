@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: agg23.NES_Analogizer - 1.0.1
 date: 2023-07-13
-categories: [Console, NES]
+categories: ["Console", "NES"]
 tags: [agg23.NES_Analogizer]
 ---
 Modified to support the Analogizer adapter.

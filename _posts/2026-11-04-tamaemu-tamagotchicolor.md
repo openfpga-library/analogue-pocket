@@ -3,7 +3,7 @@ layout: post
 author: tamaemu
 title: tamaemu.TamagotchiColor - 0.5.0
 date: 2026-11-04
-categories: [Handheld, Tamagotchi (Color)]
+categories: ["Handheld", "Tamagotchi (Color)"]
 tags: [tamaemu.TamagotchiColor]
 ---
 Tamagotchi Color for Analogue Pocket

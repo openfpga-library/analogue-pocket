@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtsf - 1ef3a7b
 date: 2026-08-16
-categories: [Arcade, jtsf]
+categories: ["Arcade", "jtsf"]
 tags: [jotego.jtsf]
 ---
 

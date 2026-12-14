@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.stunrun - 0.1.1
 date: 2026-09-03
-categories: [Arcade, S.T.U.N. Runner]
+categories: ["Arcade", "S.T.U.N. Runner"]
 tags: [plasticbugs.stunrun]
 ---
 S.T.U.N. Runner (Atari Games, 1989)

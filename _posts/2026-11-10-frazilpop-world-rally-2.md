@@ -3,7 +3,7 @@ layout: post
 author: frazilpop
 title: frazilpop.World Rally 2 - 1.0.0
 date: 2026-11-10
-categories: [Arcade, World Rally 2]
+categories: ["Arcade", "World Rally 2"]
 tags: [frazilpop.World Rally 2]
 ---
 Gaelco World Rally 2 board: MC68000 and DS5002FP @ 13 MHz, GAE1 video and 7-channel PCM sound

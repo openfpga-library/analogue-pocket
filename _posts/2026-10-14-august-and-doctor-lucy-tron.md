@@ -3,7 +3,7 @@ layout: post
 author: August and Doctor Lucy
 title: August and Doctor Lucy.Tron - 0.2.0
 date: 2026-10-14
-categories: [Arcade, Tron]
+categories: ["Arcade", "Tron"]
 tags: [August and Doctor Lucy.Tron]
 ---
 TRON - Version 0.2.0

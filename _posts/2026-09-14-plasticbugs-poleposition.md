@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.poleposition - 0.1.1
 date: 2026-09-14
-categories: [Arcade, Pole Position]
+categories: ["Arcade", "Pole Position"]
 tags: [plasticbugs.poleposition]
 ---
 Pole Position (Namco, 1982)

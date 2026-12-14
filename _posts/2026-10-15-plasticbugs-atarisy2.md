@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.atarisy2 - 0.4.0
 date: 2026-10-15
-categories: [Arcade Multi, Atari System 2]
+categories: ["Arcade Multi", "Atari System 2"]
 tags: [plasticbugs.atarisy2]
 ---
 Atari System 2 (Atari Games, 1984-87)

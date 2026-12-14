@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtkiwi - 3b2a2fa
 date: 2024-12-14
-categories: [Arcade, jtkiwi]
+categories: ["Arcade", "jtkiwi"]
 tags: [jotego.jtkiwi]
 ---
 

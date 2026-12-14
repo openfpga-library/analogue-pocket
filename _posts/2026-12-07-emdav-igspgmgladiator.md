@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.IGSPGMGladiator - 0.0.6
 date: 2026-12-07
-categories: [Arcade Multi, IGS PolyGame Master]
+categories: ["Arcade Multi", "IGS PolyGame Master"]
 tags: [EmDav.IGSPGMGladiator]
 ---
 **IGS PolyGame Master for Analogue Pocket** by EmDav and wolf.

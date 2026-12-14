@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.BRapBoys - 0.1.0-m15
 date: 2026-12-10
-categories: [Arcade, B.Rap Boys]
+categories: ["Arcade", "B.Rap Boys"]
 tags: [bazset.BRapBoys]
 ---
 B.Rap Boys (Kaneko, 1992)

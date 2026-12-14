@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jttora - e379464
 date: 2026-12-04
-categories: [Arcade, jttora]
+categories: ["Arcade", "jttora"]
 tags: [jotego.jttora]
 ---
 

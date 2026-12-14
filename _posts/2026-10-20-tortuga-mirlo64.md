@@ -3,7 +3,7 @@ layout: post
 author: tortuga
 title: tortuga.Mirlo64 - 0.3
 date: 2026-10-20
-categories: [Console, Nintendo 64]
+categories: ["Console", "Nintendo 64"]
 tags: [tortuga.Mirlo64]
 ---
 MIRLO 64: A Nintendo 64 core for the Analogue Pocket.

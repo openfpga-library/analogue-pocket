@@ -3,7 +3,7 @@ layout: post
 author: RndMnkIII
 title: RndMnkIII.NES_Analogizer - 1.0.4
 date: 2025-03-05
-categories: [Console, NES]
+categories: ["Console", "NES"]
 tags: [RndMnkIII.NES_Analogizer]
 ---
 Modified to support the Analogizer adapter by RndMnkIII: uses analogizer.bin configuration file from /Assets/analogizer/common. Use Pupdate or AnalogizerConfigurator

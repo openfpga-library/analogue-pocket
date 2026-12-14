@@ -3,7 +3,7 @@ layout: post
 author: MorganVieira
 title: MorganVieira.Rally-X - 1.5.3
 date: 2026-08-17
-categories: [Arcade, Rally-X]
+categories: ["Arcade", "Rally-X"]
 tags: [MorganVieira.Rally-X]
 ---
 Rally-X is a maze-chase arcade game developed by Namco. The player drives a car through a scrolling maze and collects every flag while enemy cars give chase. A limited smoke screen holds them off, and a radar tracks both the flags and the chasers.

@@ -3,7 +3,7 @@ layout: post
 author: GuardianSoul
 title: GuardianSoul.PlayStation - 0.5.1
 date: 2026-10-15
-categories: [Console, PlayStation]
+categories: ["Console", "PlayStation"]
 tags: [GuardianSoul.PlayStation]
 ---
 PlayStation core for Analogue Pocket, by GuardianSoul.

@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.punchout - 0.5.0
 date: 2026-09-08
-categories: [Arcade, Punch-Out!!]
+categories: ["Arcade", "Punch-Out!!"]
 tags: [plasticbugs.punchout]
 ---
 Punch-Out!! / Super Punch-Out!! /

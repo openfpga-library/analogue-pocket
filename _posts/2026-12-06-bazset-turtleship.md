@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.TurtleShip - B01
 date: 2026-12-06
-categories: [Arcade, Turtle Ship]
+categories: ["Arcade", "Turtle Ship"]
 tags: [bazset.TurtleShip]
 ---
 Turtle Ship (Philko, 1988)

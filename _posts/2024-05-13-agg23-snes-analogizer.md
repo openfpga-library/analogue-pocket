@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: agg23.SNES_Analogizer - 1.0
 date: 2024-05-13
-categories: [Console, SNES]
+categories: ["Console", "SNES"]
 tags: [agg23.SNES_Analogizer]
 ---
 Port by agg23. Core by srg320.

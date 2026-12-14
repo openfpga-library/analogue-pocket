@@ -3,7 +3,7 @@ layout: post
 author: tortuga
 title: tortuga.Mirlo64 Enhanced - 1.0 Enhanced
 date: 2026-11-23
-categories: [Console, Nintendo 64]
+categories: ["Console", "Nintendo 64"]
 tags: [tortuga.Mirlo64 Enhanced]
 ---
 MIRLO 64 Enhanced: A Nintendo 64 core for the Analogue Pocket, with the RSP and the RDP at 93.75 MHz.

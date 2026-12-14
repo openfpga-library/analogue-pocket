@@ -3,7 +3,7 @@ layout: post
 author: danifunker
 title: danifunker.MacLC - 1.1.3
 date: 2026-08-22
-categories: [Computer, Macintosh LC]
+categories: ["Computer", "Macintosh LC"]
 tags: [danifunker.MacLC]
 ---
 Macintosh LC for Analogue Pocket

@@ -3,7 +3,7 @@ layout: post
 author: BarabashkaD
 title: BarabashkaD.Radio86RK - 0.9.0
 date: 2026-11-14
-categories: [Computer, Radio-86RK]
+categories: ["Computer", "Radio-86RK"]
 tags: [BarabashkaD.Radio86RK]
 ---
 Radio-86RK for Analogue Pocket: the original's 16 MHz timing, CPU 1.778 MHz, 50 Hz frames.

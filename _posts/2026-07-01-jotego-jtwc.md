@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtwc - 6cab786
 date: 2026-07-01
-categories: [Arcade, jtwc]
+categories: ["Arcade", "jtwc"]
 tags: [jotego.jtwc]
 ---
 

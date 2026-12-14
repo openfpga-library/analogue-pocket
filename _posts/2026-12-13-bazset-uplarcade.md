@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.UPLArcade - 1.0.0
 date: 2026-12-13
-categories: [Arcade Multi, UPL Arcade Collection]
+categories: ["Arcade Multi", "UPL Arcade Collection"]
 tags: [bazset.UPLArcade]
 ---
 UPL Arcade Collection - 1.0.0 (P010)

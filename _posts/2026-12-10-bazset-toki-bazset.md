@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.toki_bazset - 0.24.4
 date: 2026-12-10
-categories: [Arcade, Toki]
+categories: ["Arcade", "Toki"]
 tags: [bazset.toki_bazset]
 ---
 Toki (TAD Corporation, 1989)

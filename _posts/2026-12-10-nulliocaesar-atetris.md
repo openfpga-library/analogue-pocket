@@ -3,7 +3,7 @@ layout: post
 author: nulliocaesar
 title: nulliocaesar.ATetris - 0.1.0
 date: 2026-12-10
-categories: [Arcade, Tetris (Atari)]
+categories: ["Arcade", "Tetris (Atari)"]
 tags: [nulliocaesar.ATetris]
 ---
 Atari Tetris (Atari Games, 1988) arcade core for the Analogue Pocket.

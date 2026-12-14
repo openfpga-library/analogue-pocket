@@ -3,7 +3,7 @@ layout: post
 author: mmnbass
 title: mmnbass.Jaguar - 0.1.2
 date: 2026-10-27
-categories: [Console, Atari Jaguar]
+categories: ["Console", "Atari Jaguar"]
 tags: [mmnbass.Jaguar]
 ---
 Atari Jaguar (cartridge games) for Analogue Pocket.

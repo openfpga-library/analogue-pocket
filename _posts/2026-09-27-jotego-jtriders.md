@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtriders - 753eda9
 date: 2026-09-27
-categories: [Arcade, jtriders]
+categories: ["Arcade", "jtriders"]
 tags: [jotego.jtriders]
 ---
 

@@ -3,7 +3,7 @@ layout: post
 author: zenibako
 title: zenibako.Butterscotch - 0.7.5
 date: 2026-10-19
-categories: [Computer, Butterscotch]
+categories: ["Computer", "Butterscotch"]
 tags: [zenibako.Butterscotch]
 ---
 Butterscotch Pocket (unofficial)

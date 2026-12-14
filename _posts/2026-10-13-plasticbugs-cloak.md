@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.cloak - 0.2.1
 date: 2026-10-13
-categories: [Arcade, Cloak & Dagger]
+categories: ["Arcade", "Cloak & Dagger"]
 tags: [plasticbugs.cloak]
 ---
 Cloak & Dagger (Atari, 1983)

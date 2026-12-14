@@ -3,7 +3,7 @@ layout: post
 author: maxhoov
 title: maxhoov.VirtualBoy - 0.1.0
 date: 2026-09-22
-categories: [Console, Virtual Boy]
+categories: ["Console", "Virtual Boy"]
 tags: [maxhoov.VirtualBoy]
 ---
 Virtual Boy - experimental Pocket port

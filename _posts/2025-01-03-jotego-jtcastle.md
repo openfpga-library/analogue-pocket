@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtcastle - 
 date: 2025-01-03
-categories: [Arcade, jtcastle]
+categories: ["Arcade", "jtcastle"]
 tags: [jotego.jtcastle]
 ---
 

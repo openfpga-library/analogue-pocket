@@ -3,7 +3,7 @@ layout: post
 author: Mazamars312
 title: Mazamars312.PC Engine CD_Analogizer - 1.0.3
 date: 2025-01-04
-categories: [Console, PC Engine CD]
+categories: ["Console", "PC Engine CD"]
 tags: [Mazamars312.PC Engine CD_Analogizer]
 ---
 Adapted for Analogizer by RndMnkIII

@@ -3,7 +3,7 @@ layout: post
 author: RndMnkIII
 title: RndMnkIII.MiraxPocket - 0.3
 date: 2026-09-26
-categories: [Arcade, Mirax]
+categories: ["Arcade", "Mirax"]
 tags: [RndMnkIII.MiraxPocket]
 ---
 Mirax Pocket Core

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtwc - 4972fce
 date: 2026-09-20
-categories: [Arcade, jtwc]
+categories: ["Arcade", "jtwc"]
 tags: [jotego.jtwc]
 ---
 

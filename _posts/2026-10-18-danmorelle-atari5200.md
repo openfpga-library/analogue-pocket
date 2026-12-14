@@ -3,7 +3,7 @@ layout: post
 author: danmorelle
 title: danmorelle.Atari5200 - 0.1.0
 date: 2026-10-18
-categories: [Console, Atari 5200]
+categories: ["Console", "Atari 5200"]
 tags: [danmorelle.Atari5200]
 ---
 Atari 5200 SuperSystem for Analogue Pocket.

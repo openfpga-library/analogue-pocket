@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.SMS - 1.2.0
 date: 2022-08-25
-categories: [Console, Master System]
+categories: ["Console", "Master System"]
 tags: [Spiritualized.SMS]
 ---
 Spiritualized SMS

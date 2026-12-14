@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.SegaSystemE - 1.0.1
 date: 2026-12-13
-categories: [Arcade Multi, Sega System E]
+categories: ["Arcade Multi", "Sega System E"]
 tags: [bazset.SegaSystemE]
 ---
 Sega System E (Sega, 1985)

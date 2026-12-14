@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.ngage - 0.3.1-alpha
 date: 2026-10-21
-categories: [Handheld, N-Gage]
+categories: ["Handheld", "N-Gage"]
 tags: [plasticbugs.ngage]
 ---
 Nokia N-Gage

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtlabrun - 711535c
 date: 2026-03-13
-categories: [Arcade, jtlabrun]
+categories: ["Arcade", "jtlabrun"]
 tags: [jotego.jtlabrun]
 ---
 

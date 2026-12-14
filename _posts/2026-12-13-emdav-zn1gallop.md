@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.ZN1Gallop - 0.3.0
 date: 2026-12-13
-categories: [Arcade, Gallop Racer]
+categories: ["Arcade", "Gallop Racer"]
 tags: [EmDav.ZN1Gallop]
 ---
 Gallop Racer

@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Coleco - 1.0.2
 date: 2022-10-27
-categories: [Console, ColecoVision]
+categories: ["Console", "ColecoVision"]
 tags: [Spiritualized.Coleco]
 ---
 Spiritualized Colecovision

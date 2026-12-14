@@ -3,7 +3,7 @@ layout: post
 author: maxhoov
 title: maxhoov.VirtualBoy - 1.0.0
 date: 2026-10-06
-categories: [Console, Virtual Boy]
+categories: ["Console", "Virtual Boy"]
 tags: [maxhoov.VirtualBoy]
 ---
 Virtual Boy 1.0.0 - Pocket core

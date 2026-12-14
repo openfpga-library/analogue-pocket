@@ -3,7 +3,7 @@ layout: post
 author: BitBird
 title: BitBird.GBA - 0.3.1
 date: 2026-11-27
-categories: [Handheld, Game Boy Advance]
+categories: ["Handheld", "Game Boy Advance"]
 tags: [BitBird.GBA]
 ---
 BitBird GBA 0.3.1

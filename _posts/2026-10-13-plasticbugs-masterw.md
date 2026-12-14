@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.masterw - 0.2.1
 date: 2026-10-13
-categories: [Arcade, Master of Weapon]
+categories: ["Arcade", "Master of Weapon"]
 tags: [plasticbugs.masterw]
 ---
 Master of Weapon

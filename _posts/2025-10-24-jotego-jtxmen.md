@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtxmen - 87c63b9
 date: 2025-10-24
-categories: [Arcade, jtxmen]
+categories: ["Arcade", "jtxmen"]
 tags: [jotego.jtxmen]
 ---
 

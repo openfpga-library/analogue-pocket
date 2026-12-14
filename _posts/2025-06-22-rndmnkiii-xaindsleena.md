@@ -3,7 +3,7 @@ layout: post
 author: RndMnkIII
 title: RndMnkIII.XaindSleena - 0.1.1
 date: 2025-06-22
-categories: [Arcade, Xain'd Sleena]
+categories: ["Arcade", "Xain'd Sleena"]
 tags: [RndMnkIII.XaindSleena]
 ---
 Xain'd Sleena Pocket Core (Technos Japan Corp. 1986) by RndMnkIII

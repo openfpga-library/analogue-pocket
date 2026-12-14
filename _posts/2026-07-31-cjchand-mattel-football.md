@@ -3,7 +3,7 @@ layout: post
 author: cjchand
 title: cjchand.Mattel Football - 1.0.0
 date: 2026-07-31
-categories: [Handheld, Mattel Football]
+categories: ["Handheld", "Mattel Football"]
 tags: [cjchand.Mattel Football]
 ---
 Mattel Football

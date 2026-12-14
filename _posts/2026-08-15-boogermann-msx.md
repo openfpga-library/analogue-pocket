@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.msx - 0.3.0
 date: 2026-08-15
-categories: [Computer, MSX]
+categories: ["Computer", "MSX"]
 tags: [boogermann.msx]
 ---
 MSX2 for Analogue Pocket.

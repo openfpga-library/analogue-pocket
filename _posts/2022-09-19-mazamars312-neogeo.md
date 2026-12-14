@@ -3,7 +3,7 @@ layout: post
 author: Mazamars312
 title: Mazamars312.NeoGeo - Alpha 0.7.5
 date: 2022-09-19
-categories: [Console, Neo Geo]
+categories: ["Console", "Neo Geo"]
 tags: [Mazamars312.NeoGeo]
 ---
 NeoGeo was introduced in 1990 as both the MVS multi-video system and AES console. This arcade platform was a worldwide success lasting through the mid 2000's spawning several long-running and critically acclaimed game series. 

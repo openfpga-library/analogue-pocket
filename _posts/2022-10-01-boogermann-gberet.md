@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.gberet - 0.1.0
 date: 2022-10-01
-categories: [Arcade, Green Beret]
+categories: ["Arcade", "Green Beret"]
 tags: [boogermann.gberet]
 ---
 Green Beret © 1985 Konami.

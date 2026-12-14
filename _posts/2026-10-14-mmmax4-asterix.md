@@ -3,7 +3,7 @@ layout: post
 author: mmmax4
 title: mmmax4.asterix - 0.1.4
 date: 2026-10-14
-categories: [Arcade, Asterix]
+categories: ["Arcade", "Asterix"]
 tags: [mmmax4.asterix]
 ---
 Asterix (World EAD), Konami 1992

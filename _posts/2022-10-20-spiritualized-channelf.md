@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.ChannelF - 1.0.0
 date: 2022-10-20
-categories: [Console, Channel F]
+categories: ["Console", "Channel F"]
 tags: [Spiritualized.ChannelF]
 ---
 Spiritualized Channel F

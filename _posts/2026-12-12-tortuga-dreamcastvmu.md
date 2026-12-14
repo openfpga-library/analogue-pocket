@@ -3,7 +3,7 @@ layout: post
 author: tortuga
 title: tortuga.DreamcastVMU - 0.2
 date: 2026-12-12
-categories: [Console, Dreamcast]
+categories: ["Console", "Dreamcast"]
 tags: [tortuga.DreamcastVMU]
 ---
 Pocket Dreamcast VMU: the Visual Memory Unit of the Dreamcast.

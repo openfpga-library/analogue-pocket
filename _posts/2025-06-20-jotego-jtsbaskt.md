@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtsbaskt - 3166e72
 date: 2025-06-20
-categories: [Arcade, jtsbaskt]
+categories: ["Arcade", "jtsbaskt"]
 tags: [jotego.jtsbaskt]
 ---
 

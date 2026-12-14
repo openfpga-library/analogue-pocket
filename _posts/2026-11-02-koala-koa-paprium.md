@@ -3,7 +3,7 @@ layout: post
 author: Koala_Koa
 title: Koala_Koa.Paprium - 0.3.0
 date: 2026-11-02
-categories: [Others, Paprium]
+categories: ["Others", "Paprium"]
 tags: [Koala_Koa.Paprium]
 ---
 Paprium (WaterMelon) for Analogue Pocket, version 0.3.0.

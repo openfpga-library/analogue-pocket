@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.WWFMania - 0.1.0
 date: 2026-12-05
-categories: [Arcade, WWF WrestleMania]
+categories: ["Arcade", "WWF WrestleMania"]
 tags: [EmDav.WWFMania]
 ---
 WWF WrestleMania arcade core for Analogue Pocket

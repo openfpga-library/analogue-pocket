@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.namcocollection - 0.3.2
 date: 2026-10-13
-categories: [Arcade Multi, Namco Classic Collection]
+categories: ["Arcade Multi", "Namco Classic Collection"]
 tags: [plasticbugs.namcocollection]
 ---
 Namco Classic Collection

@@ -3,7 +3,7 @@ layout: post
 author: littleinstinct
 title: littleinstinct.KillerInstinct - 1.0.0
 date: 2026-11-10
-categories: [Arcade, Killer Instinct]
+categories: ["Arcade", "Killer Instinct"]
 tags: [littleinstinct.KillerInstinct]
 ---
 Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).

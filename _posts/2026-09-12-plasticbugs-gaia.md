@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.gaia - 0.3.0
 date: 2026-09-12
-categories: [Arcade, Gaiapolis]
+categories: ["Arcade", "Gaiapolis"]
 tags: [plasticbugs.gaia]
 ---
 Gaiapolis (Konami, 1993)

@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtcommnd - 0d22db4
 date: 2025-06-06
-categories: [Arcade, jtcommnd]
+categories: ["Arcade", "jtcommnd"]
 tags: [jotego.jtcommnd]
 ---
 

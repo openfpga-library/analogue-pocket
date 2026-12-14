@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.TaitoF2 - 1.0.1
 date: 2026-12-13
-categories: [Arcade Multi, Taito F2]
+categories: ["Arcade Multi", "Taito F2"]
 tags: [bazset.TaitoF2]
 ---
 Taito F2 Arcade Collection (Taito, 1988-1993)

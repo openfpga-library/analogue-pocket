@@ -3,7 +3,7 @@ layout: post
 author: BarabashkaD
 title: BarabashkaD.Radio86RK - 0.7.1
 date: 2026-11-09
-categories: [Computer, Radio-86RK]
+categories: ["Computer", "Radio-86RK"]
 tags: [BarabashkaD.Radio86RK]
 ---
 Radio-86RK for Analogue Pocket, the machine of the Karabas core.

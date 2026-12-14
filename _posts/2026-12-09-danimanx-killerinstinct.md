@@ -3,7 +3,7 @@ layout: post
 author: danimanx
 title: danimanx.KillerInstinct - 1.2.4
 date: 2026-12-09
-categories: [Arcade, Killer Instinct]
+categories: ["Arcade", "Killer Instinct"]
 tags: [danimanx.KillerInstinct]
 ---
 Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).

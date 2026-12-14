@@ -3,7 +3,7 @@ layout: post
 author: August
 title: August.Macross - 0.26.0
 date: 2026-10-03
-categories: [Arcade, Macross Ver.26]
+categories: ["Arcade", "Macross Ver.26"]
 tags: [August.Macross]
 ---
 Macross Ver.26

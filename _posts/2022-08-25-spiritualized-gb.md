@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.GB - 1.3.0
 date: 2022-8-25
-categories: [Handheld, Game Boy]
+categories: ["Handheld", "Game Boy"]
 tags: [Spiritualized.GB]
 ---
 Spiritualized GB 

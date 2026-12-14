@@ -3,7 +3,7 @@ layout: post
 author: frazilpop
 title: frazilpop.PCEngineCD - 1.3.0
 date: 2026-12-09
-categories: [Console, PC Engine CD]
+categories: ["Console", "PC Engine CD"]
 tags: [frazilpop.PCEngineCD]
 ---
 PC Engine CD-ROM² / TurboGrafx-CD core with save states.

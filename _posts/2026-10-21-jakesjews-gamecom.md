@@ -3,7 +3,7 @@ layout: post
 author: jakesjews
 title: jakesjews.GameCom - 0.3.3
 date: 2026-10-21
-categories: [Handheld, Game.com]
+categories: ["Handheld", "Game.com"]
 tags: [jakesjews.GameCom]
 ---
 Game.com for Analogue Pocket

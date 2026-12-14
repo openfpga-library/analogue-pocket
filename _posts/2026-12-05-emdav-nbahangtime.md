@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.NBAHangtime - 0.1.1
 date: 2026-12-05
-categories: [Arcade, NBA Hangtime]
+categories: ["Arcade", "NBA Hangtime"]
 tags: [EmDav.NBAHangtime]
 ---
 NBA Hangtime arcade core for Analogue Pocket

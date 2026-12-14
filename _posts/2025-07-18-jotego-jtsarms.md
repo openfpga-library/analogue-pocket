@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtsarms - b1d67ef
 date: 2025-07-18
-categories: [Arcade, jtsarms]
+categories: ["Arcade", "jtsarms"]
 tags: [jotego.jtsarms]
 ---
 

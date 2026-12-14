@@ -3,7 +3,7 @@ layout: post
 author: somhi
 title: somhi.flappybird - 1.0.1
 date: 2023-07-05
-categories: [Others, Flappy Bird]
+categories: ["Others", "Flappy Bird"]
 tags: [somhi.flappybird]
 ---
 Flappy Bird

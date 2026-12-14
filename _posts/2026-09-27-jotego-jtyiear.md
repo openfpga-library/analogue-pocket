@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtyiear - 753eda9
 date: 2026-09-27
-categories: [Arcade, jtyiear]
+categories: ["Arcade", "jtyiear"]
 tags: [jotego.jtyiear]
 ---
 

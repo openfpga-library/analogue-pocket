@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtpinpon - 6cab786
 date: 2026-07-01
-categories: [Arcade, jtpinpon]
+categories: ["Arcade", "jtpinpon"]
 tags: [jotego.jtpinpon]
 ---
 

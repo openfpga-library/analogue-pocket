@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Odyssey2 - 1.0.2
 date: 2022-10-30
-categories: [Console, Odyssey 2]
+categories: ["Console", "Odyssey 2"]
 tags: [Spiritualized.Odyssey2]
 ---
 Spiritualized Odyssey^2

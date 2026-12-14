@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtslyspy - 38ddf4f
 date: 2026-07-05
-categories: [Arcade, jtslyspy]
+categories: ["Arcade", "jtslyspy"]
 tags: [jotego.jtslyspy]
 ---
 

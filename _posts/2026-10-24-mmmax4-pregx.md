@@ -3,7 +3,7 @@ layout: post
 author: mmmax4
 title: mmmax4.pregx - 0.2.1
 date: 2026-10-24
-categories: [Arcade Multi, Konami pre-GX]
+categories: ["Arcade Multi", "Konami pre-GX"]
 tags: [mmmax4.pregx]
 ---
 Konami pre-GX - Analogue Pocket openFPGA

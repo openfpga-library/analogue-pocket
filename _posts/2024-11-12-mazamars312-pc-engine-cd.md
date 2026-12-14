@@ -3,7 +3,7 @@ layout: post
 author: Mazamars312
 title: Mazamars312.PC Engine CD - 0.2.3
 date: 2024-11-12
-categories: [Console, PC Engine CD]
+categories: ["Console", "PC Engine CD"]
 tags: [Mazamars312.PC Engine CD]
 ---
 Orginal Port by agg23, PCECD core parts added by Mazamars312 for Analogue Pocket. Core by Gregory Estrade, srg320, and greyrogue

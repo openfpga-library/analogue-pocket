@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.xenophobe - 1.0.4
 date: 2026-08-18
-categories: [Arcade, Xenophobe]
+categories: ["Arcade", "Xenophobe"]
 tags: [plasticbugs.xenophobe]
 ---
 Xenophobe (Bally/Midway, 1987)

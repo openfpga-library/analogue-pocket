@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.gp2test - 0.29.0-experimental
 date: 2026-12-08
-categories: [Arcade, Gals Panic II (Test)]
+categories: ["Arcade", "Gals Panic II (Test)"]
 tags: [bazset.gp2test]
 ---
 Gals Panic II (Kaneko, 1993)

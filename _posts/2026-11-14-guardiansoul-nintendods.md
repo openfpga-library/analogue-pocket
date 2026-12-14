@@ -3,7 +3,7 @@ layout: post
 author: GuardianSoul
 title: GuardianSoul.NintendoDS - 0.5.3
 date: 2026-11-14
-categories: [Handheld, Nintendo DS]
+categories: ["Handheld", "Nintendo DS"]
 tags: [GuardianSoul.NintendoDS]
 ---
 Nintendo DS core for Analogue Pocket by GuardianSoul.

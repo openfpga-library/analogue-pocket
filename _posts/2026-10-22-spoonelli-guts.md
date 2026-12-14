@@ -3,7 +3,7 @@ layout: post
 author: spoonelli
 title: spoonelli.guts - 0.3.0
 date: 2026-10-22
-categories: [Arcade, Guts n' Glory]
+categories: ["Arcade", "Guts n' Glory"]
 tags: [spoonelli.guts]
 ---
 Guts n' Glory - Atari's unreleased prototype (1989), on the "Escape" hardware

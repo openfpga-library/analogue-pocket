@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.ZN1SFEX - 0.3.0
 date: 2026-12-13
-categories: [Arcade, Street Fighter EX]
+categories: ["Arcade", "Street Fighter EX"]
 tags: [EmDav.ZN1SFEX]
 ---
 Street Fighter EX

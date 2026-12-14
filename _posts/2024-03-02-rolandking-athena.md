@@ -3,7 +3,7 @@ layout: post
 author: rolandking
 title: rolandking.Athena - 1.0
 date: 2024-03-02
-categories: [Arcade, Athena]
+categories: ["Arcade", "Athena"]
 tags: [rolandking.Athena]
 ---
 Analogue Pocket port of Athena, also supports Fighting Golf. 

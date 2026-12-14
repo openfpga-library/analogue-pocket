@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.msx2 - 0.5.5
 date: 2026-10-27
-categories: [Computer, MSX2]
+categories: ["Computer", "MSX2"]
 tags: [plasticbugs.msx2]
 ---
 MSX2 for Analogue Pocket.

@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Studio2 - 1.0.2
 date: 2022-10-20
-categories: [Console, Studio II]
+categories: ["Console", "Studio II"]
 tags: [Spiritualized.Studio2]
 ---
 Spiritualized Studio 2

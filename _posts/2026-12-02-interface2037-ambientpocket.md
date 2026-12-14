@@ -3,7 +3,7 @@ layout: post
 author: interface2037
 title: interface2037.AmbientPocket - 0.7.1
 date: 2026-12-02
-categories: [Music, Ambient Pocket]
+categories: ["Music", "Ambient Pocket"]
 tags: [interface2037.AmbientPocket]
 ---
 Ambient Pocket

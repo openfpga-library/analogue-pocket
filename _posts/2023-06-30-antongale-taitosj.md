@@ -3,7 +3,7 @@ layout: post
 author: antongale
 title: antongale.taitosj - 0.1.0
 date: 2023-06-30
-categories: [Arcade, Taito System SJ]
+categories: ["Arcade", "Taito System SJ"]
 tags: [antongale.taitosj]
 ---
 Note: You must provide your own roms to use this core.

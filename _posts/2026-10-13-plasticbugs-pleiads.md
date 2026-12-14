@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.pleiads - 0.2.1
 date: 2026-10-13
-categories: [Arcade, Pleiads]
+categories: ["Arcade", "Pleiads"]
 tags: [plasticbugs.pleiads]
 ---
 Pleiads / Phoenix

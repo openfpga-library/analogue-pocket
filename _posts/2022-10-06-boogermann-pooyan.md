@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.pooyan - 0.1.0
 date: 2022-10-06
-categories: [Arcade, Pooyan]
+categories: ["Arcade", "Pooyan"]
 tags: [boogermann.pooyan]
 ---
 Pooyan is a fixed shooter arcade game released by Konami in Japan in 1982. It was manufactured in North America by Stern Electronics.

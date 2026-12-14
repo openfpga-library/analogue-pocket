@@ -3,7 +3,7 @@ layout: post
 author: Gorek
 title: Gorek.TamagotchiColor - 0.5.1
 date: 2026-11-04
-categories: [Handheld, Tamagotchi (Color)]
+categories: ["Handheld", "Tamagotchi (Color)"]
 tags: [Gorek.TamagotchiColor]
 ---
 Tamagotchi Color for Analogue Pocket

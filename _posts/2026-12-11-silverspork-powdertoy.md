@@ -3,7 +3,7 @@ layout: post
 author: silverspork
 title: silverspork.PowderToy - 2.1.0
 date: 2026-12-11
-categories: [Computer, Powder Toy]
+categories: ["Computer", "Powder Toy"]
 tags: [silverspork.PowderToy]
 ---
 The Powder Toy — Native Hardware openFPGA Core by silverspork

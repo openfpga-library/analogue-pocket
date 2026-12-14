@@ -3,7 +3,7 @@ layout: post
 author: timboettiger
 title: timboettiger.Pro Action Replay - 0.6.0
 date: 2026-06-06
-categories: [Console, SNES]
+categories: ["Console", "SNES"]
 tags: [timboettiger.Pro Action Replay]
 ---
 Pro Action Replay MK3 emulation by Tim Boettiger (SNES core by srg320, openFPGA port by agg23).

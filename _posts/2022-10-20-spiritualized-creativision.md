@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.Creativision - 1.0.2
 date: 2022-10-20
-categories: [Console, CreatiVision]
+categories: ["Console", "CreatiVision"]
 tags: [Spiritualized.Creativision]
 ---
 Spiritualized Creativision

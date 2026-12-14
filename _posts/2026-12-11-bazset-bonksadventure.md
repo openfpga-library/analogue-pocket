@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.BonksAdventure - 1.0.0
 date: 2026-12-11
-categories: [Arcade, Bonk's Adventure]
+categories: ["Arcade", "Bonk's Adventure"]
 tags: [bazset.BonksAdventure]
 ---
 Bonk's Adventure (Kaneko, 1994)

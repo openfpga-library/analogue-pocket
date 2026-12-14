@@ -3,7 +3,7 @@ layout: post
 author: Spiritualized
 title: Spiritualized.7800 - 1.0.2
 date: 2022-10-18
-categories: [Console, Atari 7800 ProSystem]
+categories: ["Console", "Atari 7800 ProSystem"]
 tags: [Spiritualized.7800]
 ---
 Spiritualized Atari 7800

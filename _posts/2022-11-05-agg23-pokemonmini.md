@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: agg23.PokemonMini - 0.1.1
 date: 2022-11-05
-categories: [Handheld, Pokemon Mini]
+categories: ["Handheld", "Pokemon Mini"]
 tags: [agg23.PokemonMini]
 ---
 Port by agg23. Core by Grieverheart.

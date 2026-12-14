@@ -3,7 +3,7 @@ layout: post
 author: agg23
 title: agg23.WonderSwan - 1.0.0
 date: 2023-01-15
-categories: [Handheld, WonderSwan Color]
+categories: ["Handheld", "WonderSwan Color"]
 tags: [agg23.WonderSwan]
 ---
 Port by agg23. Core by Robert Peip

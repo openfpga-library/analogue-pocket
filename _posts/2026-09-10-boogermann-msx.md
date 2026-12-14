@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.msx - 0.9.2
 date: 2026-09-10
-categories: [Computer, MSX]
+categories: ["Computer", "MSX"]
 tags: [boogermann.msx]
 ---
 MSX is a standardized home computer architecture, announced by ASCII Corporation on June 16, 1983.

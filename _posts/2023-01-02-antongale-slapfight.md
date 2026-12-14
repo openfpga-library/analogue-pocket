@@ -3,7 +3,7 @@ layout: post
 author: antongale
 title: antongale.slapfight - 0.1.2
 date: 2023-01-02
-categories: [Arcade, Slap Fight]
+categories: ["Arcade", "Slap Fight"]
 tags: [antongale.slapfight]
 ---
 Note: You must provide your own roms to use this core.

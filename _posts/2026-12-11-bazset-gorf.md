@@ -3,7 +3,7 @@ layout: post
 author: bazset
 title: bazset.Gorf - 1.1.0
 date: 2026-12-11
-categories: [Arcade, Gorf]
+categories: ["Arcade", "Gorf"]
 tags: [bazset.Gorf]
 ---
 Gorf (Midway, 1981)

@@ -3,7 +3,7 @@ layout: post
 author: plasticbugs
 title: plasticbugs.nbajam - 0.3.0
 date: 2026-09-24
-categories: [Arcade, NBA Jam]
+categories: ["Arcade", "NBA Jam"]
 tags: [plasticbugs.nbajam]
 ---
 NBA Jam              Midway, 1993 (rev 3.01 4/07/93)

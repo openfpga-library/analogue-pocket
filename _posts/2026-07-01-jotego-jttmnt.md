@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jttmnt - 6cab786
 date: 2026-07-01
-categories: [Arcade, jttmnt]
+categories: ["Arcade", "jttmnt"]
 tags: [jotego.jttmnt]
 ---
 

@@ -3,7 +3,7 @@ layout: post
 author: boogermann
 title: boogermann.bankpanic - 0.1.0
 date: 2022-10-09
-categories: [Arcade, Bank Panic]
+categories: ["Arcade", "Bank Panic"]
 tags: [boogermann.bankpanic]
 ---
 Bank Panic © 1984 Sega.

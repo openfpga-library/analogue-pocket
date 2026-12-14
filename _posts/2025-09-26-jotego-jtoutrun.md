@@ -3,7 +3,7 @@ layout: post
 author: jotego
 title: jotego.jtoutrun - 529cc57
 date: 2025-09-26
-categories: [Arcade, jtoutrun]
+categories: ["Arcade", "jtoutrun"]
 tags: [jotego.jtoutrun]
 ---
 
