@@ -90,4 +90,160 @@ releases:
 
     Happy Gaming!
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-13 23:59:34.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ed86edb6ad5981f19a2b1f176d862ae847b9ca3d/Asuka_and_Asuka/Asuka_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM image
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection
+    Three owner-tested games: Asuka & Asuka, Earth Joker, Galmedes. Shared P011 FPGA image. Happy Gaming!
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 00:30:56.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bccfe5bd8637639b4de878b3dfbab7e23f4b267f/Asuka_and_Asuka/Asuka_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.2
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM image
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection
+    Three owner-tested games: Asuka & Asuka, Earth Joker, Galmedes. Shared P011 FPGA image. Happy Gaming!
+
+    Compatibility update 1.0.2: Asuka & Asuka (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 00:44:21.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/6c1c02640403ddf4f769cc75f8f132b6821e14c6/Asuka_and_Asuka/Asuka_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.2
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM image
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection
+    Three owner-tested games: Asuka & Asuka, Earth Joker, Galmedes. Shared P011 FPGA image. Happy Gaming!
+
+    Compatibility update 1.0.2: Asuka & Asuka (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 00:59:19.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/b2c690ee7c259dc4a014d25936bf44381b543317/Asuka_and_Asuka/Asuka_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.3
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM image
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection 1.0.3
+    Four owner-tested arcade games: Asuka & Asuka, Earth Joker, Galmedes and bonus Maze of Flott. Five selectable ROM sets including Japanese Asuka & Asuka. Shared P011 FPGA bitstream. Happy Gaming!
+  requires_license: false
 funding:
