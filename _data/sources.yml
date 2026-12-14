@@ -578,3 +578,4 @@
   assets:
     - ^EmDav-Capcom-ZN1-Pocket-v[0-9.]+\.zip$
 - repository: interface-2037/pocketwide-nes
+- repository: silverspork/openfpga-play-yan
