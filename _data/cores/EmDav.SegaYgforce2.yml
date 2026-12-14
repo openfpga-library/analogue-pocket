@@ -1,0 +1,60 @@
+--- !ruby/object:Inventory::Core
+id: EmDav.SegaYgforce2
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-SegaYBoard
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-SegaYBoard
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 19:48:01.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-SegaYBoard/releases/download/v0.1.1/EmDav-SegaYBoard-v0.1.1-Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - sygforce2
+      shortname: SegaYgforce2
+      description: Galaxy Force II | Early Release | Port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-SegaYBoard
+      version: 0.1.1
+      date_release: '2026-12-14'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gforce2.rom
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Y Board scores
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: gforce2.ybs
+      extensions:
+      - ybs
+  updaters:
+  info: "Galaxy Force II | EmDav | Sega Y Board v0.1.1\r\nSelect adds a credit. Start
+    begins play.\r\nA and B perform actions. X changes gear or performs action 3.\r\nL
+    and R control speed or pedals. Y + R opens test mode. Y + L activates service.\r\nUse
+    Core Settings for game options. Quit through the Pocket menu to write experimental
+    scores. Strike Fighter does not support score saving.\r\nBased on the Sega Y Board
+    core for MiSTer by rossops.\r\n"
+  requires_license: false
+funding:
