@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Street Fighter EX Plus
+manufacturer: Capcom
+year: 1997

@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Battle Arena Toshinden 2
+manufacturer: Capcom
+year: 1995
