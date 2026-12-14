@@ -1,0 +1,85 @@
+--- !ruby/object:Inventory::Core
+id: bazset.GalaxianHardware
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 03:31:51.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/9c0c893eed4d3890b6ca02cad31f80b67f90a541/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - galaxianhw
+      shortname: GalaxianHardware
+      description: Galaxian Hardware - 23 Game Sets
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: false
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: BAZSET Galaxian Hardware 1.0.0 (P117) - 23 selectable game sets, 21 named
+    titles. Shared original-board hardware family. A Fire, B Action, Start, Select
+    Coin, R Pause. Happy Gaming!
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 05:47:24.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fef932e81150fc3d2235a77d51f1642be8a3633f/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - galaxianhw
+      shortname: GalaxianHardware
+      description: Galaxian Hardware - 23 Game Sets
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-14'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: false
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: BAZSET Galaxian Hardware 1.0.0 (P117) - 23 selectable game sets, 21 named
+    titles. Shared original-board hardware family. A Fire, B Action, Start, Select
+    Coin, R Pause. Happy Gaming!
+  requires_license: false
+funding:

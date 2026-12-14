@@ -1,0 +1,64 @@
+--- !ruby/object:Inventory::Core
+id: Interface2037.PocketWIDENES
+repository: !ruby/object:GitHub::Repository
+  name: PocketWIDE-NES
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: interface-2037
+  html_url: https://github.com/interface-2037/PocketWIDE-NES
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 05:51:02.000000000 Z
+  download_url: https://github.com/interface-2037/PocketWIDE-NES/releases/download/1.0.0/Interface2037.PocketWIDENES_1.0.0_2026-12-14.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - nes
+      shortname: PocketWIDENES
+      description: 'PocketWIDE NES: Blaster Master in 16:9, based on agg23 NES'
+      author: Interface2037
+      url: https://github.com/interface-2037/PocketWIDE-NES
+      version: 1.0.0
+      date_release: '2026-12-14'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nes
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    PocketWIDE NES by Interface 2037. Based on agg23's openFPGA-NES port. Core by Ludvig Strigeus, sorgelig, greyrogue, Kitrinx, paulb-nl, and many others.
+
+    Wide view build: Blaster Master only. Fills the screen with the map of the surrounding area: 16:9 when docked, 10:9 on the Pocket screen. Other games are not supported in this build. Bring your own ROM: put it in /Assets/nes/common.
+
+    Docked: set the size to Integer. It fills a 1080p TV exactly; Integer Plus crops the picture and Stretch has no effect.
+
+    Please report issues with this build to PocketWIDE NES, not to agg23.
+  requires_license: false
+funding: !ruby/object:GitHub::Funding
+  buy_me_a_coffee: https://buymeacoffee.com/interface2037
