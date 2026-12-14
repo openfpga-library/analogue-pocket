@@ -1,0 +1,48 @@
+--- !ruby/object:Inventory::Core
+id: EmDav.SegaXrachero
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-SegaXBoard
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-SegaXBoard
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 20:42:48.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-SegaXBoard/releases/download/v0.1.2/EmDav-Sega-X-Board-v0.1.2.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - sxrachero
+      shortname: SegaXrachero
+      description: Racing Hero | Sega X Board | Port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-SegaXBoard
+      version: 0.1.2
+      date_release: '2026-12-14'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: rachero.rom
+      extensions:
+      - rom
+  updaters:
+  info: "Racing Hero | EmDav | Sega X Board v0.1.2. Select inserts a credit. Start
+    begins. A/B actions, R/L speed or brake, X/Y unused. Service Mode is in Core Settings.
+    AB = After Burner. DIP changes may need Reset. Single player, front audio. No
+    saves.\r\n"
+  requires_license: false
+funding:

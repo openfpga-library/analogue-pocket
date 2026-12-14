@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: A.B. Cop
+manufacturer: Sega
+year: 1990

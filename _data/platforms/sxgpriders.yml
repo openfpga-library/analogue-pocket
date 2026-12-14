@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: GP Rider
+manufacturer: Sega
+year: 1990
