@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Sega X Board
+manufacturer: Sega
+year: 1987
