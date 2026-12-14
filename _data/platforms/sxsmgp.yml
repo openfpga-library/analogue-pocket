@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Super Monaco GP
+manufacturer: Sega
+year: 1989

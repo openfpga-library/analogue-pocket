@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Last Survivor
+manufacturer: Sega
+year: 1989
