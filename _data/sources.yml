@@ -557,6 +557,7 @@
     - Dyger/Dyger_Pocket.zip
     - Wizard_of_Wor/WizardOfWor_Pocket.zip
     - Galaxian_Hardware/Galaxian_Hardware_Pocket.zip
+    - Meikyu_Jima/MeikyuJima_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
