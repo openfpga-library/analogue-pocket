@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Console
+name: PocketWIDE NES
+manufacturer: Nintendo
+year: 1983

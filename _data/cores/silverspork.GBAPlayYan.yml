@@ -1,0 +1,86 @@
+--- !ruby/object:Inventory::Core
+id: silverspork.GBAPlayYan
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA-Play-Yan
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: SilverSpork
+  html_url: https://github.com/SilverSpork/OpenFPGA-Play-Yan
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 08:14:16.000000000 Z
+  download_url: https://github.com/SilverSpork/OpenFPGA-Play-Yan/releases/download/OpenFPGA/GBA_Play-Yan-1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gba_playyan
+      shortname: GBAPlayYan
+      description: Play-Yan and Play-Yan Micro core (APF, MP3+ID3, video+audio, scrubbing,
+        INI).
+      author: silverspork
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 1.2.0-ag1
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Play-Yan ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - !ruby/object:Analogue::Data::DataSlot
+      name: GBA BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Virtual SD
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - pym
+  updaters:
+  info: |
+    Play-Yan / Play-Yan Micro openFPGA Core (v1.2.0-ag1)
+
+    Put media files (and optional play_yanmicro.ini) in a folder and run:
+      python3 Tools/PlayYan/make_playyan_media.py <media_folder> Assets/gba_playyan/common/playyan_media.pym
+
+    Place Play-Yan (Japan).gba and/or Play-Yan Micro (Japan).gba under:
+      Assets/gba_playyan/common/
+
+    Optional: place gba_bios.bin under Assets/gba_playyan/common/gba_bios.bin.
+    No playan.fup or play_yanmicro.fup is required.
+
+    Features:
+    - Both Play-Yan (ZMAJ) and Play-Yan Micro (ZMBJ) ROMs supported (safe in-core ROM swapping)
+    - Persistent deferred Virtual SD (.pym) up to 4 GiB
+    - MP3/audio playback with ID3 title/artist/duration, 1 Hz progress bar & elapsed time,
+      288 KiB circular audio ring buffer (no song length cap), pause/resume, and FF/REW scrubbing
+    - 240x160 video playback with synchronized 8,192 Hz stereo soundtrack, SAR-aware
+      aspect ratio scaling, fast 0x700 startup, 60x40 browser thumbnails & preview,
+      FF/REW/jump scrubbing, paused single-frame advance, and audio-synced resume
+    - Play-Yan Micro play_yanmicro.ini key file support (Design, StartMode, etc.)
+  requires_license: false
+funding:
