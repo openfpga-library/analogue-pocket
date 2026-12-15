@@ -559,6 +559,7 @@
     - Galaxian_Hardware/Galaxian_Hardware_Pocket.zip
     - Meikyu_Jima/MeikyuJima_Pocket.zip
     - Qix/Qix_Pocket.zip
+    - Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
