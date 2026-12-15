@@ -587,3 +587,4 @@
 - repository: grouchoglasses42/openfpga-colortvgame
   assets:
     - groucho\.ColorTVGame_\d.*\.zip
+- repository: openfpgaos/half-life
