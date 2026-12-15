@@ -63,4 +63,61 @@ releases:
     Source and credits: github.com/bazset
     Happy Gaming!
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 22:04:23.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/36ecfe15378619072bce65091bc5cbbf65c7d025/Meikyu_Jima/MeikyuJima_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - meikyujima
+      shortname: MeikyuJima
+      description: Meikyu Jima (Japan)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Meikyu_Jima
+      version: 1.0.0
+      date_release: '2026-12-14'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: false
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Meikyu Jima ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    MEIKYU JIMA (JAPAN)
+    Irem, 1988 - Arcade puzzle
+    BAZSET Pocket 1.0.0 (B01/P004)
+    * Original Japanese arcade set
+    * Owner-tested on Pocket
+    * Windows ROM Builder included
+    * No game ROMs included
+    Original FPGA foundation: Jotego / jtcores
+    Independent BAZSET adaptation
+    Source and credits: github.com/bazset
+    Happy Gaming!
+  requires_license: false
 funding:

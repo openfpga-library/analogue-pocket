@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Console
+name: Color TV-Game
+manufacturer: Nintendo
+year: 1977

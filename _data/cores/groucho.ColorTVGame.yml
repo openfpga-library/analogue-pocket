@@ -1,0 +1,54 @@
+--- !ruby/object:Inventory::Core
+id: groucho.ColorTVGame
+repository: !ruby/object:GitHub::Repository
+  name: openfpga-ColorTVGame
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: GrouchoGlasses42
+  html_url: https://github.com/GrouchoGlasses42/openfpga-ColorTVGame
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-14 17:44:26.000000000 Z
+  download_url: https://github.com/GrouchoGlasses42/openfpga-ColorTVGame/releases/download/0.2.0/groucho.ColorTVGame_0.2.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - colortvgame
+      shortname: ColorTVGame
+      description: Nintendo Color TV-Game 6, 15, Racing 112 and Block Kuzushi, based
+        on the Color TV-Game Simulator
+      author: groucho
+      url: https://github.com/d-cglt/color-tv-game-simulator
+      version: 0.2.0
+      date_release: '2026-12-14'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ctg
+  updaters:
+  info: |
+    Color TV-Game for Analogue Pocket.
+
+    A native FPGA recreation of the Color TV-Game 6/15, Racing 112 and Block
+    Kuzushi game rules, verified frame by frame against the Color TV-Game Simulator.
+    It is not an emulation of the original hardware; gameplay details are
+    approximations.
+
+    Not affiliated with, endorsed by, or sponsored by Nintendo.
+  requires_license: false
+funding:

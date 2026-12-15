@@ -1,5 +1,5 @@
 --- !ruby/object:Analogue::Platform
-category: openfpgaOS
+category: Computer
 name: PocketLotus2
 manufacturer: Krisalis
 year: 2026
