@@ -1,7 +1,7 @@
 ---
 layout: post
 author: RndMnkIII
-title: RndMnkIII.AnalogizerToolbox - 1.0.4
+title: RndMnkIII.AnalogizerToolbox - 1.0.5
 date: 2026-12-16
 categories: ["Utility", "Analogizer Toolbox"]
 tags: [RndMnkIII.AnalogizerToolbox]
