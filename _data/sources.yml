@@ -562,6 +562,7 @@
     - Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip
     - Zero_Team_USA/ZeroTeamUSA_Pocket.zip
     - Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip
+    - Dragon_Gun/Dragon_Gun_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
