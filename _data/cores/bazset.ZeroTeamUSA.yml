@@ -1,0 +1,51 @@
+--- !ruby/object:Inventory::Core
+id: bazset.ZeroTeamUSA
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-16 00:35:30.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7207b3bdbcfb229c45ea7985888cbe88b9aa63ea/Zero_Team_USA/ZeroTeamUSA_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - zeroteamusa
+      shortname: ZeroTeamUSA
+      description: Zero Team USA
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 0.1.0
+      date_release: '2026-12-15'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: false
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: zeroteamusa.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Zero Team USA (Seibu Kaihatsu (Fabtek license), 1993)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+funding:
