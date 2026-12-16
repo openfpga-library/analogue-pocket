@@ -1,0 +1,49 @@
+--- !ruby/object:Inventory::Core
+id: bazset.LockedNLoaded
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-16 15:15:39.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/91f7377d37ddbc0495f72064da0114bf92d7d284/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - lockloadu
+      shortname: LockedNLoaded
+      description: BAZSET Locked n Loaded arcade core
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-16'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Locked n Loaded
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    BAZSET Locked 'n Loaded
+    Version 1.0.0 (L002)
+    Data East, 1994. Aim with D-pad; A fire, B reload, Select coin, Start play.
+    Shot flash: optional in core settings. No game ROMs supplied.
+  requires_license: false
+funding:
