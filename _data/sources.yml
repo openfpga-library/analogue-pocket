@@ -590,3 +590,4 @@
   assets:
     - groucho\.ColorTVGame_\d.*\.zip
 - repository: openfpgaos/half-life
+- repository: emdavfpga-code/openfpga-stv
