@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Seta 68K Arcade
+manufacturer: Seta
+year: 1989
