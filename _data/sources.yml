@@ -596,3 +596,4 @@
 - repository: openfpgaos/half-life
 - repository: emdavfpga-code/openfpga-stv
 - repository: ndease/pocketnethack
+- repository: finner/openfpga-wolfunit
