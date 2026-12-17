@@ -684,5 +684,126 @@ releases:
 
     Setup, controls and source: https://github.com/GuardianSoul/openfpga-NintendoDS. The core is GPL-3.0-or-later; see the licenses folder.
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-17 00:31:59.000000000 Z
+  download_url: https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.6/GuardianSoul.NintendoDS_0.5.6_2026-12-17.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - nds
+      shortname: NintendoDS
+      description: A Nintendo DS core for the Analogue Pocket
+      author: GuardianSoul
+      url: https://github.com/GuardianSoul/openfpga-NintendoDS
+      version: 0.5.6
+      date_release: '2026-12-17'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: NDS ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nds
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ARM9 BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bios9.bin
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ARM7 BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bios7.bin
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Firmware
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Touch Points
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: touch-points.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM Tables
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ndt
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Boot ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: nds_boot.bin
+      extensions:
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+    - Codex
+  info: |
+    Nintendo DS core for Analogue Pocket by GuardianSoul.
+
+    You need your own DS BIOS and firmware (bios9.bin, bios7.bin and firmware.bin) and your own .nds games, all in Assets/nds/common. Games start directly, without the DS menu.
+
+    Saves go to Saves/nds/common about a second after the game saves, and again when you quit through the Pocket menu.
+
+    SELECT + L or R changes the screen layout: both screens, top only or bottom only. SELECT + L + R goes back to both screens.
+
+    Screen Mode in Core Settings adds the gap between the screens, Picture in Picture, or a rotated picture. In Picture in Picture, SELECT + L or R moves the small screen to another corner, and SELECT + L + R hides it or brings it back.
+
+    SELECT + A, B, X or Y turns touch mode on or off. In touch mode the D-Pad moves the cursor and A touches. The other buttons can touch too, or draw a circle, a swipe or a rub: see Touch in Core Settings.
+
+    Touch: Mark Points gives each touch button its own fixed spot. Turn it on and close the menu, then move the cursor and press the button to mark its spot, or START to skip it. Turn it off to remove the spots.
+
+    Setup, controls and source: https://github.com/GuardianSoul/openfpga-NintendoDS. The core is GPL-3.0-or-later; see the licenses folder.
+  requires_license: false
 funding: !ruby/object:GitHub::Funding
   ko_fi: https://ko-fi.com/guardiansoul7
