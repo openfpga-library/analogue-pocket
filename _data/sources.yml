@@ -601,3 +601,4 @@
   assets:
     - ^PGMCave-[0-9.]+\.zip$
 - repository: syltendo/openfpga-salamander
+- repository: andrewkendall/openfpga-lynx-savestates
