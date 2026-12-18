@@ -1,0 +1,63 @@
+--- !ruby/object:Inventory::Core
+id: andrewkendall.Lynx
+repository: !ruby/object:GitHub::Repository
+  name: openfpga-Lynx-savestates
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: andrewkendall
+  html_url: https://github.com/andrewkendall/openfpga-Lynx-savestates
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-18 16:42:40.000000000 Z
+  download_url: https://github.com/andrewkendall/openfpga-Lynx-savestates/releases/download/v0.1.0/openfpga-Lynx-savestates_0.1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - lynx
+      shortname: Lynx
+      description: Atari Lynx (Save States)
+      author: andrewkendall
+      url: https://github.com/andrewkendall/openfpga-Lynx-savestates
+      version: 0.1.0
+      date_release: '2026-12-18'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - lnx
+      - lyx
+    - !ruby/object:Analogue::Data::DataSlot
+      name: BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: lynxboot.img
+      extensions:
+      - bin
+  updaters:
+  info: 'An Atari Lynx core with save states (Memories) and Sleep/Wake. Supply lynxboot.img
+    (512 bytes) in Assets/lynx/common and load a .lnx or .lyx game. Create a Memory
+    from the Pocket menu during play and load it from Memories; Sleep resumes where
+    you left off. Fork of budude2''s openfpga-AtariLynx / Robert Peip''s MiSTer Atari
+    Lynx core.
+
+    '
+  requires_license: false
+funding: !ruby/object:GitHub::Funding
+  ko_fi: https://ko-fi.com/budude2
