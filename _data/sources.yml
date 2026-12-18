@@ -600,3 +600,4 @@
 - repository: ongogablogian/openfpga-pgmcave
   assets:
     - ^PGMCave-[0-9.]+\.zip$
+- repository: syltendo/openfpga-salamander
