@@ -1,0 +1,121 @@
+--- !ruby/object:Inventory::Core
+id: Ongo.PGMCave
+repository: !ruby/object:GitHub::Repository
+  name: openfpga-PGMCave
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: OngoGablogian
+  html_url: https://github.com/OngoGablogian/openfpga-PGMCave
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-17 09:26:43.000000000 Z
+  download_url: https://github.com/OngoGablogian/openfpga-PGMCave/releases/download/v0.1.0/PGMCave-0.1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - igspgmcave
+      shortname: PGMCave
+      description: 'PGM CAVE shmups: DoDonPachi DOJ, Ketsui, Espgaluda and DDP II.'
+      author: Ongo
+      url: https://github.com/OngoGablogian/openfpga-PGMCave
+      version: 0.1.0
+      date_release: '2026-12-16'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: PGM Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: NVRAM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-18 01:44:24.000000000 Z
+  download_url: https://github.com/OngoGablogian/openfpga-PGMCave/releases/download/v0.1.1/PGMCave-0.1.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - igspgmcave
+      shortname: PGMCave
+      description: 'PGM CAVE shmups: DoDonPachi DOJ, Ketsui, Espgaluda and DDP II.'
+      author: Ongo
+      url: https://github.com/OngoGablogian/openfpga-PGMCave
+      version: 0.1.1
+      date_release: '2026-12-17'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: PGM Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: NVRAM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+funding:
