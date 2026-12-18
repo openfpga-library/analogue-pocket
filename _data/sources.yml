@@ -597,3 +597,6 @@
 - repository: emdavfpga-code/openfpga-stv
 - repository: ndease/pocketnethack
 - repository: finner/openfpga-wolfunit
+- repository: ongogablogian/openfpga-pgmcave
+  assets:
+    - ^PGMCave-[0-9.]+\.zip$
