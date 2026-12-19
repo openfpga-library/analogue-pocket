@@ -61,6 +61,9 @@ bootstrap:
 header_pages:
  - index.md
 
+# Community star ratings and player counts (https://github.com/mattpannella/openfpga-cores)
+ratings_api: https://openfpga-cores.mattpannella.workers.dev
+
 # Build settings
 remote_theme: joshcampbell191/jekyll-theme-bootstrap
 
@@ -69,6 +72,7 @@ jekyll-minifier:
   exclude:
     - 'assets/css/bootstrap-theme.css'
     - 'assets/js/script.js'
+    - 'assets/js/ratings.js'
     - 'api/swagger/*'
   uglifier_args:
     harmony: true
