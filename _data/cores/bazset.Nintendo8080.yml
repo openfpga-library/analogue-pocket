@@ -155,4 +155,55 @@ releases:
     Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows
     builder from your own MAME archives. No game ROMs included.\n"
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Nintendo_8080/Nintendo8080_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - nintendo8080
+      shortname: Nintendo8080
+      description: Nintendo 8080 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: false
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Nintendo 8080 Arcade Collection (1979-1980)\nSheriff, Space Fever, SF-HiSplitter,\nSpace
+    Launcher and HeliFire\nOriginal MiSTer HDL: Andrea Bogazzi (Meathax)\nPocket port
+    and family extension: BAZSET\nFollow me:\nPatreon: https://www.patreon.com/bazset\nX:
+    https://x.com/bazset_\nHappy Gaming!\r\n\nCompatibility update 1.0.1: Bandido.
+    Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows
+    builder from your own MAME archives. No game ROMs included.\n"
+  requires_license: false
 funding:
