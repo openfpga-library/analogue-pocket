@@ -573,7 +573,7 @@
     - ^EmDav-CPS3-Pocket-v[0-9.]+\.zip$
 - repository: gorek-dmg/tamaemu-fpga-pocket
   assets:
-  - ^Gorek.TamagotchiColor_[0-9.]+.*\.zip$
+    - ^Gorek.TamagotchiColor_[0-9.]+.*\.zip$
 - repository: nulliocaesar/atetris-pocket
 - repository: silverspork/powdertoy_openfpga
   assets:
@@ -604,3 +604,6 @@
     - ^PGMCave-[0-9.]+\.zip$
 - repository: syltendo/openfpga-salamander
 - repository: andrewkendall/openfpga-lynx-savestates
+- repository: florianalber/gbc-plus
+  assets:
+    - florianalber\.GBCPlus_.*\.zip$
