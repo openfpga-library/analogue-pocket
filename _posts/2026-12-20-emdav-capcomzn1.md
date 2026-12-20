@@ -1,7 +1,7 @@
 ---
 layout: post
 author: EmDav
-title: EmDav.CapcomZN1 - 0.3.2
+title: EmDav.CapcomZN1 - 0.3.3
 date: 2026-12-20
 categories: ["Arcade Multi", "Capcom ZN-1"]
 tags: [EmDav.CapcomZN1]

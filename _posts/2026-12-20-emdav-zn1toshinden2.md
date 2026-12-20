@@ -1,7 +1,7 @@
 ---
 layout: post
 author: EmDav
-title: EmDav.ZN1Toshinden2 - 0.3.2
+title: EmDav.ZN1Toshinden2 - 0.3.3
 date: 2026-12-20
 categories: ["Arcade", "Battle Arena Toshinden 2"]
 tags: [EmDav.ZN1Toshinden2]
