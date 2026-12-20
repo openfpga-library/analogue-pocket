@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Capcom ZN-2
+manufacturer: Capcom
+year: 1997
