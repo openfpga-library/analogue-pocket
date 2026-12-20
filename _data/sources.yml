@@ -608,3 +608,4 @@
   assets:
     - florianalber\.GBCPlus_.*\.zip$
     - florianalber\.GBPlus_.*\.zip$
+- repository: rndmnkiii/spacefish
