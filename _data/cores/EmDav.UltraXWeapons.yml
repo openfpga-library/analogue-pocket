@@ -46,4 +46,44 @@ releases:
 
     '
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-20 16:47:48.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-SSV/releases/download/v0.2.3/EmDav-SSV-Pocket-v0.2.3.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - ultrax
+      shortname: UltraXWeapons
+      description: 'SSV board: meathax. V60: mmnbass. Pocket port: EmDav. GPL-3.0'
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-SSV
+      version: 0.2.3
+      date_release: '2026-12-20'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ultrax.rom
+      extensions:
+      - rom
+  updaters:
+  info: 'Ultra X Weapons | Sammy Seta Visco (SSV) | v0.2.2. Pocket port by EmDav.
+    SSV FPGA core by meathax. Compact V60 CPU by mmnbass. Select inserts credit; Start
+    begins.
+
+    '
+  requires_license: false
 funding:

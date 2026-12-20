@@ -1,7 +1,7 @@
 ---
 layout: post
 author: EmDav
-title: EmDav.ZN1StarGlad - 0.3.2
+title: EmDav.ZN1StarGlad - 0.3.3
 date: 2026-12-20
 categories: ["Arcade", "Star Gladiator"]
 tags: [EmDav.ZN1StarGlad]
