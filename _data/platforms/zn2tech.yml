@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Tech Romancer
+manufacturer: Capcom
+year: 1998

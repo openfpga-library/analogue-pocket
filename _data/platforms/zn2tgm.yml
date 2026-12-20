@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Tetris The Grand Master
+manufacturer: Arika
+year: 1998
