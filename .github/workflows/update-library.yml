@@ -46,11 +46,11 @@ jobs:
           ruby .github/workflows/updater/lib/updater.rb update-inventory
           echo "🎉 Successfully updated openFPGA Library"
 
-      - name: Updater - Generate Posts
+      - name: Updater - Generate Pages
         run: |
-          echo "⚙️ Generating Jekyll Blog Posts..."
-          ruby .github/workflows/updater/lib/updater.rb generate-posts
-          echo "🎉 Successfully generated Blog Posts!"
+          echo "⚙️ Generating Jekyll pages..."
+          ruby .github/workflows/updater/lib/updater.rb generate-pages
+          echo "🎉 Successfully generated pages!"
 
       - name: Create Pull Request
         id: create-pull-request
