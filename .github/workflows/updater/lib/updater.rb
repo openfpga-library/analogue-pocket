@@ -12,7 +12,8 @@ require_relative 'inventory/release'
 require_relative 'inventory/source'
 require_relative 'inventory/inventory_service'
 require_relative 'jekyll/jekyll_service'
-require_relative 'jekyll/post'
+require_relative 'jekyll/category_page'
+require_relative 'jekyll/platform_page'
 require_relative 'zip_helper'
 
 # Service for updating the openFPGA inventory
@@ -79,23 +80,18 @@ class Updater < Thor
     end
   end
 
-  desc 'generate-posts', 'Generate Jekyll posts from openFPGA cores'
-  def generate_posts
+  desc 'generate-pages', 'Generate Jekyll pages from openFPGA cores'
+  def generate_pages
     @inventory_service.cores.each do |core|
       core.releases.each do |release|
         platform_id = release.core.metadata.platform_ids.first
         platform = @inventory_service.platform(platform_id)
 
-        post = Jekyll::Post.new(
-          release.core.metadata.author, # author
-          "#{core.id} - #{release.core.metadata.version}", # title
-          release.core.metadata.date_release, # date
-          [platform.category, platform.name], # categories
-          [core.id], # tags
-          release.info # content
-        )
+        category_page = Jekyll::CategoryPage.new(platform.category)
+        @jekyll_service.create_category_page(category_page)
 
-        @jekyll_service.create_post(core.id, post)
+        platform_page = Jekyll::PlatformPage.new(platform.category, platform.name, platform_id)
+        @jekyll_service.create_platform_page(platform_page)
       end
     end
   end

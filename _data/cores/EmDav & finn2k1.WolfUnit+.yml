@@ -1,9 +1,0 @@
---- !ruby/object:Inventory::Core
-id: EmDav & finn2k1.WolfUnit+
-repository: !ruby/object:GitHub::Repository
-  name: openFPGA-WolfUnit
-  owner: !ruby/object:GitHub::Repository::Owner
-    login: finner
-  html_url: https://github.com/finner/openFPGA-WolfUnit
-releases: []
-funding:

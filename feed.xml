@@ -1,0 +1,42 @@
+---
+layout: none
+---
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator>
+  <link href="{{ '/feed.xml' | relative_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ site.url }}" rel="alternate" type="text/html"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ '/feed.xml' | relative_url }}</id>
+  <title type="html">{{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <author>
+    <name>{{ site.author.name | xml_escape }}</name>
+  </author>
+  {%- assign core_releases = "" | split: "" -%}
+  {%- for core_hash in site.data.cores -%}
+    {%- assign core = core_hash[1] -%}
+    {%- assign core_releases = core_releases | concat: core.releases -%}
+  {%- endfor -%}
+  {%- assign releases_by_date = core_releases | group_by_exp: "release", "release.date | date: '%Y-%m-%dT%H:%M:%S%z'" | sort_natural: "name" | reverse -%}
+  {%- assign release_count = 0 -%}
+  {%- for release_group in releases_by_date -%}
+    {%- for release in release_group.items -%}
+      {%- if release_count < 10 -%}
+  <entry>
+    <title type="text">{{ release.core.metadata.shortname | xml_escape }} - {{ release.core.metadata.version | xml_escape }}</title>
+    <link href="{{ release.download_url | xml_escape }}" />
+    <published>{{ release.date | date_to_xmlschema }}</published>
+    <updated>{{ release.date | date_to_xmlschema }}</updated>
+    <summary>{{ release.core.metadata.description | xml_escape }}</summary>
+    <id>{{ release.download_url | xml_escape }}</id>
+    <content type="text"><![CDATA[{{ release.info }}]]></content>
+    <author>
+      <name>{{ release.core.metadata.author | xml_escape }}</name>
+    </author>
+    <summary type="text"><![CDATA[{{ release.core.metadata.description }}]]></summary>
+  </entry>
+        {%- assign release_count = release_count | plus: 1 -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+</feed>

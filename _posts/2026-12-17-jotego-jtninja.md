@@ -1,9 +1,0 @@
----
-layout: post
-author: jotego
-title: jotego.jtninja - 8956118
-date: 2026-12-17
-categories: ["Arcade", "jtninja"]
-tags: [jotego.jtninja]
----
-
