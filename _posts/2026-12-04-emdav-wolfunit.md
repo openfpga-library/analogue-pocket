@@ -3,7 +3,7 @@ layout: post
 author: EmDav
 title: EmDav.WolfUnit - 0.1.0
 date: 2026-12-04
-categories: ["Arcade", "Mortal Kombat 3"]
+categories: ["Arcade", "Wolf Unit+"]
 tags: [EmDav.WolfUnit]
 ---
 Midway Wolf Unit arcade core for Analogue Pocket
