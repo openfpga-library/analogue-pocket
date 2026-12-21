@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: EXPRO02 Arcade Collection
+manufacturer: Kaneko / Comad
+year: 1990

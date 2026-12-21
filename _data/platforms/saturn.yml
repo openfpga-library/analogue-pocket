@@ -1,5 +1,5 @@
 --- !ruby/object:Analogue::Platform
 category: Console
-name: Sega Saturn
+name: Saturn
 manufacturer: Sega
 year: 1994
