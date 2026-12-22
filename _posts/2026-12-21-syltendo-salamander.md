@@ -1,7 +1,7 @@
 ---
 layout: post
 author: syltendo
-title: syltendo.salamander - 0.1.2
+title: syltendo.salamander - 0.1.3
 date: 2026-12-21
 categories: ["Arcade", "Salamander"]
 tags: [syltendo.salamander]
@@ -21,15 +21,20 @@ on Jotego's jtframe framework. Ported to the Pocket by syltendo.
   in Assets/salamander/syltendo.salamander, then place the .rom files in Assets/salamander/common
 * Shot on B, Missile on A, Shot+Missile on X, Coin on Select,
   Start on Start; Life Force (Japan) also has Power-up on Y
+* Turbo Shot+Missile in Core Settings (Off by default): On pulses
+  held Shot and Missile about 12 times a second. Power-up is
+  never pulsed, and firing with X never activates it, but
+  pressing Y while holding X still does
 * DIP switches in Core Settings (the game has no Free Play)
 * Fast Mode in Core Settings (Off by default): On runs the main CPU
   at 1.75x to reduce slowdown; game speed and music stay stock
-* Start Stage (1-6) and Start Loop (1-4) in Core Settings:
-  a new game starts at the selected stage and loop. Start Stage
+* Start Stage (stages shown by name) and Start Loop (1-4)
+  in Core Settings: a new game starts at the selected stage
+  and loop. Life Force (Japan) shows its own stage names. Start Stage
   and Start Loop are not saved: both reset to 1 every time you
   launch the core
 * Player 1 is (Vic Viper / Lord British) in Core Settings:
   Lord British starts you on the player 2 side
 
-Version 0.1.2 (beta)
+Version 0.1.3 (beta)
 
