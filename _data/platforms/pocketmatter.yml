@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Others
+name: pocketmatter
+manufacturer: medium-fi
+year: 2026

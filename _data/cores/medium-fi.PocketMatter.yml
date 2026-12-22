@@ -1,0 +1,68 @@
+--- !ruby/object:Inventory::Core
+id: medium-fi.PocketMatter
+repository: !ruby/object:GitHub::Repository
+  name: pocketmatter
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: medium-fi
+  html_url: https://github.com/medium-fi/pocketmatter
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-22 18:57:46.000000000 Z
+  download_url: https://github.com/medium-fi/pocketmatter/releases/download/v1.0.0/medium-fi.PocketMatter_1.0.0_2026-12-22.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - pocketmatter
+      shortname: PocketMatter
+      description: A playground for water, sand and a chrome marble
+      author: medium-fi
+      url: https://github.com/medium-fi/pocketmatter
+      version: 1.0.0
+      date_release: '2026-12-22'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots: []
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Codex
+    - Claude
+  info: |
+    pocketmatter
+
+    Tap the D-pad to start a wave.
+    Push again as it comes back.
+
+    L and D-pad   Orbit the tank
+    R and D-pad   Carry the marble
+    Release R     Throw while moving
+    R + tap X     Float or heavy
+
+    A   Use the scene tool
+    B   Reverse gravity
+    X   Show particles
+    Y   Toggle showcase
+
+    Start    Pause or resume
+             Tap A to step
+             Hold A for 1/4 speed
+             D-pad to orbit
+    Select   Next scene
+             Hold to restart
+
+    Scene tools
+    Surf         Paddle
+    Sandcastle   Send a wave
+    Dam          Open / hold to pour
+    Whirlpool    Tap to reverse
+                 Hold for a jet
+    Freefall     Gather particles
+  requires_license: false
+funding:
