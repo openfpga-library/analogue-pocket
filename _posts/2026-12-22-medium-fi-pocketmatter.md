@@ -1,38 +1,41 @@
 ---
 layout: post
 author: medium-fi
-title: medium-fi.PocketMatter - 1.0.0
+title: medium-fi.PocketMatter - 1.0.1
 date: 2026-12-22
 categories: ["Others", "pocketmatter"]
 tags: [medium-fi.PocketMatter]
 ---
-pocketmatter
-
 Tap the D-pad to start a wave.
 Push again as it comes back.
 
-L and D-pad   Orbit the tank
-R and D-pad   Carry the marble
-Release R     Throw while moving
-R + tap X     Float or heavy
+    L + D-pad    Orbit the tank
+    R + D-pad    Move the marble
+    Release R    Throw if moving
+    R + tap X    Float or heavy
+    A            Scene tool
+    Hold B       Reverse gravity
+    X            Particle view
+    Y            Showcase
+    Start        Pause or resume
+    Select       Next scene
+    Hold Select  Restart scene
+    Hold L + R   Toggle stats
 
-A   Use the scene tool
-B   Reverse gravity
-X   Show particles
-Y   Toggle showcase
+While paused
 
-Start    Pause or resume
-         Tap A to step
-         Hold A for 1/4 speed
-         D-pad to orbit
-Select   Next scene
-         Hold to restart
+    D-pad        Orbit the tank
+    Tap A        Single step
+    Hold A       Quarter speed
+    R + tap X    Float or heavy
 
 Scene tools
-Surf         Paddle
-Sandcastle   Send a wave
-Dam          Open / hold to pour
-Whirlpool    Tap to reverse
-             Hold for a jet
-Freefall     Gather particles
+
+    Surf         Paddle
+    Sandcastle   Send a wave
+    Dam          Tap to open
+                 Hold to pour
+    Whirlpool    Tap to reverse
+                 Hold for a jet
+    Freefall     Pull to center
 
