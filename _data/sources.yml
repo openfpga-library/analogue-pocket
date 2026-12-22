@@ -620,3 +620,4 @@
 - repository: ongogablogian/openfpga-pgm
   assets:
     - ^PGM-[0-9.]+\.zip$
+- repository: laserrapt0r/openfpga-breakfree
