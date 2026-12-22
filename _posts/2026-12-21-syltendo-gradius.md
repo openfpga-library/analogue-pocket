@@ -1,7 +1,7 @@
 ---
 layout: post
 author: syltendo
-title: syltendo.gradius - 0.2.6
+title: syltendo.gradius - 0.2.7
 date: 2026-12-21
 categories: ["Arcade", "Gradius"]
 tags: [syltendo.gradius]
@@ -22,10 +22,11 @@ Jotego's jtframe framework. Ported to the Pocket by syltendo.
   Power-Up on Y
 * Turbo Shot+Missile in Core Settings is optional autofire
 * Start Stage in Core Settings chooses the starting stage
+  by name (1 Volcano to 7 Base)
 * Start Loop in Core Settings chooses the starting loop (1-3);
   Start Stage and Start Loop are not saved: both reset to 1
   every time you launch the core
 * Fast Mode in Core Settings reduces slowdowns (off by default)
 
-Version 0.2.6 (beta)
+Version 0.2.7 (beta)
 
