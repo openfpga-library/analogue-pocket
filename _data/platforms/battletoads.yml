@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Battletoads
+manufacturer: Rare / Electronic Arts
+year: 1994
