@@ -616,3 +616,4 @@
   assets:
     - ^EmDav-Capcom-ZN2-Pocket-v[0-9.]+[.]zip$
 - repository: finner/openfpga-wolfunit-plus
+- repository: medium-fi/pocketmatter
