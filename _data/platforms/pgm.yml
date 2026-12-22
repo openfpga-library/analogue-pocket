@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: IGS PGM
+manufacturer: IGS
+year: 1997
