@@ -75,4 +75,5 @@ releases:
     Controls: A Attack, B Jump, Select Coin,
     Start Start, X Service Menu, Y Pause.
   requires_license: false
-funding:
+funding: !ruby/object:GitHub::Funding
+  buy_me_a_coffee: https://buymeacoffee.com/emdavfpgav
