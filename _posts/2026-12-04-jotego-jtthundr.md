@@ -1,9 +1,0 @@
----
-layout: post
-author: jotego
-title: jotego.jtthundr - e379464
-date: 2026-12-04
-categories: ["Arcade", "jtthundr"]
-tags: [jotego.jtthundr]
----
-

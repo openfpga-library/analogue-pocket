@@ -1,0 +1,20 @@
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb my-4 p-0">
+    <li class="breadcrumb-item">
+      <a href="{{ '/' | relative_url }}">Home</a>
+    </li>
+    {% for category in page.categories %}
+      {% assign paths = page.categories | slice: 0, forloop.index %}
+      {% assign path_url = '/' %}
+      {% for path in paths %}
+        {% assign path_url = path | slugify | prepend: path_url | append: '/' %}
+      {% endfor %}
+      {% assign path_url = path_url | replace_first: site.baseurl %}
+      {% assign path_page = site.pages | where: 'url', path_url | first %}
+      <li class="breadcrumb-item">
+        <a href="{{ path_page.url | relative_url | default: '#' }}">{{ path_page.title | default: category | escape }}</a>
+      </li>
+    {% endfor %}
+    <li class="breadcrumb-item active" aria-current="page">{{ page.title | escape }}</li>
+  </ol>
+</nav>

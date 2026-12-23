@@ -1,0 +1,49 @@
+---
+# Feel free to add content and custom Front Matter to this file.
+# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+
+layout: page
+---
+
+<div class="row g-3 mb-3">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+    {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
+    {%- assign category = page.platform_category -%}
+    {%- assign category_platforms = site.data.platforms | group_by_exp: "item", "item[1].category" | where: "name", category | first -%}
+    {%- assign platforms_by_name = category_platforms.items | group_by_exp: "item", "item[1].name" | sort_natural: "name" -%}
+    {%- for platform_group in platforms_by_name -%}
+      {%- for platform_entry in platform_group.items -%}
+        {%- assign platform_id = platform_entry[0] -%}
+        {%- assign platform = platform_entry[1] -%}
+        {%- assign latest_date = "" -%}
+
+        {%- assign platform_cores = site.data.cores | where_exp: "item", "item.releases.last.core.metadata.platform_ids contains platform_id" -%}
+        {%- for core in platform_cores -%}
+          {%- assign latest_release = core.releases | last -%}
+          {%- assign release_date = latest_release.date | date: "%Y-%m-%d" -%}
+          {%- if latest_release.date and release_date > latest_date -%}
+            {%- assign latest_date = release_date -%}
+          {%- endif -%}
+        {%- endfor -%}
+
+        {%- assign cores_count = platform_cores | size -%}
+      
+        <div class="col">
+          <div class="card h-100">
+            {% capture platform_image %}/assets/images/platforms/{{ platform_id }}.png{% endcapture %}
+            <img src="{{ platform_image | relative_url }}" class="card-img-top" alt="{{ platform.name }}">
+            <div class="card-body">
+              <h5 class="card-title">{{ platform.name }}</h5>
+              <h6 class="card-subtitle mb-2 text-body-secondary">{{ platform.manufacturer }}</h6>
+              {% capture platform_url %}/categories/{{ platform.category | slugify }}/{{ platform_id }}{% endcapture %}
+              <a href="{{ platform_url | relative_url }}" class="btn btn-outline-secondary">Cores <span class="badge text-bg-primary">{{ cores_count }}</span></a>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">Last updated {{ latest_date | date: date_format }}</small>
+            </div>
+          </div>
+        </div>
+      {%- endfor -%}
+    {%- endfor -%}
+  </div>
+</div>

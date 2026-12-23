@@ -5,147 +5,71 @@
 layout: page
 title: Analogue Pocket
 ---
+
 The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-system portable handheld designed and built by [Analogue](https://www.analogue.co).
 
-<div class="row g-3 mb-3">
-  <div class="col-md-9">
-    <div class="input-group">
-      <input id="search" type="text" class="form-control" placeholder="Search" aria-label="Search" aria-describedby="btn-search">
-      <button id="btn-search" type="button" class="btn btn-secondary"><i class="bi bi-search" role="img" aria-label="Search"></i></button>
-    </div>
-  </div>
-  <div class="col-md-3">
-    <label class="visually-hidden" for="sort">Sort by</label>
-    <div class="input-group">
-      <select id="sort" class="form-select">
-        <option value="author">Author</option>
-        <option value="category">Category</option>
-        <option value="latest_release" selected="selected">Latest Release</option>
-        <option value="platform">Platform</option>
-      </select>
-      <button id="btn-sort" class="btn btn-secondary" type="button"><i class="bi bi-sort-down" role="img" aria-label="Descending"></i></button>
-    </div>
-  </div>
-  <div class="col-md-10">
-    <fieldset>
-      <legend class="visually-hidden">Filter by Category</legend>
-      <input id="category-arcade" type="checkbox" class="btn-check" name="category" autocomplete="off">
-      <label class="btn btn-outline-secondary" for="category-arcade">Arcade</label>
-      <input id="category-arcade-multi" type="checkbox" class="btn-check" name="category" autocomplete="off">
-      <label class="btn btn-outline-secondary" for="category-arcade-multi">Arcade Multi</label>
-      <input id="category-computer" type="checkbox" class="btn-check" name="category" autocomplete="off">
-      <label class="btn btn-outline-secondary" for="category-computer">Computer</label>
-      <input id="category-console" type="checkbox" class="btn-check" name="category" autocomplete="off">
-      <label class="btn btn-outline-secondary" for="category-console">Console</label>
-      <input id="category-handheld" type="checkbox" class="btn-check" name="category" autocomplete="off">
-      <label class="btn btn-outline-secondary" for="category-handheld">Handheld</label>
-      <input id="category-others" type="checkbox" class="btn-check" name="category" autocomplete="off">
-      <label class="btn btn-outline-secondary" for="category-others">Others</label>
-    </fieldset>
-  </div>
-  <div class="col-md-2">
-    <div class="btn-group float-md-end" role="tablist">
-      <input type="radio" class="btn-check active" name="display" id="display-gallery" data-bs-toggle="tab" data-bs-target="#tab-gallery" role="tab" aria-controls="tab-gallery" aria-selected="true" autocomplete="off" checked>
-      <label class="btn btn-outline-secondary" for="display-gallery"><i class="bi bi-grid-fill"></i> Gallery</label>
-      <input type="radio" class="btn-check" name="display" id="display-list" data-bs-toggle="tab" data-bs-target="#tab-list" role="tab" aria-controls="tab-list" aria-selected="false" autocomplete="off">
-      <label class="btn btn-outline-secondary" for="display-list"><i class="bi bi-list"></i> List</label>
-    </div>
-  </div>
-</div>
-<div class="tab-content">
-  <div class="tab-pane fade show active" id="tab-gallery" role="tabpanel" aria-labelledby="gallery-tab">
-    <div id="gallery-cores" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
-    {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
-    {%- for core_hash in site.data.cores -%}
-      {%- assign core = core_hash[1] -%}
-      {%- assign release = core.releases | last -%}
-      {%- assign platform_id = release.core.metadata.platform_ids | first -%}
-      {%- assign platform = site.data.platforms[platform_id] -%}
-      {%- assign core_slug = core.id | slugify -%}
-      {%- assign post_url = site.posts | where: 'slug', core_slug | map: 'url' | first -%}
-      {%- assign icon_path = core.id | prepend: '/assets/images/authors/' | append: '.png' -%}
-      {%- assign icon_exists = site.static_files | where: 'path', icon_path | first -%}
-      <div class="col d-block">
-        <div class="card h-100">
-          <a href="{{ core.repository.html_url }}"><img src="{{ platform_id | prepend: '/assets/images/platforms/' | append: '.png' | relative_url }}" class="card-img-top" alt="{{ platform.name }}" /></a>
-          <div class="card-body">
-            <h5 class="card-title"><span class="me-2">{{ platform.name }}</span>{%- if release.requires_license -%}<i class="bi bi-lock-fill" data-bs-toggle="tooltip" data-bs-title="License Required"></i>{%- endif -%}</h5>
-            <h6 class="card-subtitle mb-2 text-body-secondary">
-              {{ release.core.metadata.description }}
-            </h6>        
-            <p class="card-text">
-              <a class="d-flex align-items-center text-muted text-decoration-none" href="{{ release.core.metadata.url | default: '#' }}" target="_blank" rel="noopener">
-                {%- if icon_exists -%}<img class="mb-0 me-2 rounded-2" src="{{ icon_path | relative_url }}" />{%- endif -%}
-                <span>{{ release.core.metadata.author }}</span>
-              </a>
-            </p>
-            <a href="#" class="card-link"><span class="badge bg-secondary">{{ platform.category }}</span></a>
-          </div>
-          <div class="card-footer">
-            <div class="d-flex justify-content-between align-items-center">
-              <div class="btn-group">
-                <a href="{{ core.repository.html_url }}" class="btn btn-sm btn-outline-secondary"><i class="bi bi-github" role="img" aria-label="GitHub"></i></a>
-                {%- if core.funding -%}
-                {%- assign sponsor_id = core_slug | prepend: 'sponsor-' -%}
-                <div class="btn-group">
-                  <a href="#" class="btn btn-sm btn-outline-secondary dropdown-toggle" role="button" id="{{ sponsor_id }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-heart-fill" role="img" aria-label="Sponsor"></i></a>
-                  <ul class="dropdown-menu" aria-labelledby="{{ sponsor_id }}">
-                  {%- if core.funding.buy_me_a_coffee -%}
-                    <li><a class="dropdown-item" href="{{ core.funding.buy_me_a_coffee }}">Buy Me a Coffee</a></li>
-                  {%- endif -%}
-                  {%- for funding_url in core.funding.github -%}
-                    <li><a class="dropdown-item" href="{{ funding_url }}">GitHub Sponsors</a></li>
-                  {%- endfor -%}
-                  {%- if core.funding.ko_fi -%}
-                    <li><a class="dropdown-item" href="{{ core.funding.ko_fi }}">Ko-fi</a></li>
-                  {%- endif -%}
-                  {%- if core.funding.patreon -%}
-                    <li><a class="dropdown-item" href="{{ core.funding.patreon }}">Patreon</a></li>
-                  {%- endif -%}
-                  {%- for funding_url in core.funding.custom -%}
-                    <li><a class="dropdown-item" href="{{ funding_url }}">Sponsor</a></li>
-                  {%- endfor -%}
-                  </ul>
-                </div>                
-                {%- endif -%}
-                <a href="{{ release.download_url }}" class="btn btn-sm btn-outline-secondary"><i class="bi bi-download" role="img" aria-label="Download"></i></a>
-              </div>
-              <a class="link-secondary link-underline-secondary link-underline-opacity-0 link-underline-opacity-100-hover small" href="{{ post_url | relative_url }}">{{ release.core.metadata.version }} • {{ release.core.metadata.date_release | date: date_format }}</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<h2 class="mt-5">Latest Releases</h2>
+
+{%- assign releases = "" | split: "" -%}
+{%- for core in site.data.cores -%}
+  {%- assign releases = releases | push: core[1].releases.last -%}
+{%- endfor -%}
+{%- assign releases = releases | sort: "date" | reverse -%}
+{%- assign carousel_slides = releases.size | at_most: 10 -%}
+<div id="carousel-latest-release" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    {%- for i in (1..carousel_slides) -%}
+      <button type="button" data-bs-target="#carousel-latest-release" data-bs-slide-to="{{ forloop.index0 }}" class="{% if forloop.first %}active{% endif %}" aria-current="{% if forloop.first %}true{% endif %}" aria-label="Slide {{ forloop.index }}"></button>
     {%- endfor -%}
+  </div>
+  <div class="carousel-inner">  
+  {%- for release in releases -%}  
+    {%- if forloop.index > carousel_slides -%}
+      {%- break -%}
+    {%- endif -%}
+    {%- assign platform_id = release.core.metadata.platform_ids | first -%}
+    {%- assign platform = site.data.platforms[platform_id] -%}
+    <div class="carousel-item {% if forloop.first %}active{% endif %}">
+      {% capture platform_url %}/categories/{{ platform.category | slugify }}/{{ platform_id }}{% endcapture %}
+      {% capture platform_image %}/assets/images/platforms/{{ platform_id }}.png{% endcapture %}
+      <a href="{{ platform_url | relative_url }}"><img src="{{ platform_image | relative_url }}" class="d-block w-100" alt="{{ platform.name }}"></a>
+      <div class="carousel-caption d-none d-md-block">
+        <h5><span class="bg-dark bg-opacity-50 text-white rounded p-1">{{ platform.name }}</span></h5>
+        <p><span class="bg-dark bg-opacity-50 text-white rounded p-1">{{ release.core.metadata.description }}</span></p>
+      </div>
+    </div>
+  {%- endfor -%}
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carousel-latest-release" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carousel-latest-release" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<h2 class="mt-5 pb-2 border-bottom">Features</h2>
+<div class="row g-4 py-5 row-cols-1 row-cols-lg-2">
+  <div class="col d-flex align-items-start">
+    <div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+      <svg class="bi" width="1em" height="1em" aria-hidden="true"><use xlink:href="#grid-fill"></use></svg>
+    </div>
+    <div>
+      <h3 class="fs-2 text-body-emphasis">Categories</h3>
+      <p>Explore the different platform categories supported by the Analogue Pocket, from classic handhelds to home consoles and arcade systems. Browse categories to discover which gaming platforms are available and the cores associated with each.</p>
+      <a href="{{ '/categories' | relative_url }}" class="btn btn-primary">Browse</a>
     </div>
   </div>
-  <div class="tab-pane fade" id="tab-list" role="tabpanel" aria-labelledby="list-tab">
-    <div class="table-responsive">
-      <table id="list-cores" class="table table-striped table-hover">
-        <thead>
-          <tr>
-            <th>Platform</th>
-            <th>Category</th>
-            <th>Author</th>
-            <th>Version</th>
-            <th>Date</th>
-          </tr>
-        </thead>
-        <tbody>
-        {%- for core_hash in site.data.cores -%}
-          {%- assign core = core_hash[1] -%}          
-          {%- assign release = core.releases | last -%}
-          {%- assign platform_id = release.core.metadata.platform_ids | first -%}
-          {%- assign platform = site.data.platforms[platform_id] -%}
-          <tr class="d-table-row">
-            <td><a href="{{ core.repository.html_url }}">{{ platform.name }}</a></td>
-            <td>{{ platform.category }}</td>
-            <td>{{ release.core.metadata.author }}</td>
-            <td><a href="{{ release.download_url }}">{{ release.core.metadata.version }}</a></td>
-            <td>{{ release.core.metadata.date_release | date: date_format }}</td>
-          </tr>
-        {%- endfor -%}
-        </tbody>
-      </table>
+  <div class="col d-flex align-items-start">
+    <div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+      <svg class="bi" width="1em" height="1em" aria-hidden="true"><use xlink:href="#list"></use></svg>
+    </div>
+    <div>
+      <h3 class="fs-2 text-body-emphasis">Cores</h3>
+      <p>Browse a centralized list of available FPGA cores for the Analogue Pocket, including supported systems and core details. Easily discover new cores and access their downloads to expand your gaming library.</p>
+      <a href="{{ '/cores' | relative_url }}" class="btn btn-primary">Browse</a>
     </div>
   </div>
 </div>
