@@ -21,8 +21,8 @@ module Jekyll
         ---
         layout: #{LAYOUT}
         title: #{@platform_name}
-        categories: [#{[ANALOGUE_POCKET, CATEGORIES, @category, @platform_name].map(&:dump).join(', ')}]
-        platform: #{@platform_name}
+        categories: [#{[ANALOGUE_POCKET, CATEGORIES, @category].map(&:dump).join(', ')}]
+        platform: #{@platform_id}
         ---
       MARKDOWN
     end
