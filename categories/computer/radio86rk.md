@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Radio-86RK"
+title: Radio-86RK
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: "radio86rk"
+platform: radio86rk
 ---

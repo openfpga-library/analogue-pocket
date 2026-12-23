@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Tekken 3"
+title: Tekken 3
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: "tekken3"
+platform: tekken3
 ---

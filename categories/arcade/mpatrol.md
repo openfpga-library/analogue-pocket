@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Moon Patrol"
+title: Moon Patrol
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: "mpatrol"
+platform: mpatrol
 ---

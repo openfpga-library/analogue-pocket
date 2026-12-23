@@ -1,6 +1,6 @@
 ---
 layout: platform
 title: Battletoads
-categories: ["Analogue Pocket", "Categories", "Arcade", "Battletoads"]
-platform: Battletoads
+categories: ["Analogue Pocket", "Categories", "Arcade"]
+platform: battletoads
 ---

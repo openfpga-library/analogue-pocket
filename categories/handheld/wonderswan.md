@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "WonderSwan Color"
+title: WonderSwan Color
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: "wonderswan"
+platform: wonderswan
 ---

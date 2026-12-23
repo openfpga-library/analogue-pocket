@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Super Gameboy"
+title: Super Gameboy
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: "sgb"
+platform: sgb
 ---

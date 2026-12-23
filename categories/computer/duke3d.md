@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Duke Nukem 3D"
+title: Duke Nukem 3D
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: "duke3d"
+platform: duke3d
 ---

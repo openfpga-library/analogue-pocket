@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Data East 32-bit ARM"
+title: Data East 32-bit ARM
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: "deco32"
+platform: deco32
 ---

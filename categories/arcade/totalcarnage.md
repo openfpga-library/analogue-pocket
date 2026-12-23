@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Total Carnage"
+title: Total Carnage
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: "totalcarnage"
+platform: totalcarnage
 ---

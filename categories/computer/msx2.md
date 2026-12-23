@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "MSX2"
+title: MSX2
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: "msx2"
+platform: msx2
 ---

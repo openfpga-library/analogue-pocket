@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Mega Duck"
+title: Mega Duck
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: "mega_duck"
+platform: mega_duck
 ---

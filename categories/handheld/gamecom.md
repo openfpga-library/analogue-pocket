@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Game.com"
+title: Game.com
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: "gamecom"
+platform: gamecom
 ---

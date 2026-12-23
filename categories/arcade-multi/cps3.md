@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Capcom CPS 3"
+title: Capcom CPS 3
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: "cps3"
+platform: cps3
 ---

@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Xain'd Sleena"
+title: Xain'd Sleena
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: "xaindsleena"
+platform: xaindsleena
 ---

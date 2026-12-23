@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Ambient Pocket"
+title: Ambient Pocket
 categories: ["Analogue Pocket", "Categories", "Music"]
-platform: "ambient"
+platform: ambient
 ---

@@ -1,9 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: platform
-title: "Q*Bert"
+title: Q*Bert
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: "qbert"
+platform: qbert
 ---

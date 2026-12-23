@@ -1,6 +1,6 @@
 ---
 layout: platform
 title: Rival Schools
-categories: ["Analogue Pocket", "Categories", "Arcade", "Rival Schools"]
-platform: Rival Schools
+categories: ["Analogue Pocket", "Categories", "Arcade"]
+platform: zn2rs
 ---

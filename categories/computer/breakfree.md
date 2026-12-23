@@ -1,6 +1,6 @@
 ---
 layout: platform
 title: BreakFree
-categories: ["Analogue Pocket", "Categories", "Computer", "BreakFree"]
-platform: BreakFree
+categories: ["Analogue Pocket", "Categories", "Computer"]
+platform: breakfree
 ---
