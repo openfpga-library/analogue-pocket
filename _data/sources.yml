@@ -569,6 +569,7 @@
     - Pac_Man/PacMan_Pocket.zip
     - Space_Gun/SpaceGun_Pocket.zip
     - Chase_HQ/ChaseHQ_Pocket.zip
+    - Puckman_Multi/Puckman_Multi_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
