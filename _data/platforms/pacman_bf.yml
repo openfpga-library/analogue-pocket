@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Pac-Man
+manufacturer: Midway
+year: 1980
