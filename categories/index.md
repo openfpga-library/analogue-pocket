@@ -14,7 +14,7 @@ categories: ["Analogue Pocket"]
     {%- for category_platform in category_platforms -%}
       {%- assign category = category_platform.name -%}
 
-      {%- assign latest_date = "" -%}
+      {%- assign latest_timestamp = 0 -%}
       {%- assign latest_platform = "" -%}
 
       {%- for platform in category_platform.items -%}
@@ -22,9 +22,9 @@ categories: ["Analogue Pocket"]
         {%- assign platform_cores = site.data.cores | where_exp: "item", "item.releases.last.core.metadata.platform_ids contains platform_id" -%}
         {%- for core in platform_cores -%}
           {%- assign latest_release = core.releases | last -%}
-          {%- assign release_date = latest_release.date | date: "%Y-%m-%d" -%}
-          {%- if release_date > latest_date -%}
-            {%- assign latest_date = release_date -%}
+          {%- assign release_timestamp = latest_release.date | date: "%s" | plus: 0 -%}
+          {%- if release_timestamp > latest_timestamp -%}
+            {%- assign latest_timestamp = release_timestamp -%}
             {%- assign latest_platform = platform_id -%}
           {%- endif -%}
         {%- endfor -%}
@@ -42,7 +42,7 @@ categories: ["Analogue Pocket"]
             <a href="{{ category_url | relative_url }}" class="btn btn-outline-secondary">Platforms <span class="badge text-bg-primary">{{ platform_count }}</span></a>
           </div>
           <div class="card-footer">
-            <small class="text-body-secondary">Last updated {{ latest_date | date: date_format }}</small>
+            <small class="text-body-secondary">Last updated {{ latest_timestamp | date: date_format }}</small>
           </div>
         </div>
       </div>
