@@ -1,5 +1,5 @@
 --- !ruby/object:Analogue::Platform
 category: Arcade
-name: Pac-Man
-manufacturer: Midway
+name: Puckman Multi
+manufacturer: Namco
 year: 1980
