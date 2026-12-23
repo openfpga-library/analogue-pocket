@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Bank Panic
+title: "Bank Panic"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bankpanic
+platform: "bankpanic"
 ---
