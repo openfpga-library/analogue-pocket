@@ -18,9 +18,9 @@ module Jekyll
       <<~MARKDOWN
         ---
         layout: #{LAYOUT}
-        title: #{@category}
+        title: #{@category.dump}
         categories: [#{[ANALOGUE_POCKET, CATEGORIES].map(&:dump).join(', ')}]
-        platform_category: #{@category}
+        platform_category: #{@category.dump}
         ---
       MARKDOWN
     end
