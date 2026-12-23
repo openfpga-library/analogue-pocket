@@ -5,11 +5,12 @@
 layout: page
 title: Analogue Pocket
 ---
+
 The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-system portable handheld designed and built by [Analogue](https://www.analogue.co).
 
-## Latest Releases
+<h2 class="mt-5">Latest Releases</h2>
 
-{% assign releases = "" | split: "" %}
+{%- assign releases = "" | split: "" -%}
 {%- for core in site.data.cores -%}
   {%- assign releases = releases | push: core[1].releases.last -%}
 {%- endfor -%}
@@ -23,7 +24,7 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
   </div>
   <div class="carousel-inner">  
   {%- for release in releases -%}  
-    {%- if forloop.index1 > carousel_slides -%}
+    {%- if forloop.index > carousel_slides -%}
       {%- break -%}
     {%- endif -%}
     {%- assign platform_id = release.core.metadata.platform_ids | first -%}
@@ -47,4 +48,28 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
   </button>
+</div>
+
+<h2 class="mt-5 pb-2 border-bottom">Features</h2>
+<div class="row g-4 py-5 row-cols-1 row-cols-lg-2">
+  <div class="col d-flex align-items-start">
+    <div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+      <svg class="bi" width="1em" height="1em" aria-hidden="true"><use xlink:href="#grid-fill"></use></svg>
+    </div>
+    <div>
+      <h3 class="fs-2 text-body-emphasis">Categories</h3>
+      <p>Explore the different platform categories supported by the Analogue Pocket, from classic handhelds to home consoles and arcade systems. Browse categories to discover which gaming platforms are available and the cores associated with each.</p>
+      <a href="{{ '/categories' | relative_url }}" class="btn btn-primary">Browse</a>
+    </div>
+  </div>
+  <div class="col d-flex align-items-start">
+    <div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+      <svg class="bi" width="1em" height="1em" aria-hidden="true"><use xlink:href="#list"></use></svg>
+    </div>
+    <div>
+      <h3 class="fs-2 text-body-emphasis">Cores</h3>
+      <p>Browse a centralized list of available FPGA cores for the Analogue Pocket, including supported systems and core details. Easily discover new cores and access their downloads to expand your gaming library.</p>
+      <a href="{{ '/cores' | relative_url }}" class="btn btn-primary">Browse</a>
+    </div>
+  </div>
 </div>
