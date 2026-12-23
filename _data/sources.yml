@@ -623,3 +623,4 @@
     - ^PGM-[0-9.]+\.zip$
 - repository: laserrapt0r/openfpga-breakfree
 - repository: emdavfpga-code/openfpga-battletoads
+- repository: syltendo/openfpga-bomberman
