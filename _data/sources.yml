@@ -567,6 +567,7 @@
     - Locked_n_Loaded/Locked_n_Loaded_Pocket.zip
     - Fantasia/EXPRO02_Pocket.zip
     - Pac_Man/PacMan_Pocket.zip
+    - Space_Gun/SpaceGun_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
