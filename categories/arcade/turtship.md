@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Turtle Ship
+title: "Turtle Ship"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: turtship
+platform: "turtship"
 ---

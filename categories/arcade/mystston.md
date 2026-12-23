@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mysterious Stones
+title: "Mysterious Stones"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mystston
+platform: "mystston"
 ---

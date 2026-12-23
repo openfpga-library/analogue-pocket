@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: SimCity
+title: "SimCity"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: simcity
+platform: "simcity"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: SkyRoads
+title: "SkyRoads"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: skyroads
+platform: "skyroads"
 ---

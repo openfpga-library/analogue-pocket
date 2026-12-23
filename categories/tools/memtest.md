@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mem Tester
+title: "Mem Tester"
 categories: ["Analogue Pocket", "Categories", "Tools"]
-platform: memtest
+platform: "memtest"
 ---

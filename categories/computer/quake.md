@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Quake
+title: "Quake"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: quake
+platform: "quake"
 ---

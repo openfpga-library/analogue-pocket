@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Gallop Racer
+title: "Gallop Racer"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: zn1gall
+platform: "zn1gall"
 ---

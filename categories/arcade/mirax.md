@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mirax
+title: "Mirax"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mirax
+platform: "mirax"
 ---

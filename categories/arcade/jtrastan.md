@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtrastan
+title: "jtrastan"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtrastan
+platform: "jtrastan"
 ---

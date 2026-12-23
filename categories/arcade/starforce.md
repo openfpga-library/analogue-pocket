@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Starforce
+title: "Starforce"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: starforce
+platform: "starforce"
 ---

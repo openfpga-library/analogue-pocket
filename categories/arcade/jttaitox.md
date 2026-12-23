@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jttaitox
+title: "jttaitox"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jttaitox
+platform: "jttaitox"
 ---

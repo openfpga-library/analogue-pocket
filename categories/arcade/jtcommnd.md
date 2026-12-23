@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtcommnd
+title: "jtcommnd"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtcommnd
+platform: "jtcommnd"
 ---

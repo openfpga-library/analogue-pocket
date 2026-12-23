@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Crude Buster
+title: "Crude Buster"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: cbuster
+platform: "cbuster"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtriders
+title: "jtriders"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtriders
+platform: "jtriders"
 ---

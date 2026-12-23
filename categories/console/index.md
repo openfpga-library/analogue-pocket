@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Console
+title: "Console"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Console
+platform_category: "Console"
 ---

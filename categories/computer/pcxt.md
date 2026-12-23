@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: IBM PC/XT
+title: "IBM PC/XT"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: pcxt
+platform: "pcxt"
 ---

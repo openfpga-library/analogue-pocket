@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: N-Gage
+title: "N-Gage"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: ngage
+platform: "ngage"
 ---

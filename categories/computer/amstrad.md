@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Amstrad CPC
+title: "Amstrad CPC"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: amstrad
+platform: "amstrad"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: B.Rap Boys
+title: "B.Rap Boys"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: brapboys
+platform: "brapboys"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Tau Gallery
+title: "Tau Gallery"
 categories: ["Analogue Pocket", "Categories", "Media Players"]
-platform: tau_gallery
+platform: "tau_gallery"
 ---

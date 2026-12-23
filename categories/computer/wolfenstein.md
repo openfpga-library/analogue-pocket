@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Wolfenstein
+title: "Wolfenstein"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: wolfenstein
+platform: "wolfenstein"
 ---

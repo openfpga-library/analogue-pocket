@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Krull
+title: "Krull"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: krull
+platform: "krull"
 ---

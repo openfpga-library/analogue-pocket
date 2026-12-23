@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtcomsc
+title: "jtcomsc"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtcomsc
+platform: "jtcomsc"
 ---

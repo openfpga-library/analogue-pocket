@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtroller
+title: "jtroller"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtroller
+platform: "jtroller"
 ---

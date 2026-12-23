@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: PocketWIDE NES
+title: "PocketWIDE NES"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: pocketwide_nes
+platform: "pocketwide_nes"
 ---

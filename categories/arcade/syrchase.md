@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Rail Chase
+title: "Rail Chase"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: syrchase
+platform: "syrchase"
 ---

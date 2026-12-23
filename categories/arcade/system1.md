@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: System1
+title: "System1"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: system1
+platform: "system1"
 ---

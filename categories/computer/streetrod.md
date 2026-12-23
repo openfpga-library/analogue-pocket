@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Street Rod
+title: "Street Rod"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: streetrod
+platform: "streetrod"
 ---

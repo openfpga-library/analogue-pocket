@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Xevious
+title: "Xevious"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: xevious
+platform: "xevious"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtmikie
+title: "jtmikie"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtmikie
+platform: "jtmikie"
 ---

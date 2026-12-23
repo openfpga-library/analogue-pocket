@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtarblst
+title: "jtarblst"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtarblst
+platform: "jtarblst"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: CreatiVision
+title: "CreatiVision"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: creativision
+platform: "creativision"
 ---

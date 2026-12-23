@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtcircus
+title: "jtcircus"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtcircus
+platform: "jtcircus"
 ---

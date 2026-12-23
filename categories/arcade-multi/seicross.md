@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Seicross
+title: "Seicross"
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: seicross
+platform: "seicross"
 ---

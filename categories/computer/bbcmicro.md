@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: BBC Micro
+title: "BBC Micro"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: bbcmicro
+platform: "bbcmicro"
 ---

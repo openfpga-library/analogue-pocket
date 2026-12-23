@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Zero Team USA
+title: "Zero Team USA"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: zeroteamusa
+platform: "zeroteamusa"
 ---

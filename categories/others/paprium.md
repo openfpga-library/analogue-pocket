@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Paprium
+title: "Paprium"
 categories: ["Analogue Pocket", "Categories", "Others"]
-platform: paprium
+platform: "paprium"
 ---

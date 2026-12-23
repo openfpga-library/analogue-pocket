@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Ambient Pocket
+title: "Ambient Pocket"
 categories: ["Analogue Pocket", "Categories", "Music"]
-platform: ambient
+platform: "ambient"
 ---

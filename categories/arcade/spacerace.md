@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Space Race
+title: "Space Race"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: spacerace
+platform: "spacerace"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Berzerk
+title: "Berzerk"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: berzerk
+platform: "berzerk"
 ---

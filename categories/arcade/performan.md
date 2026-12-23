@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Performan
+title: "Performan"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: performan
+platform: "performan"
 ---

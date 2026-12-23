@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Salamander
+title: "Salamander"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: salamander
+platform: "salamander"
 ---

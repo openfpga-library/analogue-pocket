@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: MegaCD
+title: "MegaCD"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: megacd
+platform: "megacd"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: The Combatribes
+title: "The Combatribes"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: combatribes
+platform: "combatribes"
 ---

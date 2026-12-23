@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Screamer 2
+title: "Screamer 2"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: screamer2
+platform: "screamer2"
 ---

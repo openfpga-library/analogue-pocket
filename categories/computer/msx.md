@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: MSX
+title: "MSX"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: msx
+platform: "msx"
 ---

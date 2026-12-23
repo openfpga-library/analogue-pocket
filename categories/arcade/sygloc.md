@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: G-LOC Air Battle
+title: "G-LOC Air Battle"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: sygloc
+platform: "sygloc"
 ---

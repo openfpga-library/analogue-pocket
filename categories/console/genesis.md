@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Genesis
+title: "Genesis"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: genesis
+platform: "genesis"
 ---

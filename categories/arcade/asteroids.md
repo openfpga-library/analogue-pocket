@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Asteroids
+title: "Asteroids"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: asteroids
+platform: "asteroids"
 ---

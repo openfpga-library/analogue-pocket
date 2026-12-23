@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jttrojan
+title: "jttrojan"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jttrojan
+platform: "jttrojan"
 ---

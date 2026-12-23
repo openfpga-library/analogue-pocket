@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Hexen
+title: "Hexen"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: hexen
+platform: "hexen"
 ---

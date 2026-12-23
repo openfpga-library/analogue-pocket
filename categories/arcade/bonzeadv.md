@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Bonze Adventure
+title: "Bonze Adventure"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bonzeadv
+platform: "bonzeadv"
 ---

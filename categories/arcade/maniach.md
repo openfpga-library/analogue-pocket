@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mania Challenge
+title: "Mania Challenge"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: maniach
+platform: "maniach"
 ---

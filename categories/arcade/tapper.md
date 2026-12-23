@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Tapper
+title: "Tapper"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: tapper
+platform: "tapper"
 ---

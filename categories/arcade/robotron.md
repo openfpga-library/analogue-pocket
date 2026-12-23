@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Robotron
+title: "Robotron"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: robotron
+platform: "robotron"
 ---

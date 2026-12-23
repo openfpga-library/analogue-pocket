@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: PICO-8
+title: "PICO-8"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: pico8
+platform: "pico8"
 ---

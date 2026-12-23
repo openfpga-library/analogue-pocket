@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: GameTank
+title: "GameTank"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: gametank
+platform: "gametank"
 ---

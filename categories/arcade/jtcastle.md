@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtcastle
+title: "jtcastle"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtcastle
+platform: "jtcastle"
 ---

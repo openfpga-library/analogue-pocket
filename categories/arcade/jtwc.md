@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtwc
+title: "jtwc"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtwc
+platform: "jtwc"
 ---

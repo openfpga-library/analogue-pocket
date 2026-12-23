@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtxmen
+title: "jtxmen"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtxmen
+platform: "jtxmen"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Spy Hunter
+title: "Spy Hunter"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: spyhunter
+platform: "spyhunter"
 ---

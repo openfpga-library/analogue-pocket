@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Robocop 2
+title: "Robocop 2"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: robocop2
+platform: "robocop2"
 ---

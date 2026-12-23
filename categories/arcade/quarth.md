@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Quarth
+title: "Quarth"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: quarth
+platform: "quarth"
 ---

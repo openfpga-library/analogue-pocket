@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Bomb Jack
+title: "Bomb Jack"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bombjack
+platform: "bombjack"
 ---

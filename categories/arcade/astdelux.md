@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Asteroids Deluxe
+title: "Asteroids Deluxe"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: astdelux
+platform: "astdelux"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtskykid
+title: "jtskykid"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtskykid
+platform: "jtskykid"
 ---

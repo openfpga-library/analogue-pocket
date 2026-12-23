@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jts16
+title: "jts16"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jts16
+platform: "jts16"
 ---

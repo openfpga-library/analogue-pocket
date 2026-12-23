@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Double Wings
+title: "Double Wings"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: dblewing
+platform: "dblewing"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Bagman
+title: "Bagman"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bagman
+platform: "bagman"
 ---

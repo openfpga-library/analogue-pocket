@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Vasara
+title: "Vasara"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: vasara
+platform: "vasara"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Rally Bike
+title: "Rally Bike"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: rallybike
+platform: "rallybike"
 ---

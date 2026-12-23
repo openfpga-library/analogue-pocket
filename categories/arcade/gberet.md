@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Green Beret
+title: "Green Beret"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: gberet
+platform: "gberet"
 ---

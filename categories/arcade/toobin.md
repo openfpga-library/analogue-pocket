@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Toobin'
+title: "Toobin'"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: toobin
+platform: "toobin"
 ---

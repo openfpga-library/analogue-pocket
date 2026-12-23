@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Gaiapolis
+title: "Gaiapolis"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: gaia
+platform: "gaia"
 ---

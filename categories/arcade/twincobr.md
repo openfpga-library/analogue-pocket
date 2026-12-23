@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Twin Cobra
+title: "Twin Cobra"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: twincobr
+platform: "twincobr"
 ---

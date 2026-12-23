@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Butterscotch
+title: "Butterscotch"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: butterscotch
+platform: "butterscotch"
 ---

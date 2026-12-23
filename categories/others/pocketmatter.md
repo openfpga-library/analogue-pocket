@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: pocketmatter
+title: "pocketmatter"
 categories: ["Analogue Pocket", "Categories", "Others"]
-platform: pocketmatter
+platform: "pocketmatter"
 ---

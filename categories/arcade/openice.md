@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: NHL Open Ice
+title: "NHL Open Ice"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: openice
+platform: "openice"
 ---

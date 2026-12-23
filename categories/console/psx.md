@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: PlayStation
+title: "PlayStation"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: psx
+platform: "psx"
 ---

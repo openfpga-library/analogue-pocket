@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Kingdom Grandprix
+title: "Kingdom Grandprix"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: kingdmgp
+platform: "kingdmgp"
 ---

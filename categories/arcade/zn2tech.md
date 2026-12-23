@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Tech Romancer
+title: "Tech Romancer"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: zn2tech
+platform: "zn2tech"
 ---

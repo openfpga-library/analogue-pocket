@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: JoJo's Venture
+title: "JoJo's Venture"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: cps3jojo
+platform: "cps3jojo"
 ---

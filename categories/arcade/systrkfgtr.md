@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Strike Fighter
+title: "Strike Fighter"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: systrkfgtr
+platform: "systrkfgtr"
 ---

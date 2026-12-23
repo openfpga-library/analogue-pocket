@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtkiwi
+title: "jtkiwi"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtkiwi
+platform: "jtkiwi"
 ---

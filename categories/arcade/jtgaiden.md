@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtgaiden
+title: "jtgaiden"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtgaiden
+platform: "jtgaiden"
 ---

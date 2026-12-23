@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Super Gameboy
+title: "Super Gameboy"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: sgb
+platform: "sgb"
 ---

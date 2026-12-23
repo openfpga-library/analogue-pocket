@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: NES
+title: "NES"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: nes
+platform: "nes"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtpinpon
+title: "jtpinpon"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtpinpon
+platform: "jtpinpon"
 ---

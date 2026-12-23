@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtcps1
+title: "jtcps1"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtcps1
+platform: "jtcps1"
 ---

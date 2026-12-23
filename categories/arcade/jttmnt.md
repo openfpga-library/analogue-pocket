@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jttmnt
+title: "jttmnt"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jttmnt
+platform: "jttmnt"
 ---

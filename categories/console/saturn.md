@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Sega Saturn
+title: "Sega Saturn"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: saturn
+platform: "saturn"
 ---

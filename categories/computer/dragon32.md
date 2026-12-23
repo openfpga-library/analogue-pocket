@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Dragon 32
+title: "Dragon 32"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: dragon32
+platform: "dragon32"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Defender
+title: "Defender"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: defender
+platform: "defender"
 ---

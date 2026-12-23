@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Adventure Vision
+title: "Adventure Vision"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: avision
+platform: "avision"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Exerion
+title: "Exerion"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: exerion
+platform: "exerion"
 ---

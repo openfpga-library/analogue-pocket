@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Half-Life
+title: "Half-Life"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: halflife
+platform: "halflife"
 ---

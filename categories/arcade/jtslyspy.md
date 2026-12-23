@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtslyspy
+title: "jtslyspy"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtslyspy
+platform: "jtslyspy"
 ---

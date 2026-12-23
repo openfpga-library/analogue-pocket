@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Tools
+title: "Tools"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Tools
+platform_category: "Tools"
 ---

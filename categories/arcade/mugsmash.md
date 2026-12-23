@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mug Smashers
+title: "Mug Smashers"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mugsmash
+platform: "mugsmash"
 ---

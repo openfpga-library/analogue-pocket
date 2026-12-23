@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtgrad3
+title: "jtgrad3"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtgrad3
+platform: "jtgrad3"
 ---

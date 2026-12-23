@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: After Burner
+title: "After Burner"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: sxaburner131
+platform: "sxaburner131"
 ---

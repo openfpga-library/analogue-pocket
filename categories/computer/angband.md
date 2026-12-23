@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Angband
+title: "Angband"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: angband
+platform: "angband"
 ---

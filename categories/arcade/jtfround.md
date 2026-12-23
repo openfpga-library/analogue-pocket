@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtfround
+title: "jtfround"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtfround
+platform: "jtfround"
 ---

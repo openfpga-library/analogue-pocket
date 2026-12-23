@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Monster Slider
+title: "Monster Slider"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mslider
+platform: "mslider"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Trog
+title: "Trog"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: trog
+platform: "trog"
 ---

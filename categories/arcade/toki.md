@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Toki
+title: "Toki"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: toki
+platform: "toki"
 ---

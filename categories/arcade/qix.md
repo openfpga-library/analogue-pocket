@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Qix
+title: "Qix"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: qix
+platform: "qix"
 ---

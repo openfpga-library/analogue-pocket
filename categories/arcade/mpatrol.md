@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Moon Patrol
+title: "Moon Patrol"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mpatrol
+platform: "mpatrol"
 ---

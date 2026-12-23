@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Cartridge Tools
+title: "Cartridge Tools"
 categories: ["Analogue Pocket", "Categories", "Tools"]
-platform: carttools
+platform: "carttools"
 ---

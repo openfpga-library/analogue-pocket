@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Lynx
+title: "Lynx"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: lynx
+platform: "lynx"
 ---

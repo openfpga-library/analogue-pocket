@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jttora
+title: "jttora"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jttora
+platform: "jttora"
 ---

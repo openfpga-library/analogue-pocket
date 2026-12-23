@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtpang
+title: "jtpang"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtpang
+platform: "jtpang"
 ---

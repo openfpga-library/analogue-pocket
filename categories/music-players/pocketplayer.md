@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: PocketPlayer
+title: "PocketPlayer"
 categories: ["Analogue Pocket", "Categories", "Music Players"]
-platform: pocketplayer
+platform: "pocketplayer"
 ---

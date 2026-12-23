@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Sorcer Striker
+title: "Sorcer Striker"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: sstriker
+platform: "sstriker"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Dstroy
+title: "Dstroy"
 categories: ["Analogue Pocket", "Categories", "Others"]
-platform: dstroy
+platform: "dstroy"
 ---

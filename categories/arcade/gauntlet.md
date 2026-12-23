@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Gauntlet
+title: "Gauntlet"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: gauntlet
+platform: "gauntlet"
 ---

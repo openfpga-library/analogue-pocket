@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mega Duck
+title: "Mega Duck"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: mega_duck
+platform: "mega_duck"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Xenophobe
+title: "Xenophobe"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: xenophobe
+platform: "xenophobe"
 ---

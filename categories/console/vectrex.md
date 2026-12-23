@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Vectrex
+title: "Vectrex"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: vectrex
+platform: "vectrex"
 ---

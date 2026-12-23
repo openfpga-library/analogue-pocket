@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Pong
+title: "Pong"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: pong
+platform: "pong"
 ---

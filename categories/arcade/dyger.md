@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Dyger
+title: "Dyger"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: dyger
+platform: "dyger"
 ---

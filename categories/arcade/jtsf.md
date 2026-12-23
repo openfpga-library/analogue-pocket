@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtsf
+title: "jtsf"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtsf
+platform: "jtsf"
 ---

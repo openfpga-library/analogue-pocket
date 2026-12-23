@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtblkout
+title: "jtblkout"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtblkout
+platform: "jtblkout"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: TMNT: Turtles In Time
+title: "TMNT: Turtles In Time"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: tmnt2
+platform: "tmnt2"
 ---

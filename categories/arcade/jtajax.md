@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtajax
+title: "jtajax"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtajax
+platform: "jtajax"
 ---

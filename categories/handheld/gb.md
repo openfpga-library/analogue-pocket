@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Game Boy
+title: "Game Boy"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: gb
+platform: "gb"
 ---

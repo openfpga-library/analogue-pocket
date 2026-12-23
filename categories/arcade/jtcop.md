@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtcop
+title: "jtcop"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtcop
+platform: "jtcop"
 ---

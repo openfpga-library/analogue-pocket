@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Atari ST
+title: "Atari ST"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: atarist
+platform: "atarist"
 ---

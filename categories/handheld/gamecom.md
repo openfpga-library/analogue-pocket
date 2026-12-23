@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Game.com
+title: "Game.com"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: gamecom
+platform: "gamecom"
 ---

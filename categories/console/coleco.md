@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: ColecoVision
+title: "ColecoVision"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: coleco
+platform: "coleco"
 ---

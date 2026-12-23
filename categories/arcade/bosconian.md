@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Bosconian
+title: "Bosconian"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bosconian
+platform: "bosconian"
 ---

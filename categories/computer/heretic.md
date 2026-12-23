@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Heretic
+title: "Heretic"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: heretic
+platform: "heretic"
 ---

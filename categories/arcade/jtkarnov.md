@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtkarnov
+title: "jtkarnov"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtkarnov
+platform: "jtkarnov"
 ---

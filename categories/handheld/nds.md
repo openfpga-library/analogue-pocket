@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Nintendo DS
+title: "Nintendo DS"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: nds
+platform: "nds"
 ---

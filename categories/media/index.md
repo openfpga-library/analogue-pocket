@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Media
+title: "Media"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Media
+platform_category: "Media"
 ---

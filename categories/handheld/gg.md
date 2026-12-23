@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Game Gear
+title: "Game Gear"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: gg
+platform: "gg"
 ---

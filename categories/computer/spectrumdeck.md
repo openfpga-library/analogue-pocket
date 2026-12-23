@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: SpectrumDeck
+title: "SpectrumDeck"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: spectrumdeck
+platform: "spectrumdeck"
 ---

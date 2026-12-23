@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Ring King
+title: "Ring King"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: ringking
+platform: "ringking"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jttrack
+title: "jttrack"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jttrack
+platform: "jttrack"
 ---

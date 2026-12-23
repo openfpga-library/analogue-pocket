@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Lunar Lander
+title: "Lunar Lander"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: lunarlander
+platform: "lunarlander"
 ---

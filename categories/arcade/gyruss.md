@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Gyruss
+title: "Gyruss"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: gyruss
+platform: "gyruss"
 ---

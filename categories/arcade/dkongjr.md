@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Donkey Kong Jr.
+title: "Donkey Kong Jr."
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: dkongjr
+platform: "dkongjr"
 ---

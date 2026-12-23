@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Nibbler
+title: "Nibbler"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: nibbler
+platform: "nibbler"
 ---

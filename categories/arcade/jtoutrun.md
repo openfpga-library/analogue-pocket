@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtoutrun
+title: "jtoutrun"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtoutrun
+platform: "jtoutrun"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Pleiads
+title: "Pleiads"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: pleiads
+platform: "pleiads"
 ---

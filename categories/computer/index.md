@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Computer
+title: "Computer"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Computer
+platform_category: "Computer"
 ---

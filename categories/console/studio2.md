@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Studio II
+title: "Studio II"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: studio2
+platform: "studio2"
 ---

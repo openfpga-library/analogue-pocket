@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtbiocom
+title: "jtbiocom"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtbiocom
+platform: "jtbiocom"
 ---

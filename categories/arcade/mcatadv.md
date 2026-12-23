@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Magical Cat Adventure
+title: "Magical Cat Adventure"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mcatadv
+platform: "mcatadv"
 ---

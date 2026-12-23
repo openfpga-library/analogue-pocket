@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtkicker
+title: "jtkicker"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtkicker
+platform: "jtkicker"
 ---

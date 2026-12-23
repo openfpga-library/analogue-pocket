@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: WonderSwan Color
+title: "WonderSwan Color"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: wonderswan
+platform: "wonderswan"
 ---

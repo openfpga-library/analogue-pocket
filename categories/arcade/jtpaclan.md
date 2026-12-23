@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtpaclan
+title: "jtpaclan"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtpaclan
+platform: "jtpaclan"
 ---

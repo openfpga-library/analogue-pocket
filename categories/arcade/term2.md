@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Terminator 2
+title: "Terminator 2"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: term2
+platform: "term2"
 ---

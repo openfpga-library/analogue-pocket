@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Teki Paki
+title: "Teki Paki"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: tekipaki
+platform: "tekipaki"
 ---

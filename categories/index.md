@@ -38,7 +38,7 @@ categories: ["Analogue Pocket"]
           <img src="{{ platform_image | relative_url }}" class="card-img-top" alt="{{ category }}">
           <div class="card-body">
             <h5 class="card-title">{{ category }}</h5>
-            {% capture category_url %}/categories/{{ category | slugify }}/{% endcapture %}
+            {% capture category_url %}/categories/{{ category | slugify }}{% endcapture %}
             <a href="{{ category_url | relative_url }}" class="btn btn-outline-secondary">Platforms <span class="badge text-bg-primary">{{ platform_count }}</span></a>
           </div>
           <div class="card-footer">

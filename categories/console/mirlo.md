@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mirlo
+title: "Mirlo"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: mirlo
+platform: "mirlo"
 ---

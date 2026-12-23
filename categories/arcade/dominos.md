@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Dominos
+title: "Dominos"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: dominos
+platform: "dominos"
 ---

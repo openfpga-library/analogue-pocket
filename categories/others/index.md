@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Others
+title: "Others"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Others
+platform_category: "Others"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: The Berlin Wall
+title: "The Berlin Wall"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: berlwall
+platform: "berlwall"
 ---

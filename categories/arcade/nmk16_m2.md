@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Macross II
+title: "Macross II"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: nmk16_m2
+platform: "nmk16_m2"
 ---

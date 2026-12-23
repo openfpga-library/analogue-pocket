@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtexed
+title: "jtexed"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtexed
+platform: "jtexed"
 ---

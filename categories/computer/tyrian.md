@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: PocketTyrian
+title: "PocketTyrian"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: tyrian
+platform: "tyrian"
 ---

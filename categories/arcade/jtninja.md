@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtninja
+title: "jtninja"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtninja
+platform: "jtninja"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtshanon
+title: "jtshanon"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtshanon
+platform: "jtshanon"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtsuratk
+title: "jtsuratk"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtsuratk
+platform: "jtsuratk"
 ---

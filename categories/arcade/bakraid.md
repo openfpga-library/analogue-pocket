@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Battle Bakraid
+title: "Battle Bakraid"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bakraid
+platform: "bakraid"
 ---

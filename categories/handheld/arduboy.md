@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Arduboy
+title: "Arduboy"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: arduboy
+platform: "arduboy"
 ---

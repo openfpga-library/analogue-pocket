@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Street Fighter EX
+title: "Street Fighter EX"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: zn1sfex
+platform: "zn1sfex"
 ---

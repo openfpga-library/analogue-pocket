@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtprmr
+title: "jtprmr"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtprmr
+platform: "jtprmr"
 ---

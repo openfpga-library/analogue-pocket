@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Zaxxon
+title: "Zaxxon"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: zaxxon
+platform: "zaxxon"
 ---

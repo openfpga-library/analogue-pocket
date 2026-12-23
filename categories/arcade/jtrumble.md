@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtrumble
+title: "jtrumble"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtrumble
+platform: "jtrumble"
 ---

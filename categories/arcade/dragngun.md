@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Dragon Gun
+title: "Dragon Gun"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: dragngun
+platform: "dragngun"
 ---

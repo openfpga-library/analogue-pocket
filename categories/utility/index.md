@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Utility
+title: "Utility"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Utility
+platform_category: "Utility"
 ---

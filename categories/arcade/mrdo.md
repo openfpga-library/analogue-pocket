@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mr. Do!
+title: "Mr. Do!"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mrdo
+platform: "mrdo"
 ---

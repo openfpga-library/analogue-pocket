@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Donkey Kong
+title: "Donkey Kong"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: donkeykong
+platform: "donkeykong"
 ---

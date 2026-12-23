@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Popeye
+title: "Popeye"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: popeye
+platform: "popeye"
 ---

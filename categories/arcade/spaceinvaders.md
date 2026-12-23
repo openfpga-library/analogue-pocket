@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Space Invaders
+title: "Space Invaders"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: spaceinvaders
+platform: "spaceinvaders"
 ---

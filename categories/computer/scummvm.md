@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: ScummVM
+title: "ScummVM"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: scummvm
+platform: "scummvm"
 ---

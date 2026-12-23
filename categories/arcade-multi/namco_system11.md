@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Namco System 11
+title: "Namco System 11"
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: namco_system11
+platform: "namco_system11"
 ---

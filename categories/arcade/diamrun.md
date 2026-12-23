@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Diamond Run
+title: "Diamond Run"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: diamrun
+platform: "diamrun"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Pole Position
+title: "Pole Position"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: poleposition
+platform: "poleposition"
 ---

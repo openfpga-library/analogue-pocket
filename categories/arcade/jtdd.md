@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtdd
+title: "jtdd"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtdd
+platform: "jtdd"
 ---

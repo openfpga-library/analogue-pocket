@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Amiga
+title: "Amiga"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: amiga
+platform: "amiga"
 ---

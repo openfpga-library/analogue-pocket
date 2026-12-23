@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Diet Go Go
+title: "Diet Go Go"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: dietgo
+platform: "dietgo"
 ---

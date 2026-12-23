@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtrungun
+title: "jtrungun"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtrungun
+platform: "jtrungun"
 ---

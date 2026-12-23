@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Zero Wing
+title: "Zero Wing"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: zerowing
+platform: "zerowing"
 ---

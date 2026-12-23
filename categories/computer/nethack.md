@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: NetHack
+title: "NetHack"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: nethack
+platform: "nethack"
 ---

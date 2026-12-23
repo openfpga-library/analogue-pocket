@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtharier
+title: "jtharier"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtharier
+platform: "jtharier"
 ---

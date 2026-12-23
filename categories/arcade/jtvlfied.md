@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtvlfied
+title: "jtvlfied"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtvlfied
+platform: "jtvlfied"
 ---

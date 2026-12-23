@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Wardner
+title: "Wardner"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: wardner
+platform: "wardner"
 ---

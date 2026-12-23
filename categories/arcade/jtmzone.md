@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtmzone
+title: "jtmzone"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtmzone
+platform: "jtmzone"
 ---

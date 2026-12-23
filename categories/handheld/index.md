@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Handheld
+title: "Handheld"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Handheld
+platform_category: "Handheld"
 ---

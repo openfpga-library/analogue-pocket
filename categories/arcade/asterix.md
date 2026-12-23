@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Asterix
+title: "Asterix"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: asterix
+platform: "asterix"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtflane
+title: "jtflane"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtflane
+platform: "jtflane"
 ---

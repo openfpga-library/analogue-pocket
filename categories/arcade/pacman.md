@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Pac-Man
+title: "Pac-Man"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: pacman
+platform: "pacman"
 ---

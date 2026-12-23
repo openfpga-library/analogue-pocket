@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: KiKi KaiKai
+title: "KiKi KaiKai"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: kikikai
+platform: "kikikai"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtpole
+title: "jtpole"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtpole
+platform: "jtpole"
 ---

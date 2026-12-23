@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Channel F
+title: "Channel F"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: channel_f
+platform: "channel_f"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Gamate
+title: "Gamate"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: gamate
+platform: "gamate"
 ---

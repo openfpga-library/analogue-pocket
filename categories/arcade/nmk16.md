@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Macross Ver.26
+title: "Macross Ver.26"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: nmk16
+platform: "nmk16"
 ---

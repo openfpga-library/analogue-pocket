@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtwardnr
+title: "jtwardnr"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtwardnr
+platform: "jtwardnr"
 ---

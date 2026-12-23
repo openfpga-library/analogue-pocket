@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: ModPlayer
+title: "ModPlayer"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: modplayer
+platform: "modplayer"
 ---

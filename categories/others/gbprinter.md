@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Game Boy Printer
+title: "Game Boy Printer"
 categories: ["Analogue Pocket", "Categories", "Others"]
-platform: gbprinter
+platform: "gbprinter"
 ---

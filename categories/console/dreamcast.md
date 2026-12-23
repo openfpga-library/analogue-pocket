@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Dreamcast
+title: "Dreamcast"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: dreamcast
+platform: "dreamcast"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Commander Keen
+title: "Commander Keen"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: keen
+platform: "keen"
 ---

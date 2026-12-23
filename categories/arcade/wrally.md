@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: World Rally
+title: "World Rally"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: wrally
+platform: "wrally"
 ---

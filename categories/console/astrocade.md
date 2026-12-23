@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Astrocade
+title: "Astrocade"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: astrocade
+platform: "astrocade"
 ---

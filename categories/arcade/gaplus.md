@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Gaplus
+title: "Gaplus"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: gaplus
+platform: "gaplus"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtvigil
+title: "jtvigil"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtvigil
+platform: "jtvigil"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Data East 32-bit ARM
+title: "Data East 32-bit ARM"
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: deco32
+platform: "deco32"
 ---

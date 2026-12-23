@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Athena
+title: "Athena"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: athena
+platform: "athena"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Flying Shark
+title: "Flying Shark"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: fshark
+platform: "fshark"
 ---

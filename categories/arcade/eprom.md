@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Esc Robot Monst
+title: "Esc Robot Monst"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: eprom
+platform: "eprom"
 ---

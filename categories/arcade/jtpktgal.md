@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtpktgal
+title: "jtpktgal"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtpktgal
+platform: "jtpktgal"
 ---

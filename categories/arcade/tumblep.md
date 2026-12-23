@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Tumble Pop
+title: "Tumble Pop"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: tumblep
+platform: "tumblep"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtkunio
+title: "jtkunio"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtkunio
+platform: "jtkunio"
 ---

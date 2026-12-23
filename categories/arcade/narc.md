@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: NARC
+title: "NARC"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: narc
+platform: "narc"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Truxton 2
+title: "Truxton 2"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: truxton2
+platform: "truxton2"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Cadash
+title: "Cadash"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: cadash
+platform: "cadash"
 ---

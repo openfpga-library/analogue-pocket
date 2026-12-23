@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Powder Toy
+title: "Powder Toy"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: powdertoy
+platform: "powdertoy"
 ---

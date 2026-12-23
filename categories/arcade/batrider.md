@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Batrider
+title: "Batrider"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: batrider
+platform: "batrider"
 ---

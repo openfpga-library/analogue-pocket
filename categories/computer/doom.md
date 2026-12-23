@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Doom
+title: "Doom"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: doom
+platform: "doom"
 ---

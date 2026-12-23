@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Capcom ZN-1
+title: "Capcom ZN-1"
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: capzn1
+platform: "capzn1"
 ---

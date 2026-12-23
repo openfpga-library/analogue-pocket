@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Supervision
+title: "Supervision"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: supervision
+platform: "supervision"
 ---

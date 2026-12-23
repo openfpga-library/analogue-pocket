@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Neo Geo
+title: "Neo Geo"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: ng
+platform: "ng"
 ---

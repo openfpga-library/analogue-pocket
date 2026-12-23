@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: PocketIR
+title: "PocketIR"
 categories: ["Analogue Pocket", "Categories", "Utility"]
-platform: pocketir
+platform: "pocketir"
 ---

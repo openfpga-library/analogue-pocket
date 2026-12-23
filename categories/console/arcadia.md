@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Arcadia 2001
+title: "Arcadia 2001"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: arcadia
+platform: "arcadia"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtshouse
+title: "jtshouse"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtshouse
+platform: "jtshouse"
 ---

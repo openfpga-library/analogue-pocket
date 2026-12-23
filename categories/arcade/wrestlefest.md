@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: WWF WrestleFest
+title: "WWF WrestleFest"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: wrestlefest
+platform: "wrestlefest"
 ---

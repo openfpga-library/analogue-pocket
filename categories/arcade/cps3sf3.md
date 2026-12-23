@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Street Fighter III: 3rd Strike
+title: "Street Fighter III: 3rd Strike"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: cps3sf3
+platform: "cps3sf3"
 ---

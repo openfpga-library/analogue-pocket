@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Tecmo
+title: "Tecmo"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: tecmo
+platform: "tecmo"
 ---

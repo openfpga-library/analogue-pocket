@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtngp
+title: "jtngp"
 categories: ["Analogue Pocket", "Categories", "Handheld"]
-platform: jtngp
+platform: "jtngp"
 ---

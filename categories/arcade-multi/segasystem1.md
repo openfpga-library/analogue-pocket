@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Sega System 1/2
+title: "Sega System 1/2"
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: segasystem1
+platform: "segasystem1"
 ---

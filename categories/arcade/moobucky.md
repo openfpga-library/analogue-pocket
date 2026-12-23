@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: moobucky
+title: "moobucky"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: moobucky
+platform: "moobucky"
 ---

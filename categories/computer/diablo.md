@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Diablo
+title: "Diablo"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: diablo
+platform: "diablo"
 ---

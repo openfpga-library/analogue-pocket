@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Twin Eagle II
+title: "Twin Eagle II"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: twineag2
+platform: "twineag2"
 ---

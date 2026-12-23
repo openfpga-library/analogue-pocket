@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Fantasy Console
+title: "Fantasy Console"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Fantasy Console
+platform_category: "Fantasy Console"
 ---

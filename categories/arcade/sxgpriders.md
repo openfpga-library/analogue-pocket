@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: GP Rider
+title: "GP Rider"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: sxgpriders
+platform: "sxgpriders"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Bonk's Adventure
+title: "Bonk's Adventure"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bonkadv
+platform: "bonkadv"
 ---

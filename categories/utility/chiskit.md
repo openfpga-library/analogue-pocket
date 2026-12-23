@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: ChisKit
+title: "ChisKit"
 categories: ["Analogue Pocket", "Categories", "Utility"]
-platform: chiskit
+platform: "chiskit"
 ---

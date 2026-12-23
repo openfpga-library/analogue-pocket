@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtmx5k
+title: "jtmx5k"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtmx5k
+platform: "jtmx5k"
 ---

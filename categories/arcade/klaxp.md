@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Klax (proto)
+title: "Klax (proto)"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: klaxp
+platform: "klaxp"
 ---

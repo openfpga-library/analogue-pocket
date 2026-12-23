@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Gorf
+title: "Gorf"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: gorf
+platform: "gorf"
 ---

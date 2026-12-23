@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: ZX Spectrum
+title: "ZX Spectrum"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: zxspectrum
+platform: "zxspectrum"
 ---

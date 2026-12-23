@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Star Gladiator
+title: "Star Gladiator"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: zn1star
+platform: "zn1star"
 ---

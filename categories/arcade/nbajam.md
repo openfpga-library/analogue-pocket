@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: NBA Jam
+title: "NBA Jam"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: nbajam
+platform: "nbajam"
 ---

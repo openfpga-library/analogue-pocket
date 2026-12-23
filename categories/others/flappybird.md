@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Flappy Bird
+title: "Flappy Bird"
 categories: ["Analogue Pocket", "Categories", "Others"]
-platform: flappybird
+platform: "flappybird"
 ---

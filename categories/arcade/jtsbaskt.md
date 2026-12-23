@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtsbaskt
+title: "jtsbaskt"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtsbaskt
+platform: "jtsbaskt"
 ---

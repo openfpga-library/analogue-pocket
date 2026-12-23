@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Dooyong Arcade
+title: "Dooyong Arcade"
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: dooyong
+platform: "dooyong"
 ---

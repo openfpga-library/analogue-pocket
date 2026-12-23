@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Galaga
+title: "Galaga"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: galaga
+platform: "galaga"
 ---

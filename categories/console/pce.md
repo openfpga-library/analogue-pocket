@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: PC Engine
+title: "PC Engine"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: pce
+platform: "pce"
 ---

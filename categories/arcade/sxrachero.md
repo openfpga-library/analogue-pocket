@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Racing Hero
+title: "Racing Hero"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: sxrachero
+platform: "sxrachero"
 ---

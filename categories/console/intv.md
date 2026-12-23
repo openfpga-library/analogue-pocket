@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Intellivision
+title: "Intellivision"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: intv
+platform: "intv"
 ---

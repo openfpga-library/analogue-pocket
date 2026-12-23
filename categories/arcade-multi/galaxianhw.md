@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Galaxian Hardware
+title: "Galaxian Hardware"
 categories: ["Analogue Pocket", "Categories", "Arcade Multi"]
-platform: galaxianhw
+platform: "galaxianhw"
 ---

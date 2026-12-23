@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtflstory
+title: "jtflstory"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtflstory
+platform: "jtflstory"
 ---

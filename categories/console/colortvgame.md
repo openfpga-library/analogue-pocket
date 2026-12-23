@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Color TV-Game
+title: "Color TV-Game"
 categories: ["Analogue Pocket", "Categories", "Console"]
-platform: colortvgame
+platform: "colortvgame"
 ---

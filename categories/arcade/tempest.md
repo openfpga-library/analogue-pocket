@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Tempest
+title: "Tempest"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: tempest
+platform: "tempest"
 ---

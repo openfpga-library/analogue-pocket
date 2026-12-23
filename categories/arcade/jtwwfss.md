@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtwwfss
+title: "jtwwfss"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtwwfss
+platform: "jtwwfss"
 ---

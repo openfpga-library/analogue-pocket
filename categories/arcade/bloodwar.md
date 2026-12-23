@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Blood Warrior
+title: "Blood Warrior"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bloodwar
+platform: "bloodwar"
 ---

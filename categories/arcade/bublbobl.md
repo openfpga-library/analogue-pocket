@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Bubble Bobble
+title: "Bubble Bobble"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: bublbobl
+platform: "bublbobl"
 ---

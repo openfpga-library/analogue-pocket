@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Traders
+title: "Traders"
 categories: ["Analogue Pocket", "Categories", "Computer"]
-platform: traders
+platform: "traders"
 ---

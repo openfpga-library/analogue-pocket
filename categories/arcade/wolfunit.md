@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Wolf Unit+
+title: "Wolf Unit+"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: wolfunit
+platform: "wolfunit"
 ---

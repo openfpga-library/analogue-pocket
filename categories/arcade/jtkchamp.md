@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtkchamp
+title: "jtkchamp"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtkchamp
+platform: "jtkchamp"
 ---

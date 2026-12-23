@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Chack'n Pop
+title: "Chack'n Pop"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: chaknpop
+platform: "chaknpop"
 ---

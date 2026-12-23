@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtsectnz
+title: "jtsectnz"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtsectnz
+platform: "jtsectnz"
 ---

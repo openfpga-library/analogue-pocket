@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtbtiger
+title: "jtbtiger"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtbtiger
+platform: "jtbtiger"
 ---

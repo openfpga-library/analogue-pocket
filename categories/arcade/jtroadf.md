@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtroadf
+title: "jtroadf"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtroadf
+platform: "jtroadf"
 ---

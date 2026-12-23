@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Killer Instinct
+title: "Killer Instinct"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: killerinstinct
+platform: "killerinstinct"
 ---

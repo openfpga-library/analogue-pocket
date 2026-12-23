@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Whoopee!
+title: "Whoopee!"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: pipibibs
+platform: "pipibibs"
 ---

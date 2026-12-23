@@ -1,6 +1,6 @@
 ---
 layout: category
-title: Arcade
+title: "Arcade"
 categories: ["Analogue Pocket", "Categories"]
-platform_category: Arcade
+platform_category: "Arcade"
 ---

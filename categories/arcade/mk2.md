@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Mortal Kombat II
+title: "Mortal Kombat II"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: mk2
+platform: "mk2"
 ---

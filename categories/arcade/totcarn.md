@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Total Carnage
+title: "Total Carnage"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: totcarn
+platform: "totcarn"
 ---

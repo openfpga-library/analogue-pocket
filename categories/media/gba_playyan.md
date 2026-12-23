@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Game Boy Advance Play-Yan
+title: "Game Boy Advance Play-Yan"
 categories: ["Analogue Pocket", "Categories", "Media"]
-platform: gba_playyan
+platform: "gba_playyan"
 ---

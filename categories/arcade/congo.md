@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Congo Bongo
+title: "Congo Bongo"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: congo
+platform: "congo"
 ---

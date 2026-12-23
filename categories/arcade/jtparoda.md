@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtparoda
+title: "jtparoda"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtparoda
+platform: "jtparoda"
 ---

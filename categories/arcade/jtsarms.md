@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtsarms
+title: "jtsarms"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtsarms
+platform: "jtsarms"
 ---

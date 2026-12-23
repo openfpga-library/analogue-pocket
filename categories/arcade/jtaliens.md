@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtaliens
+title: "jtaliens"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtaliens
+platform: "jtaliens"
 ---

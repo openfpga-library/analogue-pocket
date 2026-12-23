@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: jtthundr
+title: "jtthundr"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: jtthundr
+platform: "jtthundr"
 ---

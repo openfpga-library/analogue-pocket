@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: Rally-X
+title: "Rally-X"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
-platform: rallyx
+platform: "rallyx"
 ---
