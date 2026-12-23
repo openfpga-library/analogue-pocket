@@ -1,0 +1,79 @@
+--- !ruby/object:Inventory::Core
+id: EmDav.Battletoads
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-Battletoads
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-Battletoads
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-22 21:00:36.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Battletoads/releases/download/v1.0.0/EmDav.Battletoads_1.0.0_2026-12-22.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - battletoads
+      shortname: Battletoads
+      description: Battletoads arcade (Rare, 1994). Based on srg320's MiSTer core
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Battletoads
+      version: 1.0.0
+      date_release: '2026-12-22'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: btoads.sav
+      extensions:
+      - sav
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+  info: |
+    Battletoads arcade core for Analogue Pocket
+    Version 1.0.0 (2026-12-22)
+
+    Rare arcade board, 1994: TMS34020 CPU, sprite
+    scaler, Z80 and BSMT2000 sound.
+
+    Based on srg320's Battletoads MiSTer core.
+    Pocket port: EmDav.
+
+    License: GPL-3.0 (see LICENSE).
+    Source: https://github.com/emdavfpga-code/openFPGA-Battletoads
+    Based on: https://github.com/srg320/Arcade-Battletoads_MiSTer
+
+    ROMs are not included. Build btoads.rom from your
+    own MAME btoads and bsmt2000 sets; see
+    Assets/battletoads/common/README.txt.
+
+    Controls: A Attack, B Jump, Select Coin,
+    Start Start, X Service Menu, Y Pause.
+  requires_license: false
+funding: !ruby/object:GitHub::Funding
+  buy_me_a_coffee: https://buymeacoffee.com/emdavfpgav
