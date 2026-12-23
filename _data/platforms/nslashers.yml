@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Night Slashers
+manufacturer: Data East
+year: 1993
