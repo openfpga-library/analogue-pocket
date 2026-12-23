@@ -1,0 +1,99 @@
+--- !ruby/object:Inventory::Core
+id: RetroDriven.3DO
+repository: !ruby/object:GitHub::Repository
+  name: 3DO-Pocket
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: RetroDriven
+  html_url: https://github.com/RetroDriven/3DO-Pocket
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-23 22:05:38.000000000 Z
+  download_url: https://github.com/RetroDriven/3DO-Pocket/releases/download/Betav1/RetroDriven.3DO-1.0.0-beta.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - 3do
+      shortname: 3DO
+      description: 3DO NTSC for Analogue Pocket | Beta v1
+      author: RetroDriven
+      url: https://github.com/RetroDriven
+      version: 1.0.0-beta.1
+      date_release: '2026-12-23'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.3'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - iso
+      - cue
+    - !ruby/object:Analogue::Data::DataSlot
+      name: 3DO BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: cd_bios.rom
+      extensions:
+      - rom
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game NVRAM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Disc stream
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - iso
+      - cue
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Disc
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - iso
+      - cue
+  updaters:
+  info: "RetroDriven.3DO 1.0.0-beta.1\r\n\r\nBeta v1 | NTSC | Pocket OS 2.3+\r\n\r\nUse
+    your own Panasonic FZ-1\r\nBIOS (panafz1.bin, 1 MiB).\r\nRename it and place it
+    here\r\nAssets/3do/common/cd_bios.rom\r\n\r\nPut games in Assets/3do/common.\r\nSelect
+    an ISO or CUE. Keep the\r\nBIN beside its CUE. Single\r\nMode 1 data tracks only.\r\n\r\nPocket
+    X = C, Start = P\r\nSelect = 3DO X\r\n\r\nSave in game, then use Quit\r\nto write
+    progress to the card.\r\n\r\nLoad Game starts a new title.\r\nLoad Disc keeps
+    the first save.\r\nUse it at a disc prompt.\r\nClose the menu to continue.\r\n\r\nReset
+    Game keeps the disc.\r\nReset Core to BIOS ejects it.\r\n\r\nScreen Size changes
+    live.\r\nCrop cuts 20 top, 22 bottom.\r\nThe Dock always uses 4:3.\r\n\r\nBased
+    on 3DO for MiSTer.\r\n"
+  requires_license: false
+funding:
