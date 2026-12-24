@@ -1,0 +1,73 @@
+--- !ruby/object:Inventory::Core
+id: GuardianSoul.CheatManager
+repository: !ruby/object:GitHub::Repository
+  name: openfpga-CheatManager
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: GuardianSoul
+  html_url: https://github.com/GuardianSoul/openfpga-CheatManager
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-24 20:29:27.000000000 Z
+  download_url: https://github.com/GuardianSoul/openfpga-CheatManager/releases/download/v0.4.34/GuardianSoul.CheatManager_0.4.34_2026-12-24.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - cheatmanager
+      - cheats
+      shortname: CheatManager
+      description: Manage your cheats on the Pocket, for supported cores
+      author: GuardianSoul
+      url: https://github.com/GuardianSoul/openfpga-CheatManager
+      version: 0.4.34
+      date_release: '2026-12-24'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cheat File
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename:
+      extensions:
+      - cht
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cheat file
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename:
+      extensions:
+      - bin
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+  info: |
+    ONLY WORKS WITH CORES THAT SUPPORT CHEAT MANAGER, such as PlayStation from version 0.6.5 and Nintendo DS from version 0.6.0. In older versions and other cores cheats have no effect.
+
+    Manage your cheats directly on the Analogue Pocket, for supported cores.
+
+    Put cheat lists (.cht) on the SD card, in a folder with the same name as the one your games are in: for games in Assets/gbc that is Assets/cheats/common/gbc. No cheats are included. HOW-TO-ADD-CHEATS.txt in Assets/cheats/common explains where to get lists and how to name them.
+
+    Or run the plugin "Update Cheat Files" on a computer: it finds lists for the games on the card.
+
+    Start Cheat Manager and choose a platform and a game, or pick a list. The A button switches a cheat on or off; it is saved automatically. Then start the game in its own core.
+
+    Missing a game? Press the Analogue button, open Core Settings and choose Load Cheat File.
+
+    How to use it, help and source: https://github.com/GuardianSoul/openfpga-CheatManager. MIT license; see the licenses folder for the parts by others.
+  requires_license: false
+funding: !ruby/object:GitHub::Funding
+  ko_fi: https://ko-fi.com/guardiansoul7
