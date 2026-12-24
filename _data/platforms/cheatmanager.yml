@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Utility
+name: Cheat Manager
+manufacturer: GuardianSoul
+year: 2026
