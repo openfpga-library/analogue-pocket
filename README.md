@@ -1,6 +1,8 @@
 # openFPGA Library
 openFPGA Library is the premier destination for keeping track of cores built with [openFPGA](https://www.analogue.co/developer).
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/joshcampbell191)
+
 ## Adding a new core
 To submit a new core to the openFPGA library, simply complete the [New Core template](https://github.com/openfpga-library/analogue-pocket/issues/new?template=new-core.yml).
 
