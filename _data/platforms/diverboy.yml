@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade
+name: Diver Boy
+manufacturer: Gamart
+year: 1992
