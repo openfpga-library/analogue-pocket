@@ -634,3 +634,6 @@
 - repository: emdavfpga-code/openfpga-nightslashers
 - repository: retrodriven/3do-pocket
 - repository: rndmnkiii/ikariwarriors_pocket
+- repository: guardiansoul/openfpga-cheatmanager
+  assets:
+    - GuardianSoul\.CheatManager_.*\.zip$
