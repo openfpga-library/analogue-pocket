@@ -35,7 +35,7 @@ categories: ["Analogue Pocket"]
         <td><a href="{{ category_url | relative_url }}">{{ platform.category }}</a></td>
         <td><a href="{{ core.repository.html_url }}" target="_blank">{{ release.core.metadata.author }}</a></td>
         <td><a href="{{ release.download_url }}">{{ release.core.metadata.version }}</a></td>
-        <td data-order="{{ release.date | date: '%s' }}">{{ release.date | date: date_format }}</td>
+        <td data-order="{{ release.date | date_to_xmlschema }}">{{ release.date | date: date_format }}</td>
       </tr>
     {%- endfor -%}
     </tbody>

@@ -6,8 +6,8 @@
     rowGroup: {
       dataSrc: function (row) {
         const rawDate = row[dateColumnIndex]["@data-order"];
-        const rowDate = moment.unix(rawDate);
-        const today = moment().startOf('day');
+        const rowDate = moment.utc(rawDate);
+        const today = moment.utc().startOf('day');
         const yesterday = today.clone().subtract(1, 'days');
         const twoDaysAgo = today.clone().subtract(2, 'days');
         const lastWeek = today.clone().subtract(7, 'days');
