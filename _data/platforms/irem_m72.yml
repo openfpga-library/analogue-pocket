@@ -1,5 +1,5 @@
 --- !ruby/object:Analogue::Platform
 category: Arcade Multi
-name: Irem M72
+name: Irem M72 Multicore
 manufacturer: Irem
 year: 1987
