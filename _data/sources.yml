@@ -576,6 +576,7 @@
     - Technos6809/Technos6809_Pocket.zip
     - IremM72/IremM72_Pocket.zip
     - NintendoVS/NintendoVS_Pocket.zip
+    - Toaplan68K/Toaplan68K_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
