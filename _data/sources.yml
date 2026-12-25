@@ -577,6 +577,7 @@
     - IremM72/IremM72_Pocket.zip
     - NintendoVS/NintendoVS_Pocket.zip
     - Toaplan68K/Toaplan68K_Pocket.zip
+    - Sega_System_16/SegaSystem16_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
