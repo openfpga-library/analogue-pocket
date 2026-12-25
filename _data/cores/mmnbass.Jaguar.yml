@@ -292,5 +292,133 @@ releases:
     Pocket port by mmnbass (Michael Merida-Nicolich).
     GPL-2.0-or-later. Source: github.com/mmnbass/openfpga-Jaguar
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-25 04:43:01.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-Jaguar/releases/download/v0.3.0/mmnbass.Jaguar_0.3.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - jaguar
+      shortname: Jaguar
+      description: Atari Jaguar and Jaguar CD. Ported from Jaguar_MiSTer (Torlus /
+        ElectronAsh / Kitrinx / GreyRogue).
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-Jaguar
+      version: 0.3.0
+      date_release: '2026-12-24'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - j64
+      - jcd
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Jaguar BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: jagboot.rom
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CD EEPROM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: JaguarCD.eeprom
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Memory Track
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: MemoryTrack.flash
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Jaguar CD BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: jagcd_bios.j64
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Memory Track ROM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: memory track.j64
+      extensions:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: No cartridge
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: jagcd_nocart.bin
+      extensions:
+  updaters:
+  info: |
+    Atari Jaguar (cartridge) and Jaguar CD for Analogue Pocket.
+    The core picks the cartridge or CD hardware from the file: .j64 or .jcd.
+    Load Game in the core menu changes cartridges, or goes from a CD game back
+    to a cartridge. To start a CD game or change disc, Quit the core first.
+
+    Not included, supply your own:
+      Assets/jaguar/common/jagboot.rom       Jaguar boot ROM (always)
+      Assets/jaguar/common/jagcd_bios.j64    Jaguar CD BIOS (CD only)
+      Assets/jaguar/common/*.jcd             CD images (see the README)
+      Assets/jaguar/mmnbass.Jaguar/memory track.j64   Memory Track (optional)
+    CD saves: Saves/jaguar/mmnbass.Jaguar/ (JaguarCD.eeprom, MemoryTrack.flash),
+    written when you Quit or power off.
+
+    Hold Select for the number pad:
+      Y=1 Up=2 X=3 / Left=4 Start=5 Right=6 / B=7 Down=8 A=9 / L=* L+R=0 R=#
+    Tap Select for Option. X, L and R keys: Core Settings.
+
+    Dock USB keyboard (player 1, cartridge games):
+      arrows = D-pad, Z X C = A B C, Enter = Pause, Tab = Option,
+      0-9 (number row or numpad) = keypad, - or numpad * = *,
+      = or numpad + = #. Up to six keys at once.
+
+    Ported from Jaguar_MiSTer (Torlus, ElectronAsh, Kitrinx, GreyRogue);
+    68000 by Nuked; Pocket modules by agg23; platform art by Spiritualized1997.
+    Pocket port by mmnbass (Michael Merida-Nicolich).
+    GPL-2.0-or-later. Source: github.com/mmnbass/openfpga-Jaguar
+  requires_license: false
 funding: !ruby/object:GitHub::Funding
   ko_fi: https://ko-fi.com/mmnbass
