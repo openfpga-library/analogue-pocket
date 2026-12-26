@@ -217,6 +217,7 @@
   assets:
     - analogizer-openfpga-gb-
     - analogizer-openfpga-gbc-
+    - Analogizer-GB-Pocket
 - repository: rndmnkiii/analogizer_openfpga-gauntlet
 - repository: rndmnkiii/analogizer_openfpga-genesis
 - repository: rndmnkiii/analogizer_openfpga-pcengine
