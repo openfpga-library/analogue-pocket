@@ -32,6 +32,10 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
     <div class="carousel-item {% if forloop.first %}active{% endif %}">
       {% capture platform_url %}/categories/{{ platform.category | slugify }}/{{ platform_id }}{% endcapture %}
       {% capture platform_image %}/assets/images/platforms/{{ platform_id }}.png{% endcapture %}
+      {%- assign image_exists = site.static_files | where: "path", platform_image | first -%}
+      {%- unless image_exists -%}
+        {%- assign platform_image = "/assets/images/platforms/default.png" -%}
+      {%- endunless -%}
       <a href="{{ platform_url | relative_url }}"><img src="{{ platform_image | relative_url }}" class="d-block w-100" alt="{{ platform.name }}"></a>
       <div class="carousel-caption d-none d-md-block">
         <h5><span class="bg-dark bg-opacity-50 text-white rounded p-1">{{ platform.name }}</span></h5>

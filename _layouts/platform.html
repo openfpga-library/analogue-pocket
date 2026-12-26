@@ -25,6 +25,10 @@ layout: page
     <div class="col">
       <div class="card h-100">
         {% capture platform_image %}/assets/images/platforms/{{ platform_id }}.png{% endcapture %}
+        {%- assign image_exists = site.static_files | where: "path", platform_image | first -%}
+        {%- unless image_exists -%}
+          {%- assign platform_image = "/assets/images/platforms/default.png" -%}
+        {%- endunless -%}
         <img src="{{ platform_image | relative_url }}" class="card-img-top" alt="{{ platform.name }}">
         <div class="card-body">
           <h5 class="card-title"><span class="me-2">{{ platform.name }}</span>{%- if release.requires_license -%}<i class="bi bi-lock-fill" data-bs-toggle="tooltip" data-bs-title="License Required"></i>{%- endif -%}</h5>

@@ -19,7 +19,7 @@ categories: ["Analogue Pocket"]
 
     {%- assign platform_ids = "" | split: "" -%}
     {%- for release in releases -%}
-      {%- assign platform_ids = platform_ids | push: release.core.metadata.platform_ids -%}
+      {%- assign platform_ids = platform_ids | concat: release.core.metadata.platform_ids -%}
     {%- endfor -%}
     {%- assign platform_ids = platform_ids | uniq -%}
 
@@ -53,6 +53,10 @@ categories: ["Analogue Pocket"]
       <div class="col d-block">
         <div class="card h-100">
           {% capture platform_image %}/assets/images/platforms/{{ latest_platform }}.png{% endcapture %}
+          {%- assign image_exists = site.static_files | where: "path", platform_image | first -%}
+          {%- unless image_exists -%}
+            {%- assign platform_image = "/assets/images/platforms/default.png" -%}
+          {%- endunless -%}
           <img src="{{ platform_image | relative_url }}" class="card-img-top" alt="{{ category }}">
           <div class="card-body">
             <h5 class="card-title">{{ category }}</h5>
