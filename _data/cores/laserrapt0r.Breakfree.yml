@@ -401,4 +401,157 @@ releases:
     of AI: code, tests and documentation were written by Claude (Anthropic)\r\nusing
     Claude Code, directed by laserrapt0r.\r\n"
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-26 12:10:40.000000000 Z
+  download_url: https://github.com/laserrapt0r/openfpga-breakfree/releases/download/v0.3.8/breakfree-pocket-v0.3.8.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - breakfree
+      shortname: Breakfree
+      description: BreakFree (DOS, 1995) on openfpgaOS. Bring your own game files.
+      author: laserrapt0r
+      url: https://github.com/laserrapt0r/openfpga-breakfree
+      version: 0.3.8
+      date_release: '2026-12-26'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.2'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: OS Binary
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: OS Config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Application
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - elf
+    - !ruby/object:Analogue::Data::DataSlot
+      name: BRKFREE.EXE
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - exe
+    - !ruby/object:Analogue::Data::DataSlot
+      name: BRKFREE.MLB
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mlb
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 1
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 2
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 3
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: High Scores
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+  info: "BreakFree for Analogue Pocket (openfpgaOS app)\r\n==============================================\r\n\r\nThis
+    package contains NO game data. You need your own copy of the DOS game\r\nBreakFree
+    1.0 (Software Storm, 1995). It is not affiliated with or endorsed by\r\nSoftware
+    Storm.\r\n\r\n1. Unzip this package to the root of your SD card and merge the
+    folders.\r\n2. Copy two files, unmodified, from your copy of the game to\r\n       Assets/breakfree/common/brkfree.exe\r\n
+    \      Assets/breakfree/common/brkfree.mlb\r\n3. Start the core \"BreakFree\".\r\n\r\nTested
+    files (version 1.0a):\r\n  brkfree.exe   132346 bytes  MD5 7b6419f04a9a66950582247a58ae9d60\r\n
+    \ brkfree.mlb  1213466 bytes  MD5 4545c928ecdfa48f9af322652d57bc06\r\nVersion
+    1.2 (which needs a DOS extender, RTM.EXE) does not work.\r\n\r\nControls\r\n  D-pad
+    \   move / menu            Start    main menu (Esc)\r\n  A        launch ball
+    / OK       B        fire gun\r\n  L / R    view size              X / Y    help
+    / next help page\r\n  Select   on-screen keyboard (opens by itself when the game
+    asks for text:\r\n           A = type, B = delete, Start = done)\r\n\r\nHigh scores
+    are stored in Saves/ when you quit the core or switch the Pocket\r\noff. The game
+    cannot save a running game; use Warp to Level instead.\r\n\r\nHow it works: the
+    core runs the original program on a small PC emulator\r\nwritten for this project
+    (80186 to RISC-V translator, VGA, Sound Blaster,\r\nDOS calls). No DOS, BIOS or
+    game code is included.\r\n\r\nLicense: GPL-3.0-or-later, (C) 2026 laserrapt0r.
+    Source code:\r\n  https://github.com/laserrapt0r/openfpga-breakfree\r\n\r\nThird-party
+    parts\r\n  os20.rbf_r, loader.bin, os.bin: openfpgaOS, (c) 2026 ThinkElastic,
+    Apache\r\n  License 2.0, https://github.com/openfpgaOS - full texts in\r\n  Cores/laserrapt0r.Breakfree/LICENSE.txt.\r\n
+    \ breakfree.elf contains musl libc (MIT), the openfpgaOS SDK runtime\r\n  (Apache-2.0)
+    and libgcc (GPL-3.0-or-later with the GCC Runtime Library\r\n  Exception).\r\n\r\nUse
+    of AI: code, tests and documentation were written by Claude (Anthropic)\r\nusing
+    Claude Code, directed by laserrapt0r.\r\n"
+  requires_license: false
 funding:
