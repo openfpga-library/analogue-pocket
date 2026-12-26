@@ -643,3 +643,4 @@
 - repository: guardiansoul/openfpga-cheatmanager
   assets:
     - GuardianSoul\.CheatManager_.*\.zip$
+- repository: rndmnkiii/analogizer_bazset_toaplan68k
