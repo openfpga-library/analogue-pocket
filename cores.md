@@ -16,12 +16,12 @@ categories: ["Analogue Pocket"]
       </tr>
     </thead>
     <tbody>
+    {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
     {%- assign releases = "" | split: "" -%}
     {%- for core in site.data.cores -%}
       {%- assign releases = releases | push: core[1].releases.last -%}
     {%- endfor -%}
     {%- assign releases = releases | sort: "date" | reverse -%}
-    {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
     {%- for release in releases -%}
       {% capture core_id %}{{ release.core.metadata.author }}.{{ release.core.metadata.shortname }}{% endcapture %}
       {%- assign core_hash = core_id | remove: '.' | replace: ' ', '_' -%}
