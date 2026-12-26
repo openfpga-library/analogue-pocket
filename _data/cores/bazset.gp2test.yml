@@ -168,4 +168,58 @@ releases:
 
     EXPERIMENTAL: Completion percentage may be incorrect. Backgrounds may fail to load. Timing closure not achieved.
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-25 21:46:33.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/2914e7293901f821ba3594295d2399a08f2ee6e3/Gals_Panic_II/GalsPanicII_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gp2_bazset
+      shortname: gp2test
+      description: Gals Panic II
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-25'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: GP2 ROM image
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Gameplay diag
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gp2diag
+  updaters:
+  info: |
+    Gals Panic II (Kaneko, 1993)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+
+    KNOWN ISSUES: percentage may be wrong, some backgrounds may fail to load, crashes are possible.
+  requires_license: false
 funding:
