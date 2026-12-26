@@ -1,0 +1,150 @@
+--- !ruby/object:Inventory::Core
+id: RndMnkIII.GBC_Analogizer
+repository: !ruby/object:GitHub::Repository
+  name: Analogizer_openfpga-GBC
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: RndMnkIII
+  html_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-26 10:04:18.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC/releases/download/1.4.1/Analogizer-GBC-Pocket-1.4.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gbc
+      - analogizer
+      shortname: GBC_Analogizer
+      description: Game Boy Color
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC
+      version: 1.4.1
+      date_release: '2026-12-26'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: GBC BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Analogizer config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: Analogizer core by RndMnkIII, based on budude2's port of the MiSTer core.
+    Do not insert a game cartridge.
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-26 11:23:43.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC/releases/download/1.4.2/Analogizer-GBC-Pocket-1.4.2.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gbc
+      - analogizer
+      shortname: GBC_Analogizer
+      description: Game Boy Color
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC
+      version: 1.4.2
+      date_release: '2026-12-26'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: GBC BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Analogizer config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: Analogizer core by RndMnkIII, based on budude2's port of the MiSTer core.
+    Do not insert a game cartridge.
+  requires_license: false
+funding: !ruby/object:GitHub::Funding
+  ko_fi: https://ko-fi.com/budude2
