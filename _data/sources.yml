@@ -218,6 +218,7 @@
     - analogizer-openfpga-gb-
     - analogizer-openfpga-gbc-
     - Analogizer-GB-Pocket
+    - Analogizer-GBC-Pocket
 - repository: rndmnkiii/analogizer_openfpga-gauntlet
 - repository: rndmnkiii/analogizer_openfpga-genesis
 - repository: rndmnkiii/analogizer_openfpga-pcengine
