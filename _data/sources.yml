@@ -646,3 +646,4 @@
   assets:
     - GuardianSoul\.CheatManager_.*\.zip$
 - repository: rndmnkiii/analogizer_bazset_toaplan68k
+- repository: laserrapt0r/openfpga-megarace2
