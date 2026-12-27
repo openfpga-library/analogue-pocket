@@ -1,0 +1,51 @@
+---
+- date: 2026-12-18 16:42:40.000000000 Z
+  download_url: https://github.com/andrewkendall/openfpga-Lynx-savestates/releases/download/v0.1.0/openfpga-Lynx-savestates_0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - lynx
+      shortname: Lynx
+      description: Atari Lynx (Save States)
+      author: andrewkendall
+      url: https://github.com/andrewkendall/openfpga-Lynx-savestates
+      version: 0.1.0
+      date_release: '2026-12-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - lnx
+      - lyx
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: lynxboot.img
+      extensions:
+      - bin
+  updaters:
+  info: 'An Atari Lynx core with save states (Memories) and Sleep/Wake. Supply lynxboot.img
+    (512 bytes) in Assets/lynx/common and load a .lnx or .lyx game. Create a Memory
+    from the Pocket menu during play and load it from Memories; Sleep resumes where
+    you left off. Fork of budude2''s openfpga-AtariLynx / Robert Peip''s MiSTer Atari
+    Lynx core.
+
+    '
+  requires_license: false

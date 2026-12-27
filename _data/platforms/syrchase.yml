@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Arcade
 name: Rail Chase
 manufacturer: Sega

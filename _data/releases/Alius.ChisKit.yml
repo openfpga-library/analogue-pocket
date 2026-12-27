@@ -1,0 +1,437 @@
+---
+- date: 2026-10-13 05:09:46.000000000 Z
+  download_url: https://github.com/gpzi994/ChisKit/releases/download/v0.01b/ChisKit-0.01b-firmware.zip
+  core:
+    metadata:
+      platform_ids:
+      - chiskit
+      shortname: ChisKit
+      description: GB, GBC and GBA cartridge ROM, save and RTC tools.
+      author: Alius
+      url: ''
+      version: 0.01b
+      date_release: '2026-10-11'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: OS Binary
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: os.bin
+      extensions:
+      - bin
+    - name: OS Config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chiskit.ini
+      extensions:
+      - ini
+    - name: Application
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chiskit.elf
+      extensions:
+      - elf
+    - name: Saves ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+      - gb
+      - gbc
+    - name: Backup output (automatic)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+      - gb
+      - gbc
+      - sav
+      - bin
+    - name: Saves SAV
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - bin
+    - name: Sound Bank
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ofsf
+    - name: Shared Config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cfg
+      - bin
+    - name: Save 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 8
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 9
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Saves ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+      - gb
+      - gbc
+  updaters:
+  info: |
+    ChisKit 0.01b
+    Developed by Alius
+    GB/GBC/GBA cartridge tools. Back up before writing.
+  requires_license: false
+- date: 2026-10-13 06:15:52.000000000 Z
+  download_url: https://github.com/gpzi994/ChisKit/releases/download/v0.02b/ChisKit-0.02b-firmware.zip
+  core:
+    metadata:
+      platform_ids:
+      - chiskit
+      shortname: ChisKit
+      description: GB, GBC and GBA cartridge ROM, save and RTC tools.
+      author: Alius
+      url: ''
+      version: 0.01b
+      date_release: '2026-10-11'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: OS Binary
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: os.bin
+      extensions:
+      - bin
+    - name: OS Config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chiskit.ini
+      extensions:
+      - ini
+    - name: Application
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chiskit.elf
+      extensions:
+      - elf
+    - name: Saves ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+      - gb
+      - gbc
+    - name: Backup output (automatic)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+      - gb
+      - gbc
+      - sav
+      - bin
+    - name: Saves SAV
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - bin
+    - name: Sound Bank
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ofsf
+    - name: Shared Config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cfg
+      - bin
+    - name: Save 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 8
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save 9
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Saves ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+      - gb
+      - gbc
+  updaters:
+  info: |
+    ChisKit 0.01b
+    Developed by Alius
+    GB/GBC/GBA cartridge tools. Back up before writing.
+  requires_license: false

@@ -1,0 +1,721 @@
+---
+- date: 2024-03-24 18:56:07.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1/releases/download/analogizer-neogeo-0.8.1-pocket/analogizer-neogeo-0.8.1-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - ng
+      shortname: NeoGeo_Analogizer
+      description: "[ANALOGIZER] Neogeo cart based core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1
+      version: 0.8.1
+      date_release: '2024-03-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Backup Ram
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: backup.bak
+      extensions:
+      - bak
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: uni-bios_4_0.rom
+      extensions:
+      - rom
+      - sp1
+      - bin
+    - name: LO
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 000-lo.lo
+      extensions:
+      - lo
+    - name: SFIX
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfix.sfix
+      extensions:
+      - sfix
+    - name: SROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - srom
+    - name: PROG
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom
+    - name: CROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cbin
+      - crom0
+    - name: MROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mbin
+      - m1rom
+    - name: VROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vbin
+      - vroma0
+    - name: PROG1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom1
+  updaters:
+  info:
+  requires_license: false
+- date: 2024-05-31 20:45:01.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1/releases/download/1.1/Analogizer_NeoGeo_Core_Pocket_1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - ng
+      shortname: NeoGeo_Analogizer
+      description: "[ANALOGIZER] Neogeo cart based core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1
+      version: '1.1'
+      date_release: '2024-05-31'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Backup Ram
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: backup.bak
+      extensions:
+      - bak
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: uni-bios_4_0.rom
+      extensions:
+      - rom
+      - sp1
+      - bin
+    - name: LO
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 000-lo.lo
+      extensions:
+      - lo
+    - name: SFIX
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfix.sfix
+      extensions:
+      - sfix
+    - name: SROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - srom
+    - name: PROG
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom
+    - name: CROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cbin
+      - crom0
+    - name: MROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mbin
+      - m1rom
+    - name: VROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vbin
+      - vroma0
+    - name: PROG1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom1
+  updaters:
+  info:
+  requires_license: false
+- date: 2024-07-18 17:53:55.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1/releases/download/1.1.1/Analogizer_NeoGeo_Core_Pocket_1.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - ng
+      shortname: NeoGeo_Analogizer
+      description: "[ANALOGIZER] Neogeo cart based core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1
+      version: 1.1.1
+      date_release: '2024-07-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Backup Ram
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: backup.bak
+      extensions:
+      - bak
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: uni-bios_4_0.rom
+      extensions:
+      - rom
+      - sp1
+      - bin
+    - name: LO
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 000-lo.lo
+      extensions:
+      - lo
+    - name: SFIX
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfix.sfix
+      extensions:
+      - sfix
+    - name: SROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - srom
+    - name: PROG
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom
+    - name: CROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cbin
+      - crom0
+    - name: MROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mbin
+      - m1rom
+    - name: VROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vbin
+      - vroma0
+    - name: PROG1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom1
+  updaters:
+  info:
+  requires_license: false
+- date: 2024-12-30 21:32:13.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1/releases/download/1.1.2/Analogizer_NeoGeo_Core_Pocket_1.1.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - ng
+      shortname: NeoGeo_Analogizer
+      description: "[ANALOGIZER] Neogeo cart based core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1
+      version: 1.1.2
+      date_release: '2024-12-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Backup Ram
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: backup.bak
+      extensions:
+      - bak
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: uni-bios_4_0.rom
+      extensions:
+      - rom
+      - sp1
+      - bin
+    - name: LO
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 000-lo.lo
+      extensions:
+      - lo
+    - name: SFIX
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfix.sfix
+      extensions:
+      - sfix
+    - name: SROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - srom
+    - name: PROG
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom
+    - name: CROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cbin
+      - crom0
+    - name: MROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mbin
+      - m1rom
+    - name: VROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vbin
+      - vroma0
+    - name: PROG1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom1
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-02-04 18:41:06.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1/releases/download/1.1.3/Analogizer_NeoGeo_Core_Pocket_1.1.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - ng
+      - analogizer
+      shortname: NeoGeo_Analogizer
+      description: "[ANALOGIZER] Neogeo cart based core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1
+      version: 1.1.3
+      date_release: '2025-02-04'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Backup Ram
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: backup.bak
+      extensions:
+      - bak
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: uni-bios_4_0.rom
+      extensions:
+      - rom
+      - sp1
+      - bin
+    - name: LO
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 000-lo.lo
+      extensions:
+      - lo
+    - name: SFIX
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfix.sfix
+      extensions:
+      - sfix
+    - name: SROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - srom
+    - name: PROG
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom
+    - name: CROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cbin
+      - crom0
+    - name: MROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mbin
+      - m1rom
+    - name: VROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vbin
+      - vroma0
+    - name: PROG1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - pbin
+      - prom1
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false

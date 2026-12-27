@@ -1,0 +1,232 @@
+---
+- date: 2026-12-14 05:51:02.000000000 Z
+  download_url: https://github.com/interface-2037/PocketWIDE-NES/releases/download/1.0.0/Interface2037.PocketWIDENES_1.0.0_2026-12-14.zip
+  core:
+    metadata:
+      platform_ids:
+      - nes
+      shortname: PocketWIDENES
+      description: 'PocketWIDE NES: Blaster Master in 16:9, based on agg23 NES'
+      author: Interface2037
+      url: https://github.com/interface-2037/PocketWIDE-NES
+      version: 1.0.0
+      date_release: '2026-12-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nes
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    PocketWIDE NES by Interface 2037. Based on agg23's openFPGA-NES port. Core by Ludvig Strigeus, sorgelig, greyrogue, Kitrinx, paulb-nl, and many others.
+
+    Wide view build: Blaster Master only. Fills the screen with the map of the surrounding area: 16:9 when docked, 10:9 on the Pocket screen. Other games are not supported in this build. Bring your own ROM: put it in /Assets/nes/common.
+
+    Docked: set the size to Integer. It fills a 1080p TV exactly; Integer Plus crops the picture and Stretch has no effect.
+
+    Please report issues with this build to PocketWIDE NES, not to agg23.
+  requires_license: false
+- date: 2026-12-14 06:36:30.000000000 Z
+  download_url: https://github.com/interface-2037/PocketWIDE-NES/releases/download/1.0.1/Interface2037.PocketWIDENES_1.0.1_2026-12-14.zip
+  core:
+    metadata:
+      platform_ids:
+      - pocketwide_nes
+      shortname: PocketWIDENES
+      description: 'PocketWIDE NES: Blaster Master in 16:9, based on agg23 NES'
+      author: Interface2037
+      url: https://github.com/interface-2037/PocketWIDE-NES
+      version: 1.0.1
+      date_release: '2026-12-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nes
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    PocketWIDE NES by Interface 2037. Based on agg23's openFPGA-NES port. Core by Ludvig Strigeus, sorgelig, greyrogue, Kitrinx, paulb-nl, and many others.
+
+    Wide view build: Blaster Master only. Fills the screen with the map of the surrounding area: 16:9 when docked, 10:9 on the Pocket screen. Other games are not supported in this build. Bring your own ROM: put it in /Assets/pocketwide_nes/common.
+
+    Docked: set the size to Integer. It fills a 1080p TV exactly; Integer Plus crops the picture and Stretch has no effect.
+
+    Please report issues with this build to PocketWIDE NES, not to agg23.
+  requires_license: false
+- date: 2026-12-21 15:42:14.000000000 Z
+  download_url: https://github.com/interface-2037/PocketWIDE-NES/releases/download/2.0.0/Interface2037.PocketWIDENES_2.0.0_2026-12-16.zip
+  core:
+    metadata:
+      platform_ids:
+      - pocketwide_nes
+      shortname: PocketWIDENES
+      description: 'PocketWIDE NES: Blaster Master + Metroid in 16:9 (agg23 NES)'
+      author: Interface2037
+      url: https://github.com/interface-2037/PocketWIDE-NES
+      version: 2.0.0
+      date_release: '2026-12-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nes
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: Resume
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - resume
+  updaters:
+  info: |
+    PocketWIDE NES by Interface 2037. Based on agg23's openFPGA-NES port. Core by Ludvig Strigeus, sorgelig, greyrogue, Kitrinx, paulb-nl, and many others.
+
+    Wide view games: Blaster Master and Metroid (USA). Fills the screen with the map of the surrounding area: 16:9 when docked, 10:9 on the Pocket screen. Other games are not supported in this build. Bring your own ROM: put it in /Assets/pocketwide_nes/common.
+
+    Docked: set the size to Integer. It fills a 1080p TV exactly; Integer Plus crops the picture and Stretch has no effect.
+
+    Please report issues with this build to PocketWIDE NES, not to agg23.
+  requires_license: false
+- date: 2026-12-25 16:46:44.000000000 Z
+  download_url: https://github.com/interface-2037/PocketWIDE-NES/releases/download/3.0.0/Interface2037.PocketWIDENES_3.0.0_2026-12-24.zip
+  core:
+    metadata:
+      platform_ids:
+      - pocketwide_nes
+      shortname: PocketWIDENES
+      description: 'PocketWIDE NES: 16:9 wide view, game packages (agg23 NES)'
+      author: Interface2037
+      url: https://github.com/interface-2037/PocketWIDE-NES
+      version: 3.0.0
+      date_release: '2026-12-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nes
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: Resume
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - resume
+    - name: Game package
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - pwp
+  updaters:
+  info: |
+    PocketWIDE NES by Interface 2037. Based on agg23's openFPGA-NES port. Core by Ludvig Strigeus, sorgelig, greyrogue, Kitrinx, paulb-nl, and many others.
+
+    Wide view games: Blaster Master and Metroid (USA) built in; Super Mario Bros., Mega Man 2, Contra, Castlevania, Castlevania II and Mega Man through the game packages (.pwp) in the zip on the release page, named after the ROM in /Saves/pocketwide_nes/common, in the same subfolders as the ROM (PocketWIDE-NES-setup names them for you). Fills the screen with the map of the surrounding area: 16:9 when docked, 10:9 on the Pocket screen. Games without a package play with the normal picture on mappers 0, 1, 2, 3, 4, 7, 9, 10, 66, 94, 118, 119, 180 and 206. Bring your own ROM: put it in /Assets/pocketwide_nes/common.
+
+    Docked: set the size to Integer. It fills a 1080p TV exactly; Integer Plus crops the picture and Stretch has no effect.
+
+    Please report issues with this build to PocketWIDE NES, not to agg23.
+  requires_license: false

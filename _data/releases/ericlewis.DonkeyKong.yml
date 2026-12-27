@@ -1,0 +1,95 @@
+---
+- date: 2022-10-12 20:44:12.000000000 Z
+  download_url: https://github.com/ericlewis/openFPGA-DonkeyKong/releases/download/0.0.1/ericlewis.DonkeyKong_0.0.1_2022-10-12.zip
+  core:
+    metadata:
+      platform_ids:
+      - donkeykong
+      shortname: DonkeyKong
+      description: Nintendo's Donkey Kong released in 1981.
+      author: ericlewis
+      url: https://github.com/ericlewis/openFPGA-DonkeyKong
+      version: 0.0.1
+      date_release: '2022-10-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: dkong.rom
+      extensions:
+    - name: HISCORE
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-04-05 06:33:34.000000000 Z
+  download_url: https://github.com/ericlewis/openFPGA-DonkeyKong/releases/download/nightly/ericlewis.DonkeyKong-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - donkeykong
+      shortname: DonkeyKong
+      description: Nintendo's Donkey Kong released in 1981.
+      author: ericlewis
+      url: https://github.com/ericlewis/openFPGA-DonkeyKong
+      version: 0.1.0
+      date_release: '2026-04-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: HISCORE
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

@@ -1,0 +1,991 @@
+---
+- date: 2026-07-24 18:57:11.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/8fd2bc6e69bbd4cc11d51dcbbc9870a0e61303f9/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 1312d91
+      date_release: '2026-07-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+    - name: JTBETA
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: beta.bin
+      extensions:
+      - bin
+  updaters:
+    license:
+      filename: beta.bin
+    previous: []
+  info:
+  requires_license: true
+- date: 2026-08-09 16:37:42.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/6d53b0e12b79731f34c89fef06b2d72738fc768d/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 1be22f1
+      date_release: '2026-08-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+    - name: JTBETA
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: beta.bin
+      extensions:
+      - bin
+  updaters:
+    license:
+      filename: beta.bin
+    previous: []
+  info:
+  requires_license: true
+- date: 2026-08-14 14:51:25.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/1f4e270843075ae00c7c11a5c5482606e8a25a02/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: b9a6782
+      date_release: '2026-08-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+    - name: JTBETA
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: beta.bin
+      extensions:
+      - bin
+  updaters:
+    license:
+      filename: beta.bin
+    previous: []
+  info:
+  requires_license: true
+- date: 2026-08-16 19:03:58.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/97175956de1d7a5da0c95f23aa11355019ff9c35/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 1ef3a7b
+      date_release: '2026-08-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+    - name: JTBETA
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: beta.bin
+      extensions:
+      - bin
+  updaters:
+    license:
+      filename: beta.bin
+    previous: []
+  info:
+  requires_license: true
+- date: 2026-08-21 11:21:18.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/8325f5220b5b53eb0852772c666802c9e8073d45/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: bce1739
+      date_release: '2026-08-21'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+    - name: JTBETA
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: beta.bin
+      extensions:
+      - bin
+  updaters:
+    license:
+      filename: beta.bin
+    previous: []
+  info:
+  requires_license: true
+- date: 2026-09-04 15:52:46.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/b305f979263beee31a7e3af314a4e5f51d51342f/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: e00a9c6
+      date_release: '2026-09-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-09-07 10:06:16.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/e7bd318fb1059b729ec000ea61285a0dd9b965a5/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 7dfdb77
+      date_release: '2026-09-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-09-20 16:10:45.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/f81d5d9408d89256571376e096c9475de4afde87/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 4972fce
+      date_release: '2026-09-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-09-27 17:47:32.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/9c90b2ec74f6f8acf2ff5abe0fc923fd977f445d/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 753eda9
+      date_release: '2026-09-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-02 16:44:43.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/c6deab30cb5928ff5d48d2a4d9fece38e061045a/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: b672aca
+      date_release: '2026-10-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-12 10:21:26.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/f7ebfa3e703b895de089246a4d7aeb4daec8bba3/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 6547d6a
+      date_release: '2026-10-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-25 08:34:34.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 660989b
+      date_release: '2026-10-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-11-15 16:20:16.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: ea0ef4e
+      date_release: '2026-11-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-04 14:25:36.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/31e2c28b8b1c29ccd524d2debe6cf4445f598a1f/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: e379464
+      date_release: '2026-12-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-18 12:17:59.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/e7629d46ddc6bcb545d50118d4174bcac55ce6b3/pocket/zips/jotego.jtpktgal.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtpktgal
+      - jtpatreon
+      shortname: jtpktgal
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: '8956118'
+      date_release: '2026-12-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false

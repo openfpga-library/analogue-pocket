@@ -1,0 +1,44 @@
+---
+- date: 2026-04-03 03:55:34.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/78f462c75807dc825a557a8dce9513f0750cc933/Releases/coc.oscar.zip
+  core:
+    metadata:
+      platform_ids:
+      - oscar
+      shortname: oscar
+      description: Psycho-Nics Oscar FPGA Core
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2026-04-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

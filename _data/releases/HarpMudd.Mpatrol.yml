@@ -1,0 +1,34 @@
+---
+- date: 2026-07-06 20:44:06.000000000 Z
+  download_url: https://github.com/harpmudd/HarpMudd.mpatrol/releases/download/v1.0.0/HarpMudd.Mpatrol_v1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - mpatrol
+      shortname: Mpatrol
+      description: Moon Patrol (Irem, 1982)
+      author: HarpMudd
+      url: ''
+      version: 1.0.0
+      date_release: '2026-06-10'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Moon Patrol (Irem, 1982) ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: mpatrol.rom
+      extensions:
+  updaters:
+  info:
+  requires_license: false

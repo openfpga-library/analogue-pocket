@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Arcade
 name: Batrider
 manufacturer: pram0d

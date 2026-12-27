@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Music Players
 name: PocketPlayer
 manufacturer: mhlin

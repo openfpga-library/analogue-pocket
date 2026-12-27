@@ -1,0 +1,168 @@
+---
+- date: 2026-12-17 09:26:43.000000000 Z
+  download_url: https://github.com/OngoGablogian/openfpga-PGMCave/releases/download/v0.1.0/PGMCave-0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - igspgmcave
+      shortname: PGMCave
+      description: 'PGM CAVE shmups: DoDonPachi DOJ, Ketsui, Espgaluda and DDP II.'
+      author: Ongo
+      url: https://github.com/OngoGablogian/openfpga-PGMCave
+      version: 0.1.0
+      date_release: '2026-12-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: PGM Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-18 01:44:24.000000000 Z
+  download_url: https://github.com/OngoGablogian/openfpga-PGMCave/releases/download/v0.1.1/PGMCave-0.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - igspgmcave
+      shortname: PGMCave
+      description: 'PGM CAVE shmups: DoDonPachi DOJ, Ketsui, Espgaluda and DDP II.'
+      author: Ongo
+      url: https://github.com/OngoGablogian/openfpga-PGMCave
+      version: 0.1.1
+      date_release: '2026-12-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: PGM Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-22 10:20:32.000000000 Z
+  download_url: https://github.com/OngoGablogian/openfpga-PGMCave/releases/download/v0.1.2/PGMCave-0.1.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - igspgmcave
+      shortname: PGMCave
+      description: 'PGM CAVE shmups: DoDonPachi DOJ, Ketsui, Espgaluda and DDP II.'
+      author: Ongo
+      url: https://github.com/OngoGablogian/openfpga-PGMCave
+      version: 0.1.2
+      date_release: '2026-12-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: PGM Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    PGMCave: the IGS PolyGame Master CAVE shooters for the Analogue Pocket.
+    DoDonPachi Dai-Ou-Jou, Ketsui, Espgaluda and DoDonPachi II - Bee Storm, with Memories (save states), sleep/wake, NVRAM saving, Screen Rotation, Test Mode and an Audio Filter.
+
+    Games: build each .rom from MAME merged sets (0.289 or newer) with the MRA next to its menu entry, or with the ROM builder from the release page. See the README:
+    https://github.com/OngoGablogian/openfpga-PGMCave
+
+    Credits:
+    Martin Donlon, for the IGS PolyGame Master core for MiSTer FPGA.
+    EmDav (with wolf), for porting it to the Analogue Pocket. This core is a fork of that work.
+    MiSTer FPGA Project, for the low-pass filters.
+    ikotsu, for the high-score save hacks, and retromeister, for Blue Label Arrange.
+  requires_license: false

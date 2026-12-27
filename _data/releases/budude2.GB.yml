@@ -1,0 +1,1279 @@
+---
+- date: 2024-01-04 00:57:06.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.1/openfpga-gb-1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.1
+      date_release: '2024-01-03'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-01-04 02:56:45.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.2/openfpga-gb-1.0.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.2
+      date_release: '2024-01-03'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-01-04 18:29:25.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.3/openfpga-gb-1.0.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.3
+      date_release: '2024-01-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-01-05 21:19:28.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.4/openfpga-gb-1.0.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.4
+      date_release: '2024-01-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-01-08 02:19:24.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.5/openfpga-gb-1.0.5.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.5
+      date_release: '2024-01-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-01-17 05:06:31.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.6/openfpga-gb-1.0.6.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.6
+      date_release: '2024-01-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-02-11 21:15:33.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.7/openfpga-gb-1.0.7.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.7
+      date_release: '2024-02-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-02-27 02:56:40.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.0.8/openfpga-gb-1.0.8.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfgpa-GBC
+      version: 1.0.8
+      date_release: '2024-02-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-03-07 16:27:01.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.1.0/openfpga-gb-1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.1.0
+      date_release: '2024-03-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-03-24 15:56:08.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.1.0_1/openfpga-gb-1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.1.0
+      date_release: '2024-03-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-03-27 12:48:53.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.2.0/openfpga-gb-1.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.2.0
+      date_release: '2024-03-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-05-27 16:11:37.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.2.1/openfpga-gb-1.2.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.2.1
+      date_release: '2024-05-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-06-18 03:18:41.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.2.2/openfpga-gb-1.2.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.2.2
+      date_release: '2024-06-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-08-14 02:36:53.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.2.3/openfpga-gb-1.2.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.2.3
+      date_release: '2024-08-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-08-20 21:29:40.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.3.0/openfpga-gb-1.3.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.3.0
+      date_release: '2024-08-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-08-21 22:03:00.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.3.1/openfpga-gb-1.3.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.3.1
+      date_release: '2024-08-21'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-11-25 22:45:40.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.3.2/openfpga-gb-1.3.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.3.2
+      date_release: '2024-11-25'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2025-06-10 03:25:45.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/v1.3.3/openfpga-gb-1.3.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.3.3
+      date_release: '2025-06-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2026-04-13 14:04:58.000000000 Z
+  download_url: https://github.com/budude2/openfpga-GBC/releases/download/1.4.0/openfpga-gb-1.4.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB
+      description: Game Boy
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.4.0
+      date_release: '2026-04-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false

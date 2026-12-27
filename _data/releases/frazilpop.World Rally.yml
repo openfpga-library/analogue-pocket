@@ -1,0 +1,142 @@
+---
+- date: 2026-11-11 07:02:03.000000000 Z
+  download_url: https://github.com/Frazilpop/World-Rally-Pocket/releases/download/v1.0.0/World-Rally-Pocket-1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - wrally
+      shortname: World Rally
+      description: Gaelco's World Rally Championship
+      author: frazilpop
+      url: https://github.com/Frazilpop/World-Rally-Pocket
+      version: 1.0.0
+      date_release: '2026-11-10'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gaelco World Rally board: MC68000 @ 12 MHz, DS5002FP @ 12 MHz, two TPC1020 video FPGAs, OKI M6295
+
+    Based on jlrh's World Rally MiSTer core (jlrh/gaelco-fpga, GPL-3.0).
+    Analogue Pocket port by Frazilpop.
+  requires_license: false
+- date: 2026-12-16 11:45:50.000000000 Z
+  download_url: https://github.com/Frazilpop/World-Rally-Pocket/releases/download/v1.0.1/World-Rally-Pocket-1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - wrally
+      shortname: World Rally
+      description: Gaelco's World Rally Championship
+      author: frazilpop
+      url: https://github.com/Frazilpop/World-Rally-Pocket
+      version: 1.0.1
+      date_release: '2026-12-15'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gaelco World Rally board: MC68000 @ 12 MHz, DS5002FP @ 12 MHz, two TPC1020 video FPGAs, OKI M6295
+
+    Based on jlrh's World Rally MiSTer core (jlrh/gaelco-fpga, GPL-3.0).
+    Analogue Pocket port by Frazilpop.
+  requires_license: false
+- date: 2026-12-22 14:53:19.000000000 Z
+  download_url: https://github.com/Frazilpop/World-Rally-Pocket/releases/download/v1.1.0/World-Rally-Pocket-1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - wrally
+      shortname: World Rally
+      description: Gaelco's World Rally Championship
+      author: frazilpop
+      url: https://github.com/Frazilpop/World-Rally-Pocket
+      version: 1.1.0
+      date_release: '2026-12-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gaelco World Rally board: MC68000 @ 12 MHz, DS5002FP @ 12 MHz, two TPC1020 video FPGAs, OKI M6295
+
+    Based on jlrh's World Rally MiSTer core (jlrh/gaelco-fpga, GPL-3.0).
+    Analogue Pocket port by Frazilpop.
+  requires_license: false

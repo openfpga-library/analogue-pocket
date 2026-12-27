@@ -1,0 +1,721 @@
+---
+- date: 2026-09-03 00:22:59.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.1.0/openfpga-Paprium_0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa
+      version: 0.1.0
+      date_release: '2026-08-26'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: |
+    Paprium (WaterMelon) for Analogue Pocket.
+
+    A single-game core, not a Mega Drive emulator: the general cartridge
+    hardware is stripped out to make room for Paprium's own. Do not load
+    other ROMs into it.
+
+    Not a faithful reproduction of the cartridge. Paprium's DATENMEISTER
+    chipset is not reproduced; this takes the EverDrive Pro approach, running
+    krikzz's mega-ppm replacement MCU firmware, with the music streamed from
+    SD card instead of the original wave ROM.
+
+    Lineage:
+      Nuked-MD-FPGA .................... nukeykt
+      MegaDrive_MiSTer ................. MiSTer-devel
+      openFPGA-MegaDrive (Pocket port).. drizzt
+      Paprium_MegaDrive_MiSTer ......... MisterPezz82
+      mega-ppm firmware ................ krikzz
+
+    Assets go in /Assets/paprium/common/ :
+      Paprium.md      the 8 MiB cartridge dump (GM T-574120-00)
+      paprium.pcm     the music blob, built by scripts/build_cdda_blob.sh
+
+    Licensed under GPLv3.
+  requires_license: false
+- date: 2026-09-06 01:33:35.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.0/openfpga-Paprium_0.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa
+      version: 0.2.0
+      date_release: '2026-09-05'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: |
+    Paprium (WaterMelon) for Analogue Pocket.
+
+    A single-game core, not a Mega Drive emulator: the general cartridge
+    hardware is stripped out to make room for Paprium's own. Do not load
+    other ROMs into it.
+
+    Not a faithful reproduction of the cartridge. Paprium's DATENMEISTER
+    chipset is not reproduced; this takes the EverDrive Pro approach, running
+    krikzz's mega-ppm replacement MCU firmware, with the music streamed from
+    SD card instead of the original wave ROM.
+
+    Lineage:
+      Nuked-MD-FPGA .................... nukeykt
+      MegaDrive_MiSTer ................. MiSTer-devel
+      openFPGA-MegaDrive (Pocket port).. drizzt
+      Paprium_MegaDrive_MiSTer ......... MisterPezz82
+      mega-ppm firmware ................ krikzz
+
+    Assets go in /Assets/paprium/common/ :
+      Paprium.md      the 8 MiB cartridge dump (GM T-574120-00)
+      paprium.pcm     the music blob, built by scripts/build_cdda_blob.sh
+
+    Licensed under GPLv3.
+  requires_license: false
+- date: 2026-09-06 16:15:40.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.1/openfpga-Paprium_0.2.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa
+      version: 0.2.1
+      date_release: '2026-09-06'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: |
+    Paprium (WaterMelon) for Analogue Pocket.
+
+    A single-game core, not a Mega Drive emulator: the general cartridge
+    hardware is stripped out to make room for Paprium's own. Do not load
+    other ROMs into it.
+
+    Not a faithful reproduction of the cartridge. Paprium's DATENMEISTER
+    chipset is not reproduced; this takes the EverDrive Pro approach, running
+    krikzz's mega-ppm replacement MCU firmware, with the music streamed from
+    SD card instead of the original wave ROM.
+
+    Lineage:
+      Nuked-MD-FPGA .................... nukeykt
+      MegaDrive_MiSTer ................. MiSTer-devel
+      openFPGA-MegaDrive (Pocket port).. drizzt
+      Paprium_MegaDrive_MiSTer ......... MisterPezz82
+      mega-ppm firmware ................ krikzz
+
+    Assets go in /Assets/paprium/common/ :
+      Paprium.md      the 8 MiB cartridge dump (GM T-574120-00), required
+      paprium.pcm     the music blob, optional. Build it from your own rip of
+                      the soundtrack: scripts/build_cdda.sh converts the tracks,
+                      then scripts/build_cdda_adpcm.py packs them into one
+                      ~543 MB file. See the README, section "Music".
+
+    Licensed under GPLv3.
+  requires_license: false
+- date: 2026-09-09 21:13:42.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.2/openfpga-Paprium_0.2.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa
+      version: 0.2.2
+      date_release: '2026-09-09'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: "Paprium (WaterMelon) for Analogue Pocket.\r\n\r\nA single-game core, not
+    a Mega Drive emulator: the general cartridge\r\nhardware is stripped out to make
+    room for Paprium's own. Do not load\r\nother ROMs into it.\r\n\r\nNot a faithful
+    reproduction of the cartridge. Paprium's DATENMEISTER\r\nchipset is not reproduced;
+    this takes the EverDrive Pro approach, running\r\nkrikzz's mega-ppm replacement
+    MCU firmware, with the music streamed from\r\nSD card instead of the original
+    wave ROM.\r\n\r\nLineage, all GPL:\r\n  Nuked-MD-FPGA ......... (C) 2022-2023
+    nukeykt\r\n  FX68K, the 68000 ...... (c) 2018, 2021 Jorge Cwik (ijor)\r\n  MegaDrive_MiSTer
+    ...... MiSTer-devel\r\n  openFPGA-MegaDrive .... drizzt\r\n  Paprium_MD_MiSTer
+    ..... MisterPezz82\r\n  mega-ppm firmware ..... krikzz\r\n\r\nAssets go in /Assets/paprium/common/
+    :\r\n  Paprium.md    the 8 MiB cartridge dump (GM T-574120-00), required\r\n  paprium.pcm
+    \  the music blob, optional - build it from your own rip\r\n                of
+    the soundtrack; see the README, section \"Music\".\r\n\r\nSource: github.com/thekoalakoa/paprium-pocket
+    (complete corresponding\r\nsource, at the tag above). GPLv3 or later; full text
+    in LICENSE here.\r\n"
+  requires_license: false
+- date: 2026-09-10 22:23:38.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.3/openfpga-Paprium_0.2.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa
+      version: 0.2.3
+      date_release: '2026-09-10'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: "Paprium (WaterMelon) for Analogue Pocket.\r\n\r\nA single-game core, not
+    a Mega Drive emulator: the general cartridge\r\nhardware is stripped out to make
+    room for Paprium's own. Do not load\r\nother ROMs into it.\r\n\r\nNot a faithful
+    reproduction of the cartridge. Paprium's DATENMEISTER\r\nchipset is not reproduced;
+    this takes the EverDrive Pro approach, running\r\nkrikzz's mega-ppm replacement
+    MCU firmware, with the music streamed from\r\nSD card instead of the original
+    wave ROM.\r\n\r\nLineage, all GPL:\r\n  Nuked-MD-FPGA ......... (C) 2022-2023
+    nukeykt\r\n  FX68K, the 68000 ...... (c) 2018, 2021 Jorge Cwik (ijor)\r\n  MegaDrive_MiSTer
+    ...... MiSTer-devel\r\n  openFPGA-MegaDrive .... drizzt\r\n  Paprium_MD_MiSTer
+    ..... MisterPezz82\r\n  mega-ppm firmware ..... krikzz\r\n\r\nAssets go in /Assets/paprium/common/
+    :\r\n  Paprium.md    the 8 MiB cartridge dump (GM T-574120-00), required\r\n  paprium.pcm
+    \  the music blob, optional - build it from your own rip\r\n                of
+    the soundtrack; see the README, section \"Music\".\r\n\r\nSource: github.com/thekoalakoa/paprium-pocket
+    (complete corresponding\r\nsource, at the tag above). GPLv3 or later; full text
+    in LICENSE here.\r\n"
+  requires_license: false
+- date: 2026-09-11 01:39:44.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.4/openfpga-Paprium_0.2.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa
+      version: 0.2.4
+      date_release: '2026-09-10'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: "Paprium (WaterMelon) for Analogue Pocket.\r\n\r\nA single-game core, not
+    a Mega Drive emulator: the general cartridge\r\nhardware is stripped out to make
+    room for Paprium's own. Do not load\r\nother ROMs into it.\r\n\r\nNot a faithful
+    reproduction of the cartridge. Paprium's DATENMEISTER\r\nchipset is not reproduced;
+    this takes the EverDrive Pro approach, running\r\nkrikzz's mega-ppm replacement
+    MCU firmware, with the music streamed from\r\nSD card instead of the original
+    wave ROM.\r\n\r\nLineage, all GPL:\r\n  Nuked-MD-FPGA ......... (C) 2022-2023
+    nukeykt\r\n  FX68K, the 68000 ...... (c) 2018, 2021 Jorge Cwik (ijor)\r\n  MegaDrive_MiSTer
+    ...... MiSTer-devel\r\n  openFPGA-MegaDrive .... drizzt\r\n  Paprium_MD_MiSTer
+    ..... MisterPezz82\r\n  mega-ppm firmware ..... krikzz\r\n\r\nAssets go in /Assets/paprium/common/
+    :\r\n  Paprium.md    the 8 MiB cartridge dump (GM T-574120-00), required\r\n  paprium.pcm
+    \  the music blob, optional - build it from your own rip\r\n                of
+    the soundtrack; see the README, section \"Music\".\r\n\r\nSource: github.com/thekoalakoa/paprium-pocket
+    (complete corresponding\r\nsource, at the tag above). GPLv3 or later; full text
+    in LICENSE here.\r\n"
+  requires_license: false
+- date: 2026-09-11 13:14:09.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.5/openfpga-Paprium_0.2.5.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa
+      version: 0.2.5
+      date_release: '2026-09-11'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: "Paprium (WaterMelon) for Analogue Pocket.\r\n\r\nA single-game core, not
+    a Mega Drive emulator: the general cartridge\r\nhardware is stripped out to make
+    room for Paprium's own. Do not load\r\nother ROMs into it.\r\n\r\nNot a faithful
+    reproduction of the cartridge. Paprium's DATENMEISTER\r\nchipset is not reproduced;
+    this takes the EverDrive Pro approach, running\r\nkrikzz's mega-ppm replacement
+    MCU firmware, with the music streamed from\r\nSD card instead of the original
+    wave ROM.\r\n\r\nLineage, all GPL:\r\n  Nuked-MD-FPGA ......... (C) 2022-2023
+    nukeykt\r\n  FX68K, the 68000 ...... (c) 2018, 2021 Jorge Cwik (ijor)\r\n  MegaDrive_MiSTer
+    ...... MiSTer-devel\r\n  openFPGA-MegaDrive .... drizzt\r\n  Paprium_MD_MiSTer
+    ..... MisterPezz82\r\n  mega-ppm firmware ..... krikzz\r\n\r\nAssets go in /Assets/paprium/common/
+    :\r\n  Paprium.md    the 8 MiB cartridge dump (GM T-574120-00), required\r\n  paprium.pcm
+    \  the music blob, optional - build it from your own rip\r\n                of
+    the soundtrack; see the README, section \"Music\".\r\n\r\nSource: github.com/thekoalakoa/paprium-pocket
+    (complete corresponding\r\nsource, at the tag above). GPLv3 or later; full text
+    in LICENSE here.\r\n"
+  requires_license: false
+- date: 2026-10-12 21:44:05.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.6/openfpga-Paprium_0.2.6.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa/Paprium_MiSTer
+      version: 0.2.6
+      date_release: '2026-10-12'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Paprium music
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: paprium.pcm
+      extensions:
+      - pcm
+  updaters:
+  info: |
+    Paprium (WaterMelon) for Analogue Pocket, version 0.2.6.
+    A single-game core, not a Mega Drive emulator. Do not load other ROMs.
+
+    New in 0.2.6: the CPU MATE partner (pick a Mega CD unit in the menu),
+    the Scum! switches (Little-Man, Arcade Stage Select, 6-Button), and
+    the Console, Mega CD, 32X and MegaWire options. See the README.
+
+    Not a faithful reproduction of the cartridge: like the EverDrive Pro,
+    it runs krikzz's mega-ppm MCU firmware, and the music streams from SD.
+
+    Lineage (GPL unless noted; BSD notices in THIRD_PARTY_NOTICES.md):
+      Nuked-MD-FPGA ......... (C) 2022-2023 nukeykt
+      FX68K, the 68000 ...... (c) 2018, 2021 Jorge Cwik (ijor)
+      MegaDrive_MiSTer ...... MiSTer-devel
+      openFPGA-MegaDrive .... drizzt
+      Paprium_MD_MiSTer ..... MisterPezz82
+      mega-ppm firmware ..... (c) 2025 krikzz, BSD-3
+      NEORV32, the MCU ...... (c) 2020 Stephan Nolting, BSD-3
+
+    Assets go in /Assets/paprium/common/ :
+      Paprium.md    the 8 MiB cartridge dump (GM T-574120-00), required
+      paprium.pcm   the music blob, optional - build it from your own rip
+                    of the soundtrack; see the README, section "Music".
+
+    Source: github.com/thekoalakoa/paprium-pocket (complete corresponding
+    source, at the tag above). GPLv3 or later; full text in LICENSE here.
+  requires_license: false
+- date: 2026-11-02 19:02:05.000000000 Z
+  download_url: https://github.com/thekoalakoa/paprium-pocket/releases/download/v0.3.0/openfpga-Paprium_0.3.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - paprium
+      shortname: Paprium
+      description: Paprium (WaterMelon) - single-game core
+      author: Koala_Koa
+      url: https://github.com/thekoalakoa/paprium-pocket
+      version: 0.3.0
+      date_release: '2026-11-02'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Paprium ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.md
+      extensions:
+      - md
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: Paprium.sav
+      extensions:
+      - sav
+      - srm
+    - name: Sound cache
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: paprium_sound_cache.bin
+      extensions:
+      - bin
+    - name: Little-Man Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: little_man_firmware.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Paprium (WaterMelon) for Analogue Pocket, version 0.3.0.
+    This core plays one game. It isn't a Mega Drive emulator, so please
+    don't load other ROMs.
+
+    What's new in 0.3.0: the core now acts like the real cartridge. The
+    music and sound effects are made the way the cart makes them, in
+    both sound options (YM and Datenmeister), and you don't need a
+    soundtrack file anymore. The menu has new stuff too: Console Reset,
+    Arcade Mode as a virtual Grand Stick III, 3-Player Mode and
+    TeraDrive. The README has the details.
+
+    The first start takes about 30 seconds. After the Pocket's loading
+    bar, the screen stays black with a bar along the bottom. That's the
+    core unpacking the game's sounds from your copy of the game into the
+    sound cache. Every start also reads the cart's save table (where
+    your saves live) from that copy. It adds about a tenth of a second
+    at power-on and at each Soft Reset (we measured it in simulation).
+
+    The cart's chip runs our own firmware, Little-Man Firmware
+    (trademark pending). Our team wrote it from our own study of how the
+    cart behaves. It's its own file, little_man_firmware.bin, version
+    1.0, and it also holds our MegaWire code and the CPU MATE partner's
+    brain. It isn't signed and it isn't encrypted.
+
+    Copyright (C) 2026 Marsupial Solutions LLC, for the changes made here
+    and for the cartridge firmware.
+    Paprium is a trademark of its owners. This project is not affiliated
+    with WaterMelon. It is a free, non-commercial project: it is not sold,
+    and the game is not included.
+
+    Lineage (GPL unless noted; other notices in THIRD_PARTY_NOTICES.md):
+      Nuked-MD-FPGA ......... (C) 2022-2023 nukeykt
+      FX68K, the 68000 ...... (c) 2018, 2021 Jorge Cwik (ijor)
+      MegaDrive_MiSTer ...... MiSTer-devel
+      openFPGA-MegaDrive .... drizzt
+      Paprium_MD_MiSTer ..... MisterPezz82
+      mega-ppm cart RTL ..... (c) 2025 krikzz, BSD-3
+      NEORV32, the MCU ...... (c) 2020 Stephan Nolting, BSD-3
+      WavPack decoder ....... (c) 1998-2004 Conifer Software, BSD
+      newlib memcpy, memset . (c) 2017 SiFive, FreeBSD licence
+      openFPGA modules ...... agg23, OpenGateware, Soltan_G42; MIT
+      0.2.6 firmware code ... (c) 2025 krikzz, BSD-3; Genesis Plus GX
+      Cart firmware ......... (C) 2026 Marsupial Solutions LLC, GPLv3+
+    History (credited for their use up to 0.2.6):
+      mega-ppm firmware ..... (c) 2025 krikzz, BSD-3 (0.1 to 0.2.6)
+      Genesis Plus GX ....... the 0.2.x firmware's LZO decoder
+      adroxe ................ the 0.2.6 arcade unlock
+
+    What goes on the SD card:
+      /Assets/paprium/common/Paprium.md
+          your own copy of the game, 8 MiB, required
+      /Assets/paprium/Koala_Koa.Paprium/little_man_firmware.bin
+          the cart firmware, Little-Man Firmware 1.0, required
+      /Saves/paprium/common/Paprium.sav
+          your save, 8 KB. Copy it to your PC before you upgrade
+          from 0.2.x.
+      /Saves/paprium/Koala_Koa.Paprium/paprium_sound_cache.bin
+          the sound cache, the Pocket writes it after the first start
+    You don't need paprium.pcm (the 0.2.x soundtrack file) anymore.
+    If you get a plain red screen, the core turned down the firmware
+    file. Copy the one from the release that matches this core. More in
+    docs/INSTALL.md.
+    If the file is missing or the wrong size, the Pocket itself tells
+    you before the core starts.
+
+    Source: github.com/thekoalakoa/paprium-pocket (complete corresponding
+    source, at tag v0.3.0). The firmware source and its design docs are
+    in the firmware/ folder there.
+    little_man_firmware.bin (Little-Man Firmware 1.0):
+      md5 f8cda67209d0e4d35beb077ae88fb16b
+    GPLv3 or later; full text in LICENSE here.
+  requires_license: false

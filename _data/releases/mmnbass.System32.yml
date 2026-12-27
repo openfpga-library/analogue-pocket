@@ -1,0 +1,1037 @@
+---
+- date: 2026-11-21 22:48:43.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-System32/releases/download/v0.1.0/mmnbass.System32_0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas32
+      shortname: System32
+      description: 'Sega System 32 arcade hardware for Analogue Pocket. Initial release
+        supporting Golden Axe: The Revenge of Death Adder and Spider-Man: The Video
+        Game.'
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-System32
+      version: 0.1.0
+      date_release: '2026-11-21'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Tile ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sprite ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: EEPROM default
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Configuration
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sound ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+    - OpenAI Codex
+  info: |
+    Sega System 32 for Analogue Pocket - v0.1.0
+    Initial release supporting Golden Axe: The Revenge of Death Adder (US) and
+    Spider-Man: The Video Game (World).
+
+    Games: Select ga2u.json for Golden Axe or spidman.json for Spider-Man. You can switch
+    games through the core menu without restarting the core.
+
+    Players: up to 4 with the Analogue Dock (controller 1 = player 1, and so on); handheld
+    play is player 1. Two-player play has been tested on hardware; three- and four-player
+    play has not been tested yet.
+
+    Controls: Select = Coin, Start = Start / Join, A = Button 1, B = Button 2,
+    X or Y = Button 3, D-pad = Move.
+      Golden Axe: Button 1 attack, Button 2 jump, Button 3 magic.
+      Spider-Man: Button 1 attack, Button 2 jump.
+
+    Pause: the game pauses while the Pocket menu is open. A button still held when the menu
+    closes is ignored until you release it.
+    Saves: each game's arcade settings are kept between sessions. High scores are not saved.
+
+    ROMs are not included. Make them from your own MAME ROM sets with build_roms.py, then
+    copy them to Assets/segas32/common/ (see the README.txt there).
+    Source code (GPL-3.0) and credits: https://github.com/mmnbass/openfpga-System32
+  requires_license: false
+- date: 2026-11-27 05:55:04.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-System32/releases/download/v0.2.0/mmnbass.System32_0.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas32
+      shortname: System32
+      description: 'Sega System 32 for the Analogue Pocket. One core for Golden Axe:
+        The Revenge of Death Adder, Spider-Man: The Videogame and SegaSonic The Hedgehog,
+        in their World, US and Japanese versions, chosen by a Game file at launch.
+        Saved high scores for Spider-Man and SegaSonic, multiplayer with the Analogue
+        Dock, pauses while the Pocket menu is open. Needs your own ROM files (not
+        included).'
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-System32
+      version: 0.2.0
+      date_release: '2026-11-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Tile ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sprite ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: EEPROM default
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Configuration
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sound ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+    - OpenAI Codex
+  info: |
+    Sega System 32 for Analogue Pocket, v0.2.0.
+    One core, one bitstream. At launch the core asks for a Game file, one per game and region, named by the full title:
+      Golden Axe - The Revenge of Death Adder (World, Rev B / US, Rev A / Japan)
+      Spider-Man - The Videogame (World / US, Rev A / Japan)
+      SegaSonic The Hedgehog (Japan, rev. C / Japan, prototype)
+    To change game, load another Game file from the core menu (the core reloads fully) or quit and launch again.
+
+    Players: with the Analogue Dock, controllers 1-4 = players 1-4; handheld = player 1 only. Every set starts with its own factory
+    cabinet and coin settings, as the arcade board shipped. For more players (Golden Axe and Spider-Man up to 4, SegaSonic 3) or
+    one coin slot per player, change them in the game's own operator menu: core menu > Operator buttons, then R = TEST and
+    L = SERVICE on controller 1. The settings are saved per set. The SegaSonic prototype has no such
+    settings and plays with three players as shipped. Details per game: the README.txt in Assets/segas32/common.
+    Controls: Select = insert coin, Start = start / join, D-pad = move, A = attack, B = jump, X or Y = magic (Golden Axe).
+    SegaSonic: the D-pad rolls the trackball, A is the button.
+    Pause: the game pauses while the Pocket menu is open (silent while paused). A button held while the menu is open is ignored
+    after it closes until you release it.
+    Saves: one per Game file, written on exit: the game's settings and its high-score table (Spider-Man, SegaSonic rev. C).
+    High scores are kept through a visit to the operator menu; the game's own clear still clears them.
+
+    Updating from v0.1.0: delete the old Game files ga2u.json and spidman.json (or those games are listed twice) and rename your
+    saves: see the README.txt in Assets/segas32/common.
+
+    ROM files (not included): make them from your own MAME sets with the System 32 ROM plugin (pupdate / Pocket Sync) or the ROM
+    tool build_roms.py from https://github.com/mmnbass/openfpga-System32; both check every ROM part and the finished images; the files
+    go in Assets/segas32/common/ (see the README.txt there).
+    Source code (GPL-3.0) and credits: https://github.com/mmnbass/openfpga-System32. Contains no ROM, BIOS or game data.
+  requires_license: false
+- date: 2026-12-06 14:25:44.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-System32/releases/download/v0.3.0/mmnbass.System32_0.3.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas32
+      shortname: System32
+      description: 'Sega System 32 for the Analogue Pocket. One core for Golden Axe:
+        The Revenge of Death Adder, Spider-Man: The Videogame, SegaSonic The Hedgehog
+        and Alien3: The Gun, in their World, US and Japanese versions, chosen by a
+        Game file at launch. Saved high scores for Spider-Man, SegaSonic and Alien3,
+        Dock USB mouse aiming for Alien3, multiplayer with the Analogue Dock, pauses
+        while the Pocket menu is open. Needs your own ROM files (not included).'
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-System32
+      version: 0.3.0
+      date_release: '2026-12-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Tile ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sprite ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: EEPROM default
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Configuration
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sound ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+    - OpenAI Codex
+  info: |
+    Sega System 32 for Analogue Pocket, v0.3.0.
+    One core for all four games. At launch the core asks for a Game file, one per game and region, named by the full title:
+      Golden Axe - The Revenge of Death Adder (World, Rev B / US, Rev A / Japan)
+      Spider-Man - The Videogame (World / US, Rev A / Japan)
+      SegaSonic The Hedgehog (Japan, rev. C / Japan, prototype)
+      Alien3 - The Gun (World / US, Rev A / Japan)
+    To change game, load another Game file from the core menu (the core reloads fully) or quit and launch again.
+
+    Players: with the Analogue Dock, controllers 1-4 = players 1-4; handheld = player 1 only. Every set starts with its own factory
+    cabinet and coin settings, as the arcade board shipped. For more players (Golden Axe and Spider-Man up to 4, SegaSonic 3) or
+    one coin slot per player, change them in the game's own operator menu: core menu > Operator buttons, then R = TEST and
+    L = SERVICE on controller 1. The settings are saved per set. The SegaSonic prototype has no such
+    settings and plays with three players as shipped. Details per game: the README.txt in Assets/segas32/common.
+    Controls: Select = insert coin, Start = start / join, D-pad = move, A = attack, B = jump, X or Y = magic (Golden Axe).
+    SegaSonic: the D-pad rolls the trackball, A is the button.
+    Alien3: the D-pad (or a docked analog stick) aims the gun sight, A or Start = trigger (hold to keep firing), B = second
+    button; a USB mouse on the Dock aims for player 1 (left = trigger, right = second button; core menu > Mouse speed).
+    With a mouse and a controller on the Dock: core menu > Controller 1 + mouse = Shares P1 (default: both control player 1)
+    or Plays P2 (controller 1 is player 2).
+    Pause: the game pauses while the Pocket menu is open (silent while paused). A button held while the menu is open is ignored
+    after it closes until you release it.
+    Saves: one per Game file, written on exit: the game's settings and its high-score table (Spider-Man, SegaSonic rev. C, Alien3).
+    High scores are kept through a visit to the operator menu (after leaving it, let the game run a few seconds before opening
+    the Pocket menu or quitting); the game's own clear still clears them.
+
+    Updating from v0.2.0: install over it. The eight Game files are replaced by new ones with the same names (they now select
+    their build of the core); your ROM files and saves (each game's settings and high scores) are kept and nothing needs to be rebuilt. The new core menu items start at their defaults. For Alien3, add its ROM files (plugin or build_roms.py).
+    Updating from v0.1.0: delete the old Game files ga2u.json and spidman.json (or those games are listed twice) and rename your
+    saves: see the README.txt in Assets/segas32/common.
+
+    ROM files (not included): make them from your own MAME sets with the System 32 ROM plugin (pupdate / Pocket Sync) or the ROM
+    tool build_roms.py from https://github.com/mmnbass/openfpga-System32; both check every ROM part and the finished images; the files
+    go in Assets/segas32/common/ (see the README.txt there).
+    Source code (GPL-3.0) and credits: https://github.com/mmnbass/openfpga-System32. Contains no ROM or BIOS images.
+  requires_license: false
+- date: 2026-12-14 22:01:51.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-System32/releases/download/v0.3.1/mmnbass.System32_0.3.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas32
+      shortname: System32
+      description: 'Sega System 32 for the Analogue Pocket. One core for Golden Axe:
+        The Revenge of Death Adder, Spider-Man: The Videogame, SegaSonic The Hedgehog
+        and Alien3: The Gun, in their World, US and Japanese versions, chosen by a
+        Game file at launch. Saved high scores for Spider-Man, SegaSonic and Alien3,
+        Dock USB mouse aiming for Alien3, Dock analog sticks and USB mouse or trackball
+        control for SegaSonic, multiplayer with the Analogue Dock, pauses while the
+        Pocket menu is open. Needs your own ROM files (not included).'
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-System32
+      version: 0.3.1
+      date_release: '2026-12-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Tile ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sprite ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: EEPROM default
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Configuration
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sound ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+    - OpenAI Codex
+  info: |
+    Sega System 32 for Analogue Pocket, v0.3.1.
+    One core for all four games. At launch the core asks for a Game file, one per game and region, named by the full title:
+      Golden Axe - The Revenge of Death Adder (World, Rev B / US, Rev A / Japan)
+      Spider-Man - The Videogame (World / US, Rev A / Japan)
+      SegaSonic The Hedgehog (Japan, rev. C / Japan, prototype)
+      Alien3 - The Gun (World / US, Rev A / Japan)
+    To change game, load another Game file from the core menu (the core reloads fully) or quit and launch again.
+
+    Players: with the Analogue Dock, controllers 1-4 = players 1-4; handheld = player 1 only. Every set starts with its own factory
+    cabinet and coin settings, as the arcade board shipped. For more players (Golden Axe and Spider-Man up to 4, SegaSonic 3) or
+    one coin slot per player, change them in the game's own operator menu: core menu > Operator buttons, then R = TEST and
+    L = SERVICE on controller 1. The settings are saved per set. The SegaSonic prototype has no such
+    settings and plays with three players as shipped. Details per game: the README.txt in Assets/segas32/common.
+    Controls: Select = insert coin, Start = start / join, D-pad = move, A = attack, B = jump, X or Y = magic (Golden Axe).
+    SegaSonic: the D-pad rolls the trackball, A is the button. On the Dock, an analog stick also rolls it, each controller for its
+    own player: a small push rolls slowly, a full push fast, and the D-pad wins while pressed. A USB mouse or trackball on the
+    Dock rolls it for player 1, so a game can be played with the mouse alone (left = the button, right = start / join,
+    middle = insert coin; core menu > Mouse speed, one setting shared with Alien3: Normal is one to one).
+    Alien3: the D-pad (or a docked analog stick) aims the gun sight, A or Start = trigger (hold to keep firing), B = second
+    button; a USB mouse on the Dock aims for player 1 (left = trigger, right = second button, middle = insert coin; core menu > Mouse speed).
+    With a mouse and a controller on the Dock: core menu > Controller 1 + mouse = Shares P1 (default: both control player 1)
+    or Plays P2 (controller 1 is player 2).
+    Dock set-up: connect the controllers and the mouse you want before launching the core; the Dock decides which controller is
+    which player. After changing them, return to the Pocket menu and launch the core again.
+    Pause: the game pauses while the Pocket menu is open (silent while paused). A button held while the menu is open is ignored
+    after it closes until you release it.
+    Saves: one per Game file, written on exit: the game's settings and its high-score table (Spider-Man, SegaSonic rev. C, Alien3).
+    High scores are kept through a visit to the operator menu (after leaving it, let the game run a few seconds before opening
+    the Pocket menu or quitting); the game's own clear still clears them.
+
+    Updating from v0.3.0: install over it. Your ROM files, Game files, saves and core menu settings are kept.
+    Updating from v0.2.0: install over it. The eight Game files are replaced by new ones with the same names (they now select
+    their build of the core); your ROM files and saves (each game's settings and high scores) are kept and nothing needs to be rebuilt. The new core menu items start at their defaults. For Alien3, add its ROM files (plugin or build_roms.py).
+    Updating from v0.1.0: delete the old Game files ga2u.json and spidman.json (or those games are listed twice) and rename your
+    saves: see the README.txt in Assets/segas32/common.
+
+    ROM files (not included): make them from your own MAME sets with the System 32 ROM plugin (pupdate / Pocket Sync) or the ROM
+    tool build_roms.py from https://github.com/mmnbass/openfpga-System32; both check every ROM part and the finished images; the files
+    go in Assets/segas32/common/ (see the README.txt there).
+    Source code (GPL-3.0) and credits: https://github.com/mmnbass/openfpga-System32. Contains no ROM or BIOS images.
+  requires_license: false
+- date: 2026-12-18 04:17:27.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-System32/releases/download/v0.4.0/mmnbass.System32_0.4.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas32
+      shortname: System32
+      description: 'Sega System 32 for the Analogue Pocket. One core for Golden Axe:
+        The Revenge of Death Adder, Spider-Man: The Videogame, SegaSonic The Hedgehog,
+        Alien3: The Gun, Super Visual Football, Super Visual Soccer and The J.League
+        1994, Dark Edge, Burning Rival and Dragon Ball Z: V.R. V.S., in their regional
+        versions, chosen by a Game file at launch. Saved settings and high scores,
+        multiplayer with the Analogue Dock, Dock USB mouse aiming for Alien3, analog
+        sticks and mouse or trackball for SegaSonic, pauses while the Pocket menu
+        is open. Needs your own ROM files (not included).'
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-System32
+      version: 0.4.0
+      date_release: '2026-12-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Tile ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sprite ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: EEPROM default
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Configuration
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sound ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+    - OpenAI Codex
+  info: |
+    Sega System 32 for Analogue Pocket, v0.4.0.
+    One core for nine games. At launch the core asks for a Game file, one per game and region, named by the full title:
+      Golden Axe - The Revenge of Death Adder (World, Rev B / US, Rev A / Japan)
+      Spider-Man - The Videogame (World / US, Rev A / Japan)
+      SegaSonic The Hedgehog (Japan, rev. C / Japan, prototype)
+      Alien3 - The Gun (World / US, Rev A / Japan)
+      Super Visual Football - European Sega Cup (Rev A / original), Super Visual Soccer - Sega Cup (US, Rev A)
+      The J.League 1994 (Japan, Rev A / Japan)
+      Dark Edge (World / Japan)
+      Burning Rival (World / Japan)
+      Dragon Ball Z - V.R. V.S. (Japan, Rev A)
+    To change game, load another Game file from the core menu (the core reloads fully) or quit and launch again.
+
+    Players: with the Analogue Dock, controllers 1-4 = players 1-4; handheld = player 1 only. Every set starts with its own factory
+    cabinet and coin settings, as the arcade board shipped. For more players (Golden Axe and Spider-Man up to 4, SegaSonic 3) or
+    one coin slot per player, change them in the game's own operator menu: core menu > Operator buttons, then R = TEST and
+    L = SERVICE on controller 1. The settings are saved per set. The SegaSonic prototype has no such
+    settings and plays with three players as shipped. Details per game: the README.txt in Assets/segas32/common.
+    Controls: Select = insert coin, Start = start / join, D-pad = move, A = attack, B = jump, X or Y = magic (Golden Axe).
+    SegaSonic: the D-pad rolls the trackball, A is the button. On the Dock, an analog stick also rolls it, each controller for its
+    own player: a small push rolls slowly, a full push fast, and the D-pad wins while pressed. A USB mouse or trackball on the
+    Dock rolls it for player 1, so a game can be played with the mouse alone (left = the button, right = start / join,
+    middle = insert coin; core menu > Mouse speed, one setting shared with Alien3: Normal is one to one).
+    Alien3: the D-pad (or a docked analog stick) aims the gun sight, A or Start = trigger (hold to keep firing), B = second
+    button; a USB mouse on the Dock aims for player 1 (left = trigger, right = second button, middle = insert coin; core menu > Mouse speed).
+    With a mouse and a controller on the Dock: core menu > Controller 1 + mouse = Shares P1 (default: both control player 1)
+    or Plays P2 (controller 1 is player 2).
+    New in v0.4.0: the soccer games, Dark Edge, Burning Rival and Dragon Ball Z (two players; buttons 1-6 = A, B, X, Y, L, R in
+    the game's order). Operator buttons OFF (default): L and R are game buttons; ON: controller 1's L = SERVICE, R = TEST. The core
+    menu items Operator: SERVICE / Operator: TEST work in these five games only.
+    Dock set-up: connect the controllers and the mouse you want before launching the core; the Dock decides which controller is
+    which player. After changing them, return to the Pocket menu and launch the core again.
+    Pause: the game pauses while the Pocket menu is open (silent while paused). A button held while the menu is open is ignored
+    after it closes until you release it.
+    Saves: one per Game file, written on exit: the game's settings and its high-score table (Spider-Man, SegaSonic rev. C, Alien3;
+    Dark Edge and Burning Rival too, verified in simulation, not yet observed on hardware).
+    High scores are kept through a visit to the operator menu (after leaving it, let the game run a few seconds before opening
+    the Pocket menu or quitting); the game's own clear still clears them.
+
+    Updating from v0.3.1 or v0.3.0: install over it. Your ROM files, Game files, saves and core menu settings are kept. For the new
+    games, add their ROM files (plugin or build_roms.py).
+    Updating from v0.2.0: install over it. The eight Game files are replaced by new ones with the same names (they now select
+    their build of the core); your ROM files and saves (each game's settings and high scores) are kept and nothing needs to be rebuilt. The new core menu items start at their defaults. For Alien3, add its ROM files (plugin or build_roms.py).
+    Updating from v0.1.0: delete the old Game files ga2u.json and spidman.json (or those games are listed twice) and rename your
+    saves: see the README.txt in Assets/segas32/common.
+
+    ROM files (not included): make them from your own MAME sets with the System 32 ROM plugin (pupdate / Pocket Sync) or the ROM
+    tool build_roms.py from https://github.com/mmnbass/openfpga-System32; both check every ROM part and the finished images; the files
+    go in Assets/segas32/common/ (see the README.txt there).
+    Source code (GPL-3.0) and credits: https://github.com/mmnbass/openfpga-System32. Contains no ROM or BIOS images.
+  requires_license: false
+- date: 2026-12-19 19:01:53.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-System32/releases/download/v0.4.1/mmnbass.System32_0.4.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas32
+      shortname: System32
+      description: 'Sega System 32 arcade core: nine games. Needs your own ROMs.'
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-System32
+      version: 0.4.1
+      date_release: '2026-12-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Tile ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sprite ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: EEPROM default
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Configuration
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sound ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+    - OpenAI Codex
+  info: |
+    Sega System 32 for Analogue Pocket, v0.4.1.
+    One core for nine games. At launch the core asks for a Game file, one per game and region, named by the full title:
+      Golden Axe - The Revenge of Death Adder (World, Rev B / US, Rev A / Japan)
+      Spider-Man - The Videogame (World / US, Rev A / Japan)
+      SegaSonic The Hedgehog (Japan, rev. C / Japan, prototype)
+      SegaSonic the Hedgehog (English Restoration / English Restoration, SatAM Robotnik): restored from rev. C,
+        original Japanese voice audio retained; based on Ryou's research, SUDDEN DESU:
+        https://sudden-desu.net/entry/segasonic-the-hedgehog-stage-select-and-debug-tools/
+      Alien3 - The Gun (World / US, Rev A / Japan)
+      Super Visual Football - European Sega Cup (Rev A / original), Super Visual Soccer - Sega Cup (US, Rev A)
+      The J.League 1994 (Japan, Rev A / Japan)
+      Dark Edge (World / Japan)
+      Burning Rival (World / Japan)
+      Dragon Ball Z - V.R. V.S. (Japan, Rev A)
+    To change game, load another Game file from the core menu (the core reloads fully) or quit and launch again.
+
+    Players: with the Analogue Dock, controllers 1-4 = players 1-4; handheld = player 1 only. Every set starts with its own factory
+    cabinet and coin settings, as the arcade board shipped. For more players (Golden Axe and Spider-Man up to 4, SegaSonic 3) or
+    one coin slot per player, change them in the game's own operator menu: core menu > Operator buttons, then R = TEST and
+    L = SERVICE on controller 1. The settings are saved per set. The SegaSonic prototype has no such
+    settings and plays with three players as shipped. Details per game: the README.txt in Assets/segas32/common.
+    Controls: Select = insert coin, Start = start / join, D-pad = move, A = attack, B = jump, X or Y = magic (Golden Axe).
+    SegaSonic: the D-pad rolls the trackball, A is the button. On the Dock, an analog stick also rolls it, each controller for its
+    own player: a small push rolls slowly, a full push fast, and the D-pad wins while pressed. A USB mouse or trackball on the
+    Dock rolls it for player 1, so a game can be played with the mouse alone (left = the button, right = start / join,
+    middle = insert coin; core menu > Mouse speed, one setting shared with Alien3: Normal is one to one).
+    Alien3: the D-pad (or a docked analog stick) aims the gun sight, A or Start = trigger (hold to keep firing), B = second
+    button; a USB mouse on the Dock aims for player 1 (left = trigger, right = second button, middle = insert coin; core menu > Mouse speed).
+    With a mouse and a controller on the Dock: core menu > Controller 1 + mouse = Shares P1 (default: both control player 1)
+    or Plays P2 (controller 1 is player 2).
+    New in v0.4.0: the soccer games, Dark Edge, Burning Rival and Dragon Ball Z (two players; buttons 1-6 = A, B, X, Y, L, R in
+    the game's order). Operator buttons OFF (default): L and R are game buttons; ON: controller 1's L = SERVICE, R = TEST. The core
+    menu items Operator: SERVICE / Operator: TEST work in these five games only.
+    Dock set-up: connect the controllers and the mouse you want before launching the core; the Dock decides which controller is
+    which player. After changing them, return to the Pocket menu and launch the core again.
+    Pause: the game pauses while the Pocket menu is open (silent while paused). A button held while the menu is open is ignored
+    after it closes until you release it.
+    Saves: one per Game file, written on exit: the game's settings and its high-score table (Spider-Man, SegaSonic rev. C, Alien3;
+    Dark Edge and Burning Rival too, verified in simulation, not yet observed on hardware).
+    High scores are kept through a visit to the operator menu (after leaving it, let the game run a few seconds before opening
+    the Pocket menu or quitting); the game's own clear still clears them.
+
+    Updating from v0.3.1 or v0.3.0: install over it. Your ROM files, Game files, saves and core menu settings are kept. For the new
+    games, add their ROM files (plugin or build_roms.py).
+    Updating from v0.2.0: install over it. The eight Game files are replaced by new ones with the same names (they now select
+    their build of the core); your ROM files and saves (each game's settings and high scores) are kept and nothing needs to be rebuilt. The new core menu items start at their defaults. For Alien3, add its ROM files (plugin or build_roms.py).
+    Updating from v0.1.0: delete the old Game files ga2u.json and spidman.json (or those games are listed twice) and rename your
+    saves: see the README.txt in Assets/segas32/common.
+
+    ROM files (not included): make them from your own MAME sets with the System 32 ROM plugin (pupdate / Pocket Sync) or the ROM
+    tool build_roms.py from https://github.com/mmnbass/openfpga-System32; both check every ROM part and the finished images; the files
+    go in Assets/segas32/common/ (see the README.txt there).
+    Source code (GPL-3.0) and credits: https://github.com/mmnbass/openfpga-System32. Contains no ROM or BIOS images.
+  requires_license: false
+- date: 2026-12-26 03:59:06.000000000 Z
+  download_url: https://github.com/mmnbass/openfpga-System32/releases/download/v0.5.0/mmnbass.System32_0.5.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas32
+      shortname: System32
+      description: 'Sega System 32 / Multi 32 core: 16 games. Needs your own ROMs.'
+      author: mmnbass
+      url: https://github.com/mmnbass/openfpga-System32
+      version: 0.5.0
+      date_release: '2026-12-25'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Tile ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sprite ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: EEPROM default
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Configuration
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Sound ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+    - OpenAI Codex
+  info: |
+    Sega System 32 for Analogue Pocket, v0.5.0.
+    One core for sixteen game families (39 ROM sets, 41 Game files).
+    17 arcade titles: Super Visual Football and Super Visual Soccer are one family.
+    At launch the core asks for a Game file, one per game and region, named by the full title:
+      Golden Axe - The Revenge of Death Adder (World, Rev B / US, Rev A / Japan)
+      Spider-Man - The Videogame (World / US, Rev A / Japan)
+      SegaSonic the Hedgehog (Japan, rev. C / Japan, prototype)
+      SegaSonic the Hedgehog (English Restoration / English Restoration, SatAM Robotnik): restored from rev. C,
+        original Japanese voice audio retained; based on Ryou's research, SUDDEN DESU:
+        https://sudden-desu.net/entry/segasonic-the-hedgehog-stage-select-and-debug-tools/
+      Alien3 - The Gun (World / US, Rev A / Japan)
+      Super Visual Football - European Sega Cup (Rev A / original), Super Visual Soccer - Sega Cup (US, Rev A)
+      The J.League 1994 (Japan, Rev A / Japan)
+      Dark Edge (World / Japan)
+      Burning Rival (World / Japan)
+      Dragon Ball Z - V.R. V.S. (Japan, Rev A)
+      New in v0.5.0: Holosseum (US, Rev A); Jurassic Park (World, Rev A / Japan, Rev A, Deluxe / Japan, Deluxe /
+        Japan, Rev A, Conversion); Rad Mobile (World / US); Rad Rally (World / US / Japan); Slip Stream (Brazil 950515 /
+        Hispanic 950515); Arabian Fight (World / US / Japan); OutRunners (World / US / Japan)
+      The regional versions new in v0.5.0 were validated in simulation against their parent game (multiplayer and coin settings
+      where applicable) and launched and played on hardware.
+    To change game, load another Game file from the core menu (the core reloads fully) or quit and launch again.
+
+    Players: with the Analogue Dock, controllers 1-4 = players 1-4; handheld = player 1 only. Every set starts with its own factory
+    cabinet and coin settings, as the arcade board shipped. For more players (Golden Axe and Spider-Man up to 4, SegaSonic 3) or
+    one coin slot per player, change them in the game's own operator menu: core menu > Operator buttons, then R = TEST and
+    L = SERVICE on controller 1. The settings are saved per set. The SegaSonic prototype has no such
+    settings and plays with three players as shipped. Details per game: the README.txt in Assets/segas32/common.
+    Controls: Select = insert coin, Start = start / join, D-pad = move, A = attack, B = jump, X or Y = magic (Golden Axe).
+    SegaSonic: the D-pad rolls the trackball, A is the button. On the Dock, an analog stick also rolls it, each controller for its
+    own player: a small push rolls slowly, a full push fast, and the D-pad wins while pressed. A USB mouse or trackball on the
+    Dock rolls it for player 1, so a game can be played with the mouse alone (left = the button, right = start / join,
+    middle = insert coin; core menu > Mouse speed, one setting shared with Alien3 and Jurassic Park: Normal is one to one).
+    Alien3: the D-pad (or a docked analog stick) aims the gun sight, A or Start = trigger (hold to keep firing), B = second
+    button; a USB mouse on the Dock aims for player 1 (left = trigger, right = second button, middle = insert coin; core menu > Mouse speed).
+    With a mouse and a controller on the Dock: core menu > Controller 1 + mouse = Shares P1 (default: both control player 1)
+    or Plays P2 (controller 1 is player 2).
+    New in v0.4.0: the soccer games, Dark Edge, Burning Rival and Dragon Ball Z (two players; buttons 1-6 = A, B, X, Y, L, R in
+    the game's order). Operator buttons OFF (default): L and R are game buttons; ON: controller 1's L = SERVICE, R = TEST. The core
+    menu items Operator: SERVICE / Operator: TEST work in these five games and in the v0.5.0 games.
+    New in v0.5.0:
+      Holosseum: two players, buttons in the game's order, as the v0.4.0 games.
+      Jurassic Park: two players. The D-pad (or a docked analog stick) aims, A = trigger. A USB mouse on the Dock plays player 1
+        alone: move = aim, left = fire, right = Start, middle = insert coin (core menu > Controller 1 + mouse, as for Alien3).
+      Rad Mobile, Rad Rally, Slip Stream (one player, single seat; Rad Rally's linked-cabinet play is not yet available):
+      left stick or D-pad = wheel, A = gas, B = brake,
+        X = light (Rad Mobile) / gear (Rad Rally, Slip Stream), Y = wiper (Rad Mobile).
+      Arabian Fight: up to four players (controllers 1-4), D-pad, A / B. Four players: verified in simulation; two players
+        tested on hardware.
+      Arabian Fight (US): at its factory settings a game needs two credits to start, as on the original US board.
+      OutRunners: two players, each with a screen of their own: controller 1 = player 1, controller 2 = player 2.
+        A = gas, D-pad down = brake, left stick or D-pad = wheel, B / X = shift up / down, Y = music, L / R = the << / >> buttons.
+        Core menu > OutRunners Screen Mode: P1 full (default), P2 full, Side by side 8:3 or Side by side 4:3 (both screens).
+      Pedals (driving games): core menu > Pedals off = Buttons (default; OutRunners brakes with D-pad down), on = Analog
+        (right trigger = gas, left trigger = brake, proportional; the buttons keep working);
+        core menu > Pedal range: Full at 75% travel (default), Full at 100% travel, Full at 50% travel or Full at 25% travel.
+        Pedal range sets how far you press a trigger for full throttle or brake; lower values suit controllers whose triggers
+        report a short range.
+    Dock set-up: connect the controllers and the mouse you want before launching the core; the Dock decides which controller is
+    which player. After changing them, return to the Pocket menu and launch the core again.
+    Pause: the game pauses while the Pocket menu is open (silent while paused). A button held while the menu is open is ignored
+    after it closes until you release it.
+    Saves: one per Game file, written on exit: the game's settings and its high-score table (Spider-Man, SegaSonic rev. C, Alien3;
+    Dark Edge, Burning Rival, Rad Mobile, Rad Rally, Slip Stream, Arabian Fight and OutRunners too, verified in simulation).
+    High scores are kept through a visit to the operator menu (after leaving it, let the game run a few seconds before opening
+    the Pocket menu or quitting); the game's own clear still clears them.
+
+    Updating from v0.4.1, v0.4.0, v0.3.1 or v0.3.0: install over it. Your ROM files, Game files, saves and core menu settings are
+    kept. For the new games, add their ROM files (plugin 0.5.0 or build_roms.py).
+    Updating from v0.2.0: install over it. The eight Game files are replaced by new ones with the same names (they now select
+    their build of the core); your ROM files and saves (each game's settings and high scores) are kept and nothing needs to be rebuilt. The new core menu items start at their defaults. For Alien3, add its ROM files (plugin or build_roms.py).
+    Updating from v0.1.0: delete the old Game files ga2u.json and spidman.json (or those games are listed twice) and rename your
+    saves: see the README.txt in Assets/segas32/common.
+
+    ROM files (not included): make them from your own MAME sets with the System 32 ROM plugin (pupdate / Pocket Sync) or the ROM
+    tool build_roms.py from https://github.com/mmnbass/openfpga-System32; both check every ROM part and the finished images; the files
+    go in Assets/segas32/common/ (see the README.txt there).
+    Source code (GPL-3.0) and credits: https://github.com/mmnbass/openfpga-System32. Contains no ROM or BIOS images.
+  requires_license: false

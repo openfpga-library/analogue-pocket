@@ -1,0 +1,157 @@
+---
+- date: 2026-07-04 23:35:53.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/d1226e82ee992594f0eb6b08e87f6b3bd31161e4/Releases/coc.gijoe.zip
+  core:
+    metadata:
+      platform_ids:
+      - gijoe
+      shortname: gijoe
+      description: Konami Xexex Platform
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2026-07-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-04 23:35:53.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/b0359c15084a47d15775905fbfc9b2a41dd558d0/Releases/coc.gijoe.zip
+  core:
+    metadata:
+      platform_ids:
+      - gijoe
+      shortname: gijoe
+      description: Konami Xexex Platform
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2026-07-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-09-06 18:55:41.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/c1340a06c054275156e418c5a0cb82399804db40/Releases/coc.gijoe.zip
+  core:
+    metadata:
+      platform_ids:
+      - gijoe
+      shortname: gijoe
+      description: Konami Xexex Platform
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.1
+      date_release: '2026-07-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

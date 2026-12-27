@@ -1,0 +1,216 @@
+---
+- date: 2024-02-21 03:01:14.000000000 Z
+  download_url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex/releases/download/v0.9.0/openFGPA-Vectrex.zip
+  core:
+    metadata:
+      platform_ids:
+      - vectrex
+      shortname: Vectrex
+      description: GCE Vectrex
+      author: obsidian
+      url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex
+      version: 0.9.0
+      date_release: '2024-02-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vec
+    - name: Overlay
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ovr
+  updaters:
+  info: "GCE Vectrex released in 1982.\r\nPort of the original core by Dar."
+  requires_license: false
+- date: 2024-02-28 02:42:32.000000000 Z
+  download_url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex/releases/download/v0.9.1/openFPGA-Vectrex.zip
+  core:
+    metadata:
+      platform_ids:
+      - vectrex
+      shortname: Vectrex
+      description: GCE Vectrex
+      author: obsidian
+      url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex
+      version: 0.9.1
+      date_release: '2024-02-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Data
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vec
+      - bin
+    - name: Overlay
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ovr
+  updaters:
+  info: "GCE Vectrex released in 1982.\r\nPort of the original core by Dar."
+  requires_license: false
+- date: 2024-04-30 02:11:59.000000000 Z
+  download_url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex/releases/download/v0.9.3/openFPGA-Vectrex.zip
+  core:
+    metadata:
+      platform_ids:
+      - vectrex
+      shortname: Vectrex
+      description: GCE Vectrex
+      author: obsidian
+      url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex
+      version: 0.9.3
+      date_release: '2024-04-28'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Data
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: vectrex.bin
+      extensions:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vec
+      - bin
+    - name: Overlay
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ovr
+  updaters:
+  info: "GCE Vectrex released in 1982.\r\nPort of the original core by Dar."
+  requires_license: false
+- date: 2024-04-30 02:41:39.000000000 Z
+  download_url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex/releases/download/v0.9.4/openFPGA-Vectrex.zip
+  core:
+    metadata:
+      platform_ids:
+      - vectrex
+      shortname: Vectrex
+      description: GCE Vectrex
+      author: obsidian
+      url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex
+      version: 0.9.4
+      date_release: '2024-04-28'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Data
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: vectrex.bin
+      extensions:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vec
+      - bin
+    - name: Overlay
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ovr
+  updaters:
+  info: "GCE Vectrex released in 1982.\r\nPort of the original core by Dar."
+  requires_license: false

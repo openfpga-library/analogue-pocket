@@ -1,0 +1,264 @@
+---
+- date: 2025-10-07 20:23:43.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/a5864a50cce52c56bf3399e528ddcd9c247b046d/Releases/pram0d.tmnt2.zip
+  core:
+    metadata:
+      platform_ids:
+      - tmnt2
+      - coinopkey
+      shortname: tmnt2
+      description: 'TMNT: Turtles In Time'
+      author: pram0d
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2025-10-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-10-07 20:23:43.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/f178d7bcf6f7cc836b4060889a10828423042b44/Releases/pram0d.tmnt2.zip
+  core:
+    metadata:
+      platform_ids:
+      - tmnt2
+      - coinopkey
+      shortname: tmnt2
+      description: 'TMNT: Turtles In Time'
+      author: pram0d
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2025-10-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-10-07 23:46:44.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/e42d9f43270c616719924c619cca26c0e491bf68/Releases/pram0d.tmnt2.zip
+  core:
+    metadata:
+      platform_ids:
+      - tmnt2
+      - coinopkey
+      shortname: tmnt2
+      description: 'TMNT: Turtles In Time'
+      author: pram0d
+      url: https://coinopcollection.org
+      version: 1.0.1
+      date_release: '2025-10-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-10-08 01:30:04.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/9eb52a071b5a539f77b8597498b03157bb1e87e6/Releases/pram0d.tmnt2.zip
+  core:
+    metadata:
+      platform_ids:
+      - tmnt2
+      shortname: tmnt2
+      description: 'TMNT: Turtles In Time'
+      author: pram0d
+      url: https://coinopcollection.org
+      version: 1.0.2
+      date_release: '2025-10-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-10-13 20:43:17.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/479bef7a80073eb40dcbbdaa493213a0c1d35bda/Releases/pram0d.tmnt2.zip
+  core:
+    metadata:
+      platform_ids:
+      - tmnt2
+      shortname: tmnt2
+      description: 'TMNT: Turtles In Time'
+      author: pram0d
+      url: https://coinopcollection.org
+      version: 1.0.3
+      date_release: '2025-10-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

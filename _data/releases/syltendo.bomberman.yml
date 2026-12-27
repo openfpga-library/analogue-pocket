@@ -1,0 +1,127 @@
+---
+- date: 2026-12-23 08:33:19.000000000 Z
+  download_url: https://github.com/syltendo/openfpga-bomberman/releases/download/v0.1.0/bomberman-pocket-v0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - bomberman
+      shortname: bomberman
+      description: Bomber Man World / Bomber Man for the Analogue Pocket — Irem M90
+        arcade hardware (1991-1992), a Pocket port of Martin Donlon's MiSTer core,
+        built on Jotego's jtframe framework. Beta.
+      author: syltendo
+      url: https://github.com/syltendo/openfpga-bomberman
+      version: 0.1.0
+      date_release: '2026-12-23'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-26 00:57:47.000000000 Z
+  download_url: https://github.com/syltendo/openfpga-bomberman/releases/download/v0.2.0/bomberman-pocket-v0.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - bomberman
+      shortname: bomberman
+      description: Bomber Man World / Bomber Man for the Analogue Pocket — Irem M90
+        arcade hardware (1991-1992), a Pocket port of Martin Donlon's MiSTer core,
+        built on Jotego's jtframe framework. Beta.
+      author: syltendo
+      url: https://github.com/syltendo/openfpga-bomberman
+      version: 0.2.0
+      date_release: '2026-12-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false

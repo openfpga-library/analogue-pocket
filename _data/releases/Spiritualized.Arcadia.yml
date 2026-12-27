@@ -1,0 +1,38 @@
+---
+- date: 2022-11-08 08:09:02.000000000 Z
+  download_url: https://github.com/spiritualized1997/openFPGA-Arcadia/releases/download/1.0.2/Spiritualized_Arcadia_1.0.2_2022_11_08.zip
+  core:
+    metadata:
+      platform_ids:
+      - arcadia
+      shortname: Arcadia
+      description: Arcadia 2001 core
+      author: Spiritualized
+      url: ''
+      version: 1.0.2
+      date_release: '2022-10-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: "Spiritualized Arcadia 2001\r\n\r\nKey chords:\r\n\r\nLtrig + up = 0\r\nLtrig
+    + right = 1\r\nLtrig + down = 2\r\nLtrig + left = 3\r\nRtrig + up = 4\r\nRtrig
+    + right = 5\r\nRtrig + down = 6\r\nRtrig + left = 7\r\nLtrig + Rtrig + up = 8\r\nLtrig
+    + Rtrig + right = 9\r\n\r\nY = *\r\nX = #\r\n\r\n\r\nEnjoy!"
+  requires_license: false

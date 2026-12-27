@@ -1,0 +1,44 @@
+---
+- date: 2025-04-13 09:51:25.000000000 Z
+  download_url: https://github.com/opengateware/arcade-irem_m72/releases/download/0.1.0/boogermann.irem_m72_0.1.0_20250413-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - irem_m72
+      shortname: irem_m72
+      description: Irem M72 Compatible Gateware IP Core
+      author: boogermann
+      url: https://github.com/opengateware/arcade-irem_m72
+      version: 0.1.0
+      date_release: '2025-04-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: Irem M-72 is an arcade system board introduced in 1987 by Irem.
+  requires_license: false

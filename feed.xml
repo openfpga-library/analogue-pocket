@@ -13,9 +13,8 @@ layout: none
     <name>{{ site.author.name | xml_escape }}</name>
   </author>
   {%- assign core_releases = "" | split: "" -%}
-  {%- for core_hash in site.data.cores -%}
-    {%- assign core = core_hash[1] -%}
-    {%- assign core_releases = core_releases | concat: core.releases -%}
+  {%- for releases_hash in site.data.releases -%}
+    {%- assign core_releases = core_releases | concat: releases_hash[1] -%}
   {%- endfor -%}
   {%- assign releases_by_date = core_releases | group_by_exp: "release", "release.date | date: '%Y-%m-%dT%H:%M:%S%z'" | sort_natural: "name" | reverse -%}
   {%- assign release_count = 0 -%}

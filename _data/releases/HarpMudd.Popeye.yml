@@ -1,0 +1,45 @@
+---
+- date: 2026-07-10 11:10:12.000000000 Z
+  download_url: https://github.com/harpmudd/HarpMudd.popeye/releases/download/v1.1.1/HarpMudd.Popeye_v1.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - popeye
+      shortname: Popeye
+      description: Popeye (rev D / rev F / unprotected / bootleg) and Sky Skipper
+        - Nintendo Popeye arcade hardware (Z80, AY-3-8910).
+      author: HarpMudd
+      url: ''
+      version: 1.1.1
+      date_release: '2026-07-10'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game Definition
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

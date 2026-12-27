@@ -1,0 +1,148 @@
+---
+- date: 2025-12-27 00:46:38.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/a535de941a875a54ace8af1e3ead8167bc9be42c/Releases/coc.snowbros.zip
+  core:
+    metadata:
+      platform_ids:
+      - snowbros
+      shortname: snowbros
+      description: Toaplan Snow Bros. Hardware
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2025-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-01-10 15:45:28.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/0f492011dd8093bee34dbd54904686a4327d00e3/Releases/coc.snowbros.zip
+  core:
+    metadata:
+      platform_ids:
+      - snowbros
+      shortname: snowbros
+      description: Toaplan Snow Bros. Hardware
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.1
+      date_release: '2025-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-05-28 00:08:09.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/a74d563275f75bdb5869699a856e67b3dafb386c/Releases/coc.snowbros.zip
+  core:
+    metadata:
+      platform_ids:
+      - snowbros
+      shortname: snowbros
+      description: Snow Bros. - Nick & Tom FPGA Core
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.2
+      date_release: '2026-05-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

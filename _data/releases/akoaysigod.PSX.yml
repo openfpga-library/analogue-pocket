@@ -1,0 +1,1767 @@
+---
+- date: 2026-10-15 23:08:01.000000000 Z
+  download_url: https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.1.4/pocket_psx_core_0.1.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - psx
+      shortname: PSX
+      description: 'PlayStation (PSX_MiSTer core, trimmed for the Pocket). Test build:
+        CD games from instance JSONs, memory card 1 saved per game.'
+      author: akoaysigod
+      url: https://github.com/akoaysigod/pocket_psx_core
+      version: 0.1.4
+      date_release: '2026-10-15'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: scph1001.bin
+      extensions:
+      - bin
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Track 1 (audio CD)
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 1
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 2
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 3
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 4
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 5
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 6
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 7
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 8
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 9
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 10
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 11
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 12
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 13
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 14
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 15
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 16
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 17
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 18
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 19
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 20
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 21
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 22
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 23
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 24
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: |
+    PlayStation for the Analogue Pocket, based on the PSX_MiSTer core (GPL-2), trimmed to fit the Pocket's FPGA:
+    no save states, one memory card slot.
+    BIOS: put your own scph1001.bin in Assets/psx/common.
+    Games: one .bin file per track (Redump style cue). Make an instance JSON with tools/cue2instance.py and put it,
+    with the folder holding the .bin files, in Assets/psx/akoaysigod.PSX. Memory card 1 is saved per game.
+    L2 / R2 on the handheld: button combos, chosen in Core Settings ("R2 button", "L2 button").
+    Test build.
+  requires_license: false
+- date: 2026-11-01 18:08:00.000000000 Z
+  download_url: https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3/akoaysigod.PSX_0.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - psx
+      shortname: PSX
+      description: 'PlayStation (PSX_MiSTer core, trimmed for the Pocket). Test build:
+        CD games from instance JSONs, memory card 1 saved per game, save states (Memories,
+        sleep).'
+      author: akoaysigod
+      url: https://github.com/akoaysigod/pocket_psx_core
+      version: '0.3'
+      date_release: '2026-11-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: scph1001.bin
+      extensions:
+      - bin
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save-state helper
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ss_routine.bin
+      extensions:
+      - bin
+    - name: Track 1 (audio CD)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 8
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 9
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 10
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 11
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 12
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 13
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 14
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 15
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 16
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 17
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 18
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 19
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 20
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 21
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 22
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 23
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 24
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: |
+    PlayStation for the Analogue Pocket, based on the PSX_MiSTer core (GPL-2), trimmed to fit the Pocket's FPGA:
+    one memory card slot. Save states (Memories) and sleep / wake.
+    BIOS: put your own scph1001.bin in Assets/psx/common.
+    Games: one .bin file per track (Redump style cue), each game's folder in Assets/psx/common. Pocket Sync or Pupdate
+    make the game entries (instance JSONs) in Assets/psx/akoaysigod.PSX; see Assets/psx/common/HOW_TO_ADD_GAMES.txt
+    to make them by hand. Memory card 1 is saved per game.
+    L2 / R2 on the handheld: button combos, chosen in Core Settings ("R2 button", "L2 button").
+    Test build.
+  requires_license: false
+- date: 2026-11-05 20:49:58.000000000 Z
+  download_url: https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.1/akoaysigod.PSX_0.3.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - psx
+      shortname: PSX
+      description: 'PlayStation (PSX_MiSTer core, trimmed for the Pocket). Test build:
+        CD games from instance JSONs, memory card 1 saved per game, save states (Memories,
+        sleep).'
+      author: akoaysigod
+      url: https://github.com/akoaysigod/pocket_psx_core
+      version: 0.3.1
+      date_release: '2026-11-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: scph1001.bin
+      extensions:
+      - bin
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save-state helper
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ss_routine.bin
+      extensions:
+      - bin
+    - name: Track 1 (audio CD)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 8
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 9
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 10
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 11
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 12
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 13
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 14
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 15
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 16
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 17
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 18
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 19
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 20
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 21
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 22
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 23
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 24
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: |
+    PlayStation for the Analogue Pocket, based on the PSX_MiSTer core (GPL-2), trimmed to fit the Pocket's FPGA:
+    one memory card slot. Save states (Memories) and sleep / wake.
+    BIOS: put your own scph1001.bin in Assets/psx/common.
+    Games: one .bin file per track (Redump style cue), each game's folder in Assets/psx/common. Pocket Sync or Pupdate
+    make the game entries (instance JSONs) in Assets/psx/akoaysigod.PSX; see Assets/psx/common/HOW_TO_ADD_GAMES.txt
+    to make them by hand. Memory card 1 is saved per game.
+    L2 / R2 on the handheld: button combos, chosen in Core Settings ("R2 button", "L2 button").
+    Test build.
+  requires_license: false
+- date: 2026-11-08 23:06:00.000000000 Z
+  download_url: https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.2/akoaysigod.PSX_0.3.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - psx
+      shortname: PSX
+      description: 'PlayStation (PSX_MiSTer core, trimmed for the Pocket). Test build:
+        CD games from instance JSONs, memory card 1 saved per game, save states (Memories,
+        sleep).'
+      author: akoaysigod
+      url: https://github.com/akoaysigod/pocket_psx_core
+      version: 0.3.2
+      date_release: '2026-11-08'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: scph1001.bin
+      extensions:
+      - bin
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save-state helper
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ss_routine.bin
+      extensions:
+      - bin
+    - name: Track 1 (audio CD)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 8
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 9
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 10
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 11
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 12
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 13
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 14
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 15
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 16
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 17
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 18
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 19
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 20
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 21
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 22
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 23
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 24
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: |
+    PlayStation for the Analogue Pocket, based on the PSX_MiSTer core (GPL-2), trimmed to fit the Pocket's FPGA:
+    one memory card slot. Save states (Memories) and sleep / wake.
+    BIOS: put your own scph1001.bin in Assets/psx/common.
+    Games: one .bin file per track (Redump style cue), each game's folder in Assets/psx/common. Pocket Sync or Pupdate
+    make the game entries (instance JSONs) in Assets/psx/akoaysigod.PSX; see Assets/psx/common/HOW_TO_ADD_GAMES.txt
+    to make them by hand. Memory card 1 is saved per game.
+    L2 / R2 on the handheld: button combos, chosen in Core Settings ("R2 button", "L2 button").
+    Test build.
+  requires_license: false
+- date: 2026-11-22 19:20:47.000000000 Z
+  download_url: https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.3/akoaysigod.PSX_0.3.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - psx
+      shortname: PSX
+      description: 'PlayStation (PSX_MiSTer core, trimmed for the Pocket). Test build:
+        CD games from instance JSONs, memory card 1 saved per game, save states (Memories,
+        sleep).'
+      author: akoaysigod
+      url: https://github.com/akoaysigod/pocket_psx_core
+      version: 0.3.3
+      date_release: '2026-11-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: scph1001.bin
+      extensions:
+      - bin
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save-state helper
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ss_routine.bin
+      extensions:
+      - bin
+    - name: Track 1 (audio CD)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 8
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 9
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 10
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 11
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 12
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 13
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 14
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 15
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 16
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 17
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 18
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 19
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 20
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 21
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 22
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 23
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 24
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: |
+    PlayStation for the Analogue Pocket, based on the PSX_MiSTer core (GPL-2), trimmed to fit the Pocket's FPGA:
+    one memory card slot. Save states (Memories) and sleep / wake.
+    BIOS: put your own scph1001.bin in Assets/psx/common.
+    Games: one .bin file per track (Redump style cue), each game's folder in Assets/psx/common. Pocket Sync or Pupdate
+    make the game entries (instance JSONs) in Assets/psx/akoaysigod.PSX; see Assets/psx/common/HOW_TO_ADD_GAMES.txt
+    to make them by hand. Memory card 1 is saved per game.
+    L2 / R2 on the handheld: button combos, chosen in Core Settings ("R2 button", "L2 button").
+    Test build.
+  requires_license: false
+- date: 2026-12-23 04:06:37.000000000 Z
+  download_url: https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.4/akoaysigod.PSX_0.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - psx
+      shortname: PSX
+      description: 'PlayStation (PSX_MiSTer core, trimmed for the Pocket). Test build:
+        CD games from instance JSONs, memory card 1 saved per game, save states (Memories,
+        sleep).'
+      author: akoaysigod
+      url: https://github.com/akoaysigod/pocket_psx_core
+      version: '0.4'
+      date_release: '2026-12-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: scph1001.bin
+      extensions:
+      - bin
+    - name: Memory Card
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Save-state helper
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ss_routine.bin
+      extensions:
+      - bin
+    - name: Track 1 (audio CD)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 8
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 9
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 10
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 11
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 12
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 13
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 14
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 15
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 16
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 17
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 18
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 19
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 20
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 21
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 22
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 23
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Track 24
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: |
+    PlayStation for the Analogue Pocket, based on the PSX_MiSTer core (GPL-2), trimmed to fit the Pocket's FPGA:
+    one memory card slot. Save states (Memories) and sleep / wake.
+    BIOS: put your own scph1001.bin in Assets/psx/common.
+    Games: one .bin file per track (Redump style cue), each game's folder in Assets/psx/common. Pocket Sync or Pupdate
+    make the game entries (instance JSONs) in Assets/psx/akoaysigod.PSX; see Assets/psx/common/HOW_TO_ADD_GAMES.txt
+    to make them by hand. Memory card 1 is saved per game.
+    L2 / R2 on the handheld: button combos, chosen in Core Settings ("R2 button", "L2 button").
+    Player 2: a second controller on the Dock is a digital pad in port 2 (no memory card in slot 2).
+    Test build.
+  requires_license: false

@@ -1,0 +1,82 @@
+---
+- date: 2026-03-04 22:58:28.000000000 Z
+  download_url: https://github.com/desaster/openfpga-vector06c/releases/download/v1.0.0/desaster.Vector06C_1.0.0_2026-03-05.zip
+  core:
+    metadata:
+      platform_ids:
+      - vector06c
+      shortname: Vector06C
+      description: Vector-06C for Analogue Pocket
+      author: desaster
+      url: ''
+      version: 1.0.0
+      date_release: '2026-03-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM/COM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - com
+    - name: C00/R0M
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - c00
+      - r0m
+    - name: Floppy Disk A
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - fdd
+    - name: Floppy Disk B
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - fdd
+    - name: EDD (Ramdisk)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - edd
+    - name: Boot ROM
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false

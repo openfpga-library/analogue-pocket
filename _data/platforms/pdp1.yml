@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Computer
 name: 'PDP-1: Spacewar!'
 manufacturer: Digital Equipment Corporation

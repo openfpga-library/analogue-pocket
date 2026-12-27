@@ -1,0 +1,712 @@
+---
+- date: 2026-11-21 05:13:18.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.0/LittleInstinct_Pocket_v1.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.0
+      date_release: '2026-11-21'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-06 20:02:20.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.1/LittleInstinct_Pocket_v1.2.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.1
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-06 20:26:38.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.2/LittleInstinct_Pocket_v1.2.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.2
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-09 12:42:24.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.3/LittleInstinct_Pocket_v1.2.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.3
+      date_release: '2026-12-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-09 19:24:32.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.4/LittleInstinct_Pocket_v1.2.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.4
+      date_release: '2026-12-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+    - name: Perf log
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-10 18:06:39.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.5/LittleInstinct_Pocket_v1.2.5.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.5
+      date_release: '2026-12-10'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+    - name: Perf log
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-11 19:04:48.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.6/LittleInstinct_Pocket_v1.2.6.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.6
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+    - name: Perf log
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-11 23:31:39.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.7/LittleInstinct_Pocket_v1.2.7.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.7
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+    - name: Perf log
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false
+- date: 2026-12-19 00:36:38.000000000 Z
+  download_url: https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.8/LittleInstinct_Pocket_v1.2.8.zip
+  core:
+    metadata:
+      platform_ids:
+      - killerinstinct
+      shortname: KillerInstinct
+      description: Killer Instinct / Killer Instinct 2 arcade (Midway KI hardware),
+        port of Arcade-KillerInstinct_MiSTer.
+      author: danimanx
+      url: https://github.com/DanimanX/LittleInstinct
+      version: 1.2.8
+      date_release: '2026-12-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Disk image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+    - name: Perf log
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Killer Instinct / Killer Instinct 2 for Analogue Pocket (openFPGA).
+
+    Port of the arcade core Arcade-KillerInstinct_MiSTer (Midway KI hardware:
+    R4600 MIPS III 64/32-bit + DCS audio with ADSP-2105 + ATA IDE streaming).
+
+    Architecture:
+    - Target: Analogue Pocket (Intel Cyclone V 5CEBA4F23C8N, 49k LEs)
+    - CPU: MIPS R4600 trimmed for fixed-point arcade execution (no FPU, ADDR32_ONLY, 32-bit MLAB GPRs)
+    - Memory: Unified 64 MB SDRAM arbiter for Low RAM, Main RAM, Boot ROM, DCS Sound ROM and Framebuffer
+    - Video: 320x240 @ 60Hz double framebuffer in SDRAM with 2x M10K line-buffer scanout
+    - Sound: Midway DCS audio DSP (ADSP-2105) running at 31.25 kHz with 16-bit stereo output over I2S
+    - Storage: ATA IDE streaming emulation backed by APF Deferred Data Slot 2 (microSD)
+
+    Required Assets on MicroSD card:
+      Assets/killerinstinct/common/kinst.rom    (Killer Instinct 1 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst.img    (Killer Instinct 1 CHD sector image, ~130 MB)
+      Assets/killerinstinct/common/kinst2.rom   (Killer Instinct 2 ROM, 4.5 MB)
+      Assets/killerinstinct/common/kinst2.img   (Killer Instinct 2 CHD sector image, ~140 MB)
+
+    ROMs and disk images are NOT included: they are copyrighted Midway/Rare
+    content. Build the .rom from your own MAME dumps using tools/build_rom.py.
+  requires_license: false

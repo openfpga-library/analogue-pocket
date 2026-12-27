@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Arcade Multi
 name: Namco System 1 Multicore
 manufacturer: Namco

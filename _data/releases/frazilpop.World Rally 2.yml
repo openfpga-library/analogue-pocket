@@ -1,0 +1,189 @@
+---
+- date: 2026-11-11 06:42:22.000000000 Z
+  download_url: https://github.com/Frazilpop/World-Rally-2-Pocket/releases/download/v1.0.0/wrally2-1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - wrally2
+      shortname: World Rally 2
+      description: Gaelco's World Rally 2
+      author: frazilpop
+      url: https://github.com/Frazilpop/World-Rally-2-Pocket
+      version: 1.0.0
+      date_release: '2026-11-10'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gaelco World Rally 2 board: MC68000 and DS5002FP @ 13 MHz, GAE1 video and 7-channel PCM sound
+
+    Based on jlrh's World Rally 2 MiSTer core (GPL-3.0), with jotego's jt8051 as the DS5002FP.
+    Analogue Pocket port by Frazilpop.
+  requires_license: false
+- date: 2026-12-16 11:45:19.000000000 Z
+  download_url: https://github.com/Frazilpop/World-Rally-2-Pocket/releases/download/v1.0.1/wrally2-1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - wrally2
+      shortname: World Rally 2
+      description: Gaelco's World Rally 2
+      author: frazilpop
+      url: https://github.com/Frazilpop/World-Rally-2-Pocket
+      version: 1.0.1
+      date_release: '2026-12-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gaelco World Rally 2 board: MC68000 and DS5002FP @ 13 MHz, GAE1 video and 7-channel PCM sound
+
+    Based on jlrh's World Rally 2 MiSTer core (GPL-3.0), with jotego's jt8051 as the DS5002FP.
+    Analogue Pocket port by Frazilpop.
+  requires_license: false
+- date: 2026-12-20 09:43:10.000000000 Z
+  download_url: https://github.com/Frazilpop/World-Rally-2-Pocket/releases/download/v1.0.2/wrally2-1.0.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - wrally2
+      shortname: World Rally 2
+      description: Gaelco's World Rally 2
+      author: frazilpop
+      url: https://github.com/Frazilpop/World-Rally-2-Pocket
+      version: 1.0.2
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gaelco World Rally 2 board: MC68000 and DS5002FP @ 13 MHz, GAE1 video and 7-channel PCM sound
+
+    Based on jlrh's World Rally 2 MiSTer core (GPL-3.0), with jotego's jt8051 as the DS5002FP.
+    Analogue Pocket port by Frazilpop.
+  requires_license: false
+- date: 2026-12-22 22:20:47.000000000 Z
+  download_url: https://github.com/Frazilpop/World-Rally-2-Pocket/releases/download/v1.1.0/wrally2-1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - wrally2
+      shortname: World Rally 2
+      description: Gaelco's World Rally 2
+      author: frazilpop
+      url: https://github.com/Frazilpop/World-Rally-2-Pocket
+      version: 1.1.0
+      date_release: '2026-12-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gaelco World Rally 2 board: MC68000 and DS5002FP @ 13 MHz, GAE1 video and 7-channel PCM sound
+
+    Based on jlrh's World Rally 2 MiSTer core (GPL-3.0), with jotego's jt8051 as the DS5002FP.
+    Analogue Pocket port by Frazilpop.
+  requires_license: false

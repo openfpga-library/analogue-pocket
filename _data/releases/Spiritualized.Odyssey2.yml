@@ -1,0 +1,75 @@
+---
+- date: 2022-11-08 08:42:36.000000000 Z
+  download_url: https://github.com/spiritualized1997/openFPGA-Odyssey-2/releases/download/1.0.2/Spiritualized_Odyssey2_1.0.2_2022_11_08.zip
+  core:
+    metadata:
+      platform_ids:
+      - odyssey2
+      shortname: Odyssey2
+      description: Odyssey^2 core
+      author: Spiritualized
+      url: ''
+      version: 1.0.2
+      date_release: '2022-10-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Odyssey 2 BIOS
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: o2bios.bin
+      extensions:
+      - bin
+    - name: Speech ROM 1
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: '019.BIN'
+      extensions:
+      - bin
+    - name: Speech ROM 2
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: SP128_03.BIN
+      extensions:
+      - bin
+    - name: Speech ROM 3
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: SP128_04.BIN
+      extensions:
+      - bin
+  updaters:
+  info: "Spiritualized Odyssey^2\r\n\r\nEnjoy Odyssey^2 games with this core.  The
+    Voice is fully supported.\r\n\r\nTo use it, you must place the 2048 byte Odyssey^2
+    BIOS named \"o2bios.bin\" here:\r\n\r\n/assets/odsyessey2/Spiritualized.Odyssey2/o2bios.bin\r\n\r\nIf
+    you wish to use The Voice, the two voice 16384 byte files need to be placed here:\r\n\r\n/assets/odsyessey2/Spiritualized.Odyssey2/SP128_03.BIN\r\n/assets/odsyessey2/Spiritualized.Odyssey2/SP128_04.BIN\r\n\r\nThis
+    core really benefits from a keyboard.  see the readme.txt for more info.\r\n\r\nEnjoy!"
+  requires_license: false

@@ -1,0 +1,353 @@
+---
+- date: 2026-10-24 15:51:46.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.2.0/mmmax4.pregx-v0.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - pregx
+      shortname: pregx
+      description: 'Konami pre-GX: Gaiapolis / Mystic Warriors'
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Konami-PreGX
+      version: 0.2.0
+      date_release: '2026-10-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: EEPROM Settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Konami pre-GX - Analogue Pocket openFPGA
+    By mmmax4, based on plasticbugs/Scott's Gaiapolis core.
+    Playable: Gaiapolis (ver EAF), Mystic Warriors (ver EAA).
+    Other family games are planned; Violent Storm is next.
+    Mystic: ninja names can remain after the intro portraits.
+    Test/Service start Unassigned; settings and game saves are independent.
+    Source, credits and status: https://github.com/mmmax4/openFPGA-Konami-PreGX
+  requires_license: false
+- date: 2026-10-24 21:52:39.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.2.1/mmmax4.pregx-v0.2.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - pregx
+      shortname: pregx
+      description: 'Konami pre-GX: Gaiapolis / Mystic Warriors'
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Konami-PreGX
+      version: 0.2.1
+      date_release: '2026-10-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: EEPROM Settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Konami pre-GX - Analogue Pocket openFPGA
+    By mmmax4, based on plasticbugs/Scott's Gaiapolis core.
+    Playable: Gaiapolis (ver EAF), Mystic Warriors (ver EAA).
+    Other family games are planned; Violent Storm is next.
+    Mystic intro names: scene-specific compatibility workaround enabled.
+    Test/Service start Unassigned; settings and game saves are independent.
+    Source, credits and status: https://github.com/mmmax4/openFPGA-Konami-PreGX
+  requires_license: false
+- date: 2026-11-08 11:59:19.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.3.0/mmmax4.pregx-v0.3.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - pregx
+      shortname: pregx
+      description: 'Konami pre-GX: Gaiapolis / Mystic Warriors / Violent Storm'
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Konami-PreGX
+      version: 0.3.0
+      date_release: '2026-11-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: EEPROM Settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Konami pre-GX - Analogue Pocket openFPGA
+    By mmmax4, based on plasticbugs/Scott's Gaiapolis core.
+    Gaiapolis EAF / Mystic Warriors EAA / Violent Storm EAC: tested on Pocket.
+    Physical DIP settings and EEPROM Test/Service are separate.
+    Independent per-game saves; preserve existing .sav files.
+    https://github.com/mmmax4/openFPGA-Konami-PreGX
+  requires_license: false
+- date: 2026-11-08 11:59:33.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.4.0/mmmax4.pregx-v0.4.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - pregx
+      shortname: pregx
+      description: 'Konami pre-GX: Gaiapolis / Mystic Warriors / Violent Storm / Metamorphic
+        Force'
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Konami-PreGX
+      version: 0.4.0
+      date_release: '2026-11-08'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: EEPROM Settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Konami pre-GX - Analogue Pocket openFPGA
+    By mmmax4, based on plasticbugs/Scott's Gaiapolis core.
+    Gaiapolis EAF / Mystic Warriors EAA / Violent Storm EAC / Metamorphic Force EAA.
+    Four playable profiles; Pocket validation scope documented in the repository.
+    Physical DIP switches and EEPROM Test/Service are separate.
+    Independent per-game saves; preserve existing .sav files.
+    https://github.com/mmmax4/openFPGA-Konami-PreGX
+  requires_license: false
+- date: 2026-12-14 23:46:46.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.5.0/mmmax4.pregx-v0.5.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - pregx
+      shortname: pregx
+      description: 'Konami pre-GX: five arcade games including Martial Champion'
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Konami-PreGX
+      version: 0.5.0
+      date_release: '2026-12-15'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: EEPROM Settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Konami pre-GX - Analogue Pocket openFPGA
+    By mmmax4, based on plasticbugs/Scott's Gaiapolis core.
+    Gaiapolis EAF / Mystic Warriors EAA / Violent Storm EAC / Metamorphic Force EAA / Martial Champion EAB.
+    Five playable profiles. Original ROMs and independent settings per game.
+    https://github.com/mmmax4/openFPGA-Konami-PreGX
+  requires_license: false
+- date: 2026-12-20 11:55:10.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.6.0/mmmax4.pregx-v0.6.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - pregx
+      shortname: pregx
+      description: 'Konami pre-GX: six arcade games'
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Konami-PreGX
+      version: 0.6.0
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: EEPROM Settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Konami pre-GX - Analogue Pocket openFPGA
+    By mmmax4, based on plasticbugs/Scott's Gaiapolis core.
+    Gaiapolis EAF / Mystic Warriors EAA / Violent Storm EAC / Metamorphic Force EAA / Martial Champion EAB.
+    Five playable profiles. Original ROMs and independent settings per game.
+    https://github.com/mmmax4/openFPGA-Konami-PreGX
+
+    Monster Maulers (ver EAA) added in 0.6.0.
+  requires_license: false

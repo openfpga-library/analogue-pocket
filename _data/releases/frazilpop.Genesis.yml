@@ -1,0 +1,119 @@
+---
+- date: 2026-11-08 23:38:42.000000000 Z
+  download_url: https://github.com/Frazilpop/Genesis-Pocket/releases/download/v1.0.0/genesis-1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - genesis
+      - analogizer
+      shortname: Genesis
+      description: Sega Genesis / Mega Drive core with save states
+      author: frazilpop
+      url: https://github.com/Frazilpop/Genesis-Pocket
+      version: 1.0.0
+      date_release: '2026-11-08'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - md
+      - bin
+      - gen
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Sega Genesis / Mega Drive core
+
+    Based on MiSTer-devel/Genesis_MiSTer (GPL-3.0): FX68K, T80, jt12, jt89 and fpgagen's VDP.
+    Analogue Pocket port by Frazilpop.
+  requires_license: false
+- date: 2026-11-16 15:35:24.000000000 Z
+  download_url: https://github.com/Frazilpop/Genesis-Pocket/releases/download/v1.0.1/genesis-1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - genesis
+      - analogizer
+      shortname: Genesis
+      description: Sega Genesis / Mega Drive core with save states
+      author: frazilpop
+      url: https://github.com/Frazilpop/Genesis-Pocket
+      version: 1.0.1
+      date_release: '2026-11-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - md
+      - bin
+      - gen
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Sega Genesis / Mega Drive core
+
+    Based on MiSTer-devel/Genesis_MiSTer (GPL-3.0): FX68K, T80, jt12, jt89 and fpgagen's VDP.
+    Analogue Pocket port by Frazilpop.
+  requires_license: false

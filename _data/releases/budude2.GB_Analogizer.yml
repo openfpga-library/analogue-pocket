@@ -1,0 +1,165 @@
+---
+- date: 2024-11-26 18:47:17.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC/releases/download/1.0.0/analogizer-openfpga-gb-1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB_Analogizer
+      description: "[Analogizer] Game Boy"
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.0.0
+      date_release: '2024-11-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false
+- date: 2024-11-29 11:14:14.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC/releases/download/1.0.1/analogizer-openfpga-gb-1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      shortname: GB_Analogizer
+      description: "[Analogizer] Game Boy"
+      author: budude2
+      url: https://github.com/budude2/openfpga-GBC
+      version: 1.0.1
+      date_release: '2024-11-29'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+  updaters:
+  info: Port by budude2, original core created by mister community. As this is a work
+    in progress please let me know of any issues.
+  requires_license: false

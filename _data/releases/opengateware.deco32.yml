@@ -1,0 +1,59 @@
+---
+- date: 2026-06-15 23:11:25.000000000 Z
+  download_url: https://github.com/opengateware/arcade-deco32/releases/download/v0.1.0/opengateware.deco32_0.1.0_20260615-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - deco32
+      shortname: deco32
+      description: DECO32 Compatible Gateware IP Core
+      author: opengateware
+      url: https://github.com/opengateware/arcade-deco32
+      version: 0.1.0
+      date_release: '2026-06-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Data East 32-bit ARM
+
+    This core implements the Data East DE-0351 PCB in HDL.
+    Introduced in 1991 the board family powered a run of
+    Data East beat'em ups and fighters through 1994.
+
+    Credits and Acknowledgment:
+
+    - Marcus Andrade
+    - Jose Tejada
+    - Sergey Dvodnenko
+    - Bryan McPhail
+    - Nicola Salmoria
+    - David Haywood
+    - Charles MacDonald
+  requires_license: false

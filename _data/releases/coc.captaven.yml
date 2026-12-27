@@ -1,0 +1,87 @@
+---
+- date: 2026-07-05 00:41:14.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/28e8d323db1f28f086bc3895c72d4a9478a67767/Releases/coc.captaven.zip
+  core:
+    metadata:
+      platform_ids:
+      - captaven
+      shortname: captaven
+      description: DECO-32 Platform
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.1
+      date_release: '2026-07-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-06 05:06:32.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/40c9aa2a3688f2d49ea47da88a49220a24c9f0fb/Releases/coc.captaven.zip
+  core:
+    metadata:
+      platform_ids:
+      - captaven
+      shortname: captaven
+      description: DECO-32 Platform
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.2
+      date_release: '2026-07-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

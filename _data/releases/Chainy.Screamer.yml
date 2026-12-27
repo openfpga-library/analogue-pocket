@@ -1,0 +1,1329 @@
+---
+- date: 2026-11-01 20:51:12.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.0.0/Chainy.Screamer_1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer
+      shortname: Screamer
+      description: 'Screamer (1995): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer
+      version: 1.0.0
+      date_release: '2026-11-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: MAP1H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP1H.DAT
+      extensions:
+      - dat
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GAME.DAT
+      extensions:
+      - dat
+    - name: MAP1.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP1.DAT
+      extensions:
+      - dat
+    - name: GEN.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/GEN.DAT
+      extensions:
+      - dat
+    - name: LOCAL.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/LOCAL.DAT
+      extensions:
+      - dat
+    - name: SOUND.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/SOUND.DAT
+      extensions:
+      - dat
+    - name: MAP2H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP2H.DAT
+      extensions:
+      - dat
+    - name: MAP3H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP3H.DAT
+      extensions:
+      - dat
+    - name: MAP4H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP4H.DAT
+      extensions:
+      - dat
+    - name: MAP5H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP5H.DAT
+      extensions:
+      - dat
+    - name: MAP6H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP6H.DAT
+      extensions:
+      - dat
+    - name: MAP2.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP2.DAT
+      extensions:
+      - dat
+    - name: MAP3.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP3.DAT
+      extensions:
+      - dat
+    - name: MAP4.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP4.DAT
+      extensions:
+      - dat
+    - name: MAP5.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP5.DAT
+      extensions:
+      - dat
+    - name: MAP6.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP6.DAT
+      extensions:
+      - dat
+    - name: MENU.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MENU.DAT
+      extensions:
+      - dat
+    - name: GRAF.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GRAF.DAT
+      extensions:
+      - dat
+    - name: SCREAM.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.DAT
+      extensions:
+      - dat
+    - name: SCREAM.gog
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.gog
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+    - name: MUSIC.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MUSIC.DAT
+      extensions:
+      - dat
+  updaters:
+  info: |
+    Screamer (Graffiti / Virgin Interactive, 1995) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false
+- date: 2026-11-01 23:36:04.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.0.1/Chainy.Screamer_1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer
+      shortname: Screamer
+      description: 'Screamer (1995): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer
+      version: 1.0.1
+      date_release: '2026-11-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: MAP1H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP1H.DAT
+      extensions:
+      - dat
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GAME.DAT
+      extensions:
+      - dat
+    - name: MAP1.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP1.DAT
+      extensions:
+      - dat
+    - name: GEN.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/GEN.DAT
+      extensions:
+      - dat
+    - name: LOCAL.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/LOCAL.DAT
+      extensions:
+      - dat
+    - name: SOUND.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/SOUND.DAT
+      extensions:
+      - dat
+    - name: MAP2H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP2H.DAT
+      extensions:
+      - dat
+    - name: MAP3H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP3H.DAT
+      extensions:
+      - dat
+    - name: MAP4H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP4H.DAT
+      extensions:
+      - dat
+    - name: MAP5H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP5H.DAT
+      extensions:
+      - dat
+    - name: MAP6H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP6H.DAT
+      extensions:
+      - dat
+    - name: MAP2.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP2.DAT
+      extensions:
+      - dat
+    - name: MAP3.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP3.DAT
+      extensions:
+      - dat
+    - name: MAP4.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP4.DAT
+      extensions:
+      - dat
+    - name: MAP5.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP5.DAT
+      extensions:
+      - dat
+    - name: MAP6.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP6.DAT
+      extensions:
+      - dat
+    - name: MENU.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MENU.DAT
+      extensions:
+      - dat
+    - name: GRAF.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GRAF.DAT
+      extensions:
+      - dat
+    - name: SCREAM.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.DAT
+      extensions:
+      - dat
+    - name: SCREAM.gog
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.gog
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+    - name: MUSIC.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MUSIC.DAT
+      extensions:
+      - dat
+  updaters:
+  info: |
+    Screamer (Graffiti / Virgin Interactive, 1995) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false
+- date: 2026-11-03 01:03:10.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.0.2/Chainy.Screamer_1.0.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer
+      shortname: Screamer
+      description: 'Screamer (1995): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer
+      version: 1.0.2
+      date_release: '2026-11-03'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: MAP1H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP1H.DAT
+      extensions:
+      - dat
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GAME.DAT
+      extensions:
+      - dat
+    - name: MAP1.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP1.DAT
+      extensions:
+      - dat
+    - name: GEN.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/GEN.DAT
+      extensions:
+      - dat
+    - name: LOCAL.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/LOCAL.DAT
+      extensions:
+      - dat
+    - name: SOUND.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/SOUND.DAT
+      extensions:
+      - dat
+    - name: MAP2H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP2H.DAT
+      extensions:
+      - dat
+    - name: MAP3H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP3H.DAT
+      extensions:
+      - dat
+    - name: MAP4H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP4H.DAT
+      extensions:
+      - dat
+    - name: MAP5H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP5H.DAT
+      extensions:
+      - dat
+    - name: MAP6H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP6H.DAT
+      extensions:
+      - dat
+    - name: MAP2.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP2.DAT
+      extensions:
+      - dat
+    - name: MAP3.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP3.DAT
+      extensions:
+      - dat
+    - name: MAP4.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP4.DAT
+      extensions:
+      - dat
+    - name: MAP5.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP5.DAT
+      extensions:
+      - dat
+    - name: MAP6.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP6.DAT
+      extensions:
+      - dat
+    - name: MENU.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MENU.DAT
+      extensions:
+      - dat
+    - name: GRAF.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GRAF.DAT
+      extensions:
+      - dat
+    - name: SCREAM.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.DAT
+      extensions:
+      - dat
+    - name: SCREAM.gog
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.gog
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+    - name: MUSIC.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MUSIC.DAT
+      extensions:
+      - dat
+  updaters:
+  info: |
+    Screamer (Graffiti / Virgin Interactive, 1995) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false
+- date: 2026-11-07 21:35:10.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.1.0/Chainy.Screamer_1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer
+      shortname: Screamer
+      description: 'Screamer (1995): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer
+      version: 1.1.0
+      date_release: '2026-11-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: MAP1H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP1H.DAT
+      extensions:
+      - dat
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GAME.DAT
+      extensions:
+      - dat
+    - name: MAP1.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP1.DAT
+      extensions:
+      - dat
+    - name: GEN.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/GEN.DAT
+      extensions:
+      - dat
+    - name: LOCAL.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/LOCAL.DAT
+      extensions:
+      - dat
+    - name: SOUND.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/SOUND.DAT
+      extensions:
+      - dat
+    - name: MAP2H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP2H.DAT
+      extensions:
+      - dat
+    - name: MAP3H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP3H.DAT
+      extensions:
+      - dat
+    - name: MAP4H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP4H.DAT
+      extensions:
+      - dat
+    - name: MAP5H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP5H.DAT
+      extensions:
+      - dat
+    - name: MAP6H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP6H.DAT
+      extensions:
+      - dat
+    - name: MAP2.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP2.DAT
+      extensions:
+      - dat
+    - name: MAP3.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP3.DAT
+      extensions:
+      - dat
+    - name: MAP4.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP4.DAT
+      extensions:
+      - dat
+    - name: MAP5.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP5.DAT
+      extensions:
+      - dat
+    - name: MAP6.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP6.DAT
+      extensions:
+      - dat
+    - name: MENU.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MENU.DAT
+      extensions:
+      - dat
+    - name: GRAF.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GRAF.DAT
+      extensions:
+      - dat
+    - name: SCREAM.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.DAT
+      extensions:
+      - dat
+    - name: SCREAM.gog
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.gog
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+    - name: MUSIC.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MUSIC.DAT
+      extensions:
+      - dat
+    - name: screamer.cfg
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: screamer.cfg
+      extensions:
+      - cfg
+  updaters:
+  info: |
+    Screamer (Graffiti / Virgin Interactive, 1995) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false
+- date: 2026-11-08 21:59:48.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.1.1/Chainy.Screamer_1.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer
+      shortname: Screamer
+      description: 'Screamer (1995): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer
+      version: 1.1.1
+      date_release: '2026-11-08'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: MAP1H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP1H.DAT
+      extensions:
+      - dat
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GAME.DAT
+      extensions:
+      - dat
+    - name: MAP1.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP1.DAT
+      extensions:
+      - dat
+    - name: GEN.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/GEN.DAT
+      extensions:
+      - dat
+    - name: LOCAL.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/LOCAL.DAT
+      extensions:
+      - dat
+    - name: SOUND.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/SOUND.DAT
+      extensions:
+      - dat
+    - name: MAP2H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP2H.DAT
+      extensions:
+      - dat
+    - name: MAP3H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP3H.DAT
+      extensions:
+      - dat
+    - name: MAP4H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP4H.DAT
+      extensions:
+      - dat
+    - name: MAP5H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP5H.DAT
+      extensions:
+      - dat
+    - name: MAP6H.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MAP6H.DAT
+      extensions:
+      - dat
+    - name: MAP2.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP2.DAT
+      extensions:
+      - dat
+    - name: MAP3.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP3.DAT
+      extensions:
+      - dat
+    - name: MAP4.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP4.DAT
+      extensions:
+      - dat
+    - name: MAP5.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP5.DAT
+      extensions:
+      - dat
+    - name: MAP6.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MAP6.DAT
+      extensions:
+      - dat
+    - name: MENU.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/MENU.DAT
+      extensions:
+      - dat
+    - name: GRAF.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GFX/GRAF.DAT
+      extensions:
+      - dat
+    - name: SCREAM.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.DAT
+      extensions:
+      - dat
+    - name: SCREAM.gog
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAM.gog
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+    - name: MUSIC.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: DATA/MUSIC.DAT
+      extensions:
+      - dat
+    - name: screamer.cfg
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: screamer.cfg
+      extensions:
+      - cfg
+  updaters:
+  info: |
+    Screamer (Graffiti / Virgin Interactive, 1995) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false

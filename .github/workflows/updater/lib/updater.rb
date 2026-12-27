@@ -84,13 +84,13 @@ class Updater < Thor
   def generate_pages
     @inventory_service.cores.each do |core|
       core.releases.each do |release|
-        platform_id = release.core.metadata.platform_ids.first
+        platform_id = release['core']['metadata']['platform_ids'].first
         platform = @inventory_service.platform(platform_id)
 
-        category_page = Jekyll::CategoryPage.new(platform.category)
+        category_page = Jekyll::CategoryPage.new(platform['category'])
         @jekyll_service.create_category_page(category_page)
 
-        platform_page = Jekyll::PlatformPage.new(platform.category, platform.name, platform_id)
+        platform_page = Jekyll::PlatformPage.new(platform['category'], platform['name'], platform_id)
         @jekyll_service.create_platform_page(platform_page)
       end
     end
@@ -137,8 +137,7 @@ class Updater < Thor
       @inventory_service.write_core(inventory_core)
 
       # Only update platforms and assets if it's the latest release
-      latest_release = release == inventory_core.releases.last
-      next unless latest_release
+      next unless inventory_core.latest_release?(download_url)
 
       icon_path = File.join(@jekyll_service.images_path, AUTHORS_DIRECTORY, "#{core.id}.png")
       openfpga_service.export_icon(core.id, icon_path)

@@ -1,0 +1,150 @@
+---
+- date: 2026-12-12 13:56:27.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/b60f2fc056058bae556192fda9293e69a5712c24/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gtmr2
+      shortname: Rally2
+      description: Mille Miglia 2 - Great 1000 Miles Rally (Kaneko, 1995)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Great 1000 Miles Rally 2
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gtmr2a.rom
+      extensions:
+      - rom
+  updaters:
+  info: "Great 1000 Miles Rally 2 (Kaneko, 1995)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\n\r\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-14 00:30:56.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bccfe5bd8637639b4de878b3dfbab7e23f4b267f/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gtmr2
+      shortname: Rally2
+      description: Mille Miglia 2 - Great 1000 Miles Rally (Kaneko, 1995)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Great 1000 Miles Rally 2
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Great 1000 Miles Rally 2 (Kaneko, 1995)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\n\r\nHappy Gaming!\r\n\nCompatibility update 1.0.1: Great
+    1000 Miles Rally 2 (USA). Existing FPGA bitstream unchanged. New ROMs are produced
+    by the included Windows builder from your own MAME archives. No game ROMs included.
+    The builder now uses readable game-title filenames; rebuild existing ROMs if desired.\n"
+  requires_license: false
+- date: 2026-12-14 00:44:21.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/6c1c02640403ddf4f769cc75f8f132b6821e14c6/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gtmr2
+      shortname: Rally2
+      description: Mille Miglia 2 - Great 1000 Miles Rally (Kaneko, 1995)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Great 1000 Miles Rally 2
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Great 1000 Miles Rally 2 (Kaneko, 1995)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\n\r\nHappy Gaming!\r\n\nCompatibility update 1.0.1: Great
+    1000 Miles Rally 2 (USA). Existing FPGA bitstream unchanged. New ROMs are produced
+    by the included Windows builder from your own MAME archives. No game ROMs included.
+    The builder now uses readable game-title filenames; rebuild existing ROMs if desired.\n"
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gtmr2
+      shortname: Rally2
+      description: Mille Miglia 2 - Great 1000 Miles Rally (Kaneko, 1995)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Great 1000 Miles Rally 2
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Great 1000 Miles Rally 2 (Kaneko, 1995)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\n\r\nHappy Gaming!\r\n\nCompatibility update 1.0.1: Great
+    1000 Miles Rally 2 (USA). Existing FPGA bitstream unchanged. New ROMs are produced
+    by the included Windows builder from your own MAME archives. No game ROMs included.
+    The builder now uses readable game-title filenames; rebuild existing ROMs if desired.\n"
+  requires_license: false

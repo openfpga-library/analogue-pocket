@@ -1,0 +1,183 @@
+---
+- date: 2026-12-12 16:55:15.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/803a609a64e1e0081c0f091069bc2913967283bc/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - ikkisunsoft
+      shortname: IkkiSunsoft
+      description: Sunsoft Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Sunsoft Arcade Collection (1983-1985)\r\nOriginal Ikki FPGA: Meathax and
+    upstream contributors.\r\nFamily hardware implementation and Pocket port: BAZSET.\r\nHardware
+    reference: MAME (Uki and contributors, BSD-3-Clause).\r\nFollow me:\r\nPatreon:
+    https://www.patreon.com/bazset\r\nX: https://x.com/bazset_\r\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-12 20:04:21.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/3ef7265f1ea0796ec4e70e06757b6d6f18ea26d7/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - ikkisunsoft
+      shortname: IkkiSunsoft
+      description: Sunsoft Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Sunsoft Arcade Collection (1983-1985)\r\nOriginal Ikki FPGA: Meathax and
+    upstream contributors.\r\nFamily hardware implementation and Pocket port: BAZSET.\r\nHardware
+    reference: MAME (Uki and contributors, BSD-3-Clause).\r\nFollow me:\r\nPatreon:
+    https://www.patreon.com/bazset\r\nX: https://x.com/bazset_\r\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-13 23:39:59.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/4b44ab02305b3c2e1b4ec067aaeed8fa412eb0e7/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - ikkisunsoft
+      shortname: IkkiSunsoft
+      description: Sunsoft Arcade Collection - seven titles
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Sunsoft Arcade Collection 1.0.1
+    Ikki, Markham, Strength & Skill, BanBam, Farmers Rebellion, The Guiness, Pettan Pyuu. Owner tested working. Pettan Pyuu uses provisional protection HLE. Happy Gaming!
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - ikkisunsoft
+      shortname: IkkiSunsoft
+      description: Sunsoft Arcade Collection - seven titles
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Sunsoft Arcade Collection 1.0.1
+    Ikki, Markham, Strength & Skill, BanBam, Farmers Rebellion, The Guiness, Pettan Pyuu. Owner tested working. Pettan Pyuu uses provisional protection HLE. Happy Gaming!
+  requires_license: false

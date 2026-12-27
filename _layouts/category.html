@@ -10,15 +10,11 @@ layout: page
     {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
     {%- assign category = page.platform_category -%}
 
-    {%- assign releases = "" | split: "" -%}
-    {%- for core in site.data.cores -%}
-      {%- assign releases = releases | push: core[1].releases.last -%}
-    {%- endfor -%}
-    {%- assign releases = releases | sort: "date" | reverse -%}
+    {%- include sorted_cores.html -%}
 
     {%- assign platform_ids = "" | split: "" -%}
-    {%- for release in releases -%}
-      {%- assign platform_ids = platform_ids | concat: release.core.metadata.platform_ids -%}
+    {%- for core in sorted_cores -%}
+      {%- assign platform_ids = platform_ids | concat: core.platform_ids -%}
     {%- endfor -%}
     {%- assign platform_ids = platform_ids | uniq -%}
 
@@ -37,11 +33,11 @@ layout: page
         {%- assign platform_id = item[0] -%}
         {%- assign platform = item[1] -%}
 
-        {%- assign platform_releases = releases | where_exp: "item", "item.core.metadata.platform_ids contains platform_id" -%}
-        {%- assign latest_release = platform_releases | first -%}
+        {%- assign platform_cores = sorted_cores | where_exp: "item", "item.platform_ids contains platform_id" -%}
+        {%- assign latest_core = platform_cores | first -%}
 
-        {%- assign cores_count = platform_releases | size -%}
-        {%- assign latest_date = latest_release.date | date_to_xmlschema -%}
+        {%- assign cores_count = platform_cores | size -%}
+        {%- assign latest_date = latest_core.date | date_to_xmlschema -%}
 
         <div class="col">
           <div class="card h-100">

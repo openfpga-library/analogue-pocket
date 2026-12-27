@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Computer
 name: BreakFree
 manufacturer: Software Storm

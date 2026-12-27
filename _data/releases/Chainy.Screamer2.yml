@@ -1,0 +1,301 @@
+---
+- date: 2026-11-14 00:15:30.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer2/releases/download/v1.0.0/Chainy.Screamer2_1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer2
+      shortname: Screamer2
+      description: 'Screamer 2 (1996): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer2
+      version: 1.0.0
+      date_release: '2026-11-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: SCREAMER2.zip
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAMER2.zip
+      extensions:
+      - zip
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GAME.DAT
+      extensions:
+      - dat
+    - name: GAME.GOG
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GAME.GOG
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+  updaters:
+  info: |
+    Screamer 2 (Milestone / Virgin Interactive, 1996) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false
+- date: 2026-11-14 02:36:52.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer2/releases/download/v1.1.0/Chainy.Screamer2_1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer2
+      shortname: Screamer2
+      description: 'Screamer 2 (1996): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer2
+      version: 1.1.0
+      date_release: '2026-11-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: SCREAMER2.zip
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAMER2.zip
+      extensions:
+      - zip
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GAME.DAT
+      extensions:
+      - dat
+    - name: GAME.GOG
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GAME.GOG
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+  updaters:
+  info: |
+    Screamer 2 (Milestone / Virgin Interactive, 1996) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false
+- date: 2026-11-14 14:53:36.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-screamer2/releases/download/v1.1.1/Chainy.Screamer2_1.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - screamer2
+      shortname: Screamer2
+      description: 'Screamer 2 (1996): RISC-V soft core and a hardware 3D renderer'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-screamer2
+      version: 1.1.1
+      date_release: '2026-11-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: firmware.bin
+      extensions:
+      - bin
+    - name: Debug Log
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: debug.txt
+      extensions:
+      - txt
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: program.bin
+      extensions:
+      - bin
+    - name: SCREAMER2.zip
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: SCREAMER2.zip
+      extensions:
+      - zip
+    - name: GAME.DAT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GAME.DAT
+      extensions:
+      - dat
+    - name: GAME.GOG
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: GAME.GOG
+      extensions:
+      - gog
+    - name: CHOICE.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: CHOICE.DAT
+      extensions:
+      - dat
+    - name: ATTACK.DAT
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ATTACK.DAT
+      extensions:
+      - dat
+  updaters:
+  info: |
+    Screamer 2 (Milestone / Virgin Interactive, 1996) for the Analogue Pocket.
+
+    Requires your own copy of the game data.
+  requires_license: false

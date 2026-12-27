@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require 'fileutils'
 require 'yaml'
 
 require_relative 'core'
@@ -10,15 +11,17 @@ module Inventory
   class InventoryService
     CORES_DIRECTORY = 'cores'
     PLATFORMS_DIRECTORY = 'platforms'
+    RELEASES_DIRECTORY = 'releases'
 
     SOURCES_FILE = 'sources.yml'
 
-    attr_reader :data_path, :cores_path, :platforms_path, :cores_cache, :platforms_cache
+    attr_reader :data_path, :cores_path, :platforms_path, :releases_path, :cores_cache, :platforms_cache
 
     def initialize(data_path)
       @data_path = data_path
       @cores_path = File.join(data_path, CORES_DIRECTORY)
       @platforms_path = File.join(data_path, PLATFORMS_DIRECTORY)
+      @releases_path = File.join(data_path, RELEASES_DIRECTORY)
       @cores_cache = {}
       @platforms_cache = {}
     end
@@ -26,19 +29,14 @@ module Inventory
     def core(core_id)
       return @cores_cache[core_id] if @cores_cache.key?(core_id)
 
-      path = File.join(@cores_path, "#{core_id}.yml")
-      return nil unless File.exist?(path)
+      core_file = File.join(@cores_path, "#{core_id}.yml")
+      return nil unless File.exist?(core_file)
 
-      permitted_classes = [
-        Time,
-        Inventory::Core, Inventory::Release,
-        GitHub::Repository, GitHub::Repository::Owner, GitHub::Funding,
-        Analogue::Core, Analogue::Core::Metadata, Analogue::Core::Framework, Analogue::Core::Framework::Dock, Analogue::Core::Framework::Hardware,
-        Analogue::Data, Analogue::Data::DataSlot, Analogue::Data::DataSlot::Parameters,
-        Analogue::Updaters, Analogue::Updaters::License
-      ]
+      summary = load_yaml(core_file)
+      releases_file = File.join(@releases_path, "#{core_id}.yml")
+      releases = File.exist?(releases_file) ? load_yaml(releases_file) : []
 
-      @cores_cache[core_id] = YAML.safe_load_file(path, permitted_classes: permitted_classes)
+      @cores_cache[core_id] = Core.new(core_id, summary['repository'], releases, summary['funding'])
     end
 
     def cores
@@ -62,22 +60,34 @@ module Inventory
       path = File.join(@platforms_path, "#{platform_id}.yml")
       return nil unless File.exist?(path)
 
-      @platforms_cache[platform_id] = YAML.safe_load_file(path, permitted_classes: [Analogue::Platform])
+      @platforms_cache[platform_id] = load_yaml(path)
     end
 
     def write_core(core)
+      # A core is only persisted once it has a release
+      return if core.releases.empty?
+
       @cores_cache[core.id] = core
-      path = File.join(@cores_path, "#{core.id}.yml")
-      File.write(path, core.to_yaml)
+      write_yaml(File.join(@cores_path, "#{core.id}.yml"), core.to_h)
+      write_yaml(File.join(@releases_path, "#{core.id}.yml"), core.releases)
     end
 
     def write_platform(platform_id, platform)
+      platform = Serializer.dump(platform)
       @platforms_cache[platform_id] = platform
-      path = File.join(@platforms_path, "#{platform_id}.yml")
-      File.write(path, platform.to_yaml)
+      write_yaml(File.join(@platforms_path, "#{platform_id}.yml"), platform)
     end
 
     private
+
+    def load_yaml(path)
+      YAML.safe_load_file(path, permitted_classes: [Time])
+    end
+
+    def write_yaml(path, data)
+      FileUtils.mkdir_p(File.dirname(path))
+      File.write(path, data.to_yaml)
+    end
 
     def core_ids
       Dir.children(@cores_path).map { |file_name| File.basename(file_name, '.yml') }

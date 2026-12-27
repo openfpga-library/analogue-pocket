@@ -1,0 +1,50 @@
+---
+- date: 2026-12-25 19:14:10.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/eee104cbaf174b1aa172243d85e0ababe87fce97/Sega_System_16/SegaSystem16_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - segas16
+      shortname: SegaSystem16
+      description: Sega System 16 Multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-25'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Sega System 16 Multicore (Sega, 1985)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false

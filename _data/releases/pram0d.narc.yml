@@ -1,0 +1,262 @@
+---
+- date: 2024-11-02 19:42:50.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/49b4091fb8d71116eb5920a88aae72b910322fa4/Releases/pram0d.zunit.zip
+  core:
+    metadata:
+      platform_ids:
+      - narc
+      - coinopkey
+      shortname: narc
+      description: Midway Z-Unit Analogue Pocket Core
+      author: pram0d
+      url: https://pram0d.com
+      version: 1.0.1
+      date_release: '2024-09-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: COINOPKEY
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: coinop.key
+      extensions:
+      - key
+  updaters:
+    license:
+      filename: coinop.key
+    previous: []
+  info:
+  requires_license: true
+- date: 2024-11-28 20:30:27.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/33e0dc5f8d70b4f75b3fcdf62c5131f4b71d66e0/Releases/pram0d.zunit.zip
+  core:
+    metadata:
+      platform_ids:
+      - narc
+      - coinopkey
+      shortname: narc
+      description: Midway Z-Unit Analogue Pocket Core
+      author: pram0d
+      url: https://pram0d.com
+      version: 1.0.1
+      date_release: '2024-09-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: COINOPKEY
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: coinop.key
+      extensions:
+      - key
+  updaters:
+    license:
+      filename: coinop.key
+    previous: []
+  info:
+  requires_license: true
+- date: 2024-12-25 16:05:50.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/0c5d82a2b6ddb2da9327218fcc51542d3680fe32/Releases/pram0d.yunit.zip
+  core:
+    metadata:
+      platform_ids:
+      - narc
+      - coinopkey
+      shortname: narc
+      description: Midway Z-Unit Analogue Pocket Core
+      author: pram0d
+      url: https://pram0d.com
+      version: 1.0.1
+      date_release: '2024-09-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: COINOPKEY
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: coinop.key
+      extensions:
+      - key
+  updaters:
+    license:
+      filename: coinop.key
+    previous: []
+  info:
+  requires_license: true
+- date: 2026-10-31 18:11:55.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/b8100cbff36bb37d5ce915a49ee0a242dae8ce34/Releases/pram0d.zunit.zip
+  core:
+    metadata:
+      platform_ids:
+      - narc
+      - coinopkey
+      shortname: narc
+      description: Midway Z-Unit Analogue Pocket Core
+      author: pram0d
+      url: https://pram0d.com
+      version: 1.0.2
+      date_release: '2024-09-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: COINOPKEY
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: coinop_legacy.key
+      extensions:
+      - key
+  updaters:
+    license:
+      filename: coinop.key
+    previous: []
+    declare_ai: []
+  info:
+  requires_license: true

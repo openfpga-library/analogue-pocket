@@ -1,0 +1,50 @@
+---
+- date: 2026-12-25 15:45:57.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/34502080a1652f78fe21fde4b55fea13eeba35f4/IremM72/IremM72_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - irem_m72
+      shortname: IremM72
+      description: Irem M72 Multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/IremM72
+      version: 1.0.0
+      date_release: '2026-12-25'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Irem M72 (Irem, 1987-1991)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false

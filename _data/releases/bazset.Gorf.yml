@@ -1,0 +1,203 @@
+---
+- date: 2026-12-11 15:37:27.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/af5bfa5284c19caf80a5eb8937611130f39834b6/Gorf/Gorf_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gorf
+      shortname: Gorf
+      description: Gorf (Midway, 1981) - speech disabled
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Gorf ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gorf.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gorf (Midway, 1981)
+    BAZSET 1.0.0 - owner-tested
+    Voice disabled pending approval:
+    https://github.com/shufps/votrax-sc01a-vhdl/issues/4
+    Follow me:
+    Patreon: https://www.patreon.com/c/bazset
+    X: https://x.com/bazset_
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-11 19:52:27.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/6c8a1e5c4cd7b7122c2f6761d416fff71594c207/Gorf/Gorf_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gorf
+      shortname: Gorf
+      description: Gorf (Midway, 1981) - synthesized speech
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.1.0
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Gorf ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gorf.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gorf (Midway, 1981)
+    BAZSET 1.1.0 / B02 - synthesized speech
+    Follow me:
+    Patreon: https://www.patreon.com/c/bazset
+    X: https://x.com/bazset_
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-12 05:14:51.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/167755a2fd5ea0244f987938bca921bde40b3624/Gorf/Gorf_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gorf
+      shortname: Gorf
+      description: Gorf (Midway, 1981) - synthesized speech
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.1.0
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Gorf ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gorf.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gorf (Midway, 1981)
+    BAZSET 1.1.0 / B02 - synthesized speech
+    Follow me:
+    Patreon: https://www.patreon.com/c/bazset
+    X: https://x.com/bazset_
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-14 01:54:05.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/5150ab3262ff3577774590028febaa6e9e33caae/Gorf/Gorf_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gorf
+      shortname: Gorf
+      description: Gorf (Midway, 1981) - synthesized speech
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.1.0
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Gorf ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gorf.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gorf (Midway, 1981)
+    BAZSET 1.1.0 / B02 - synthesized speech
+    Follow me:
+    Patreon: https://www.patreon.com/c/bazset
+    X: https://x.com/bazset_
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Gorf/Gorf_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - gorf
+      shortname: Gorf
+      description: Gorf (Midway, 1981) - synthesized speech
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.1.0
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Gorf ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gorf.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Gorf (Midway, 1981)
+    BAZSET 1.1.0 / B02 - synthesized speech
+    Follow me:
+    Patreon: https://www.patreon.com/c/bazset
+    X: https://x.com/bazset_
+    Happy Gaming!
+  requires_license: false

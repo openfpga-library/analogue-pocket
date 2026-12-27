@@ -1,0 +1,89 @@
+---
+- date: 2026-10-30 09:42:49.000000000 Z
+  download_url: https://github.com/fbmrqs/openFPGA-PocketDreamConsole/releases/download/v1.0.0/fbmrqs.PocketDreamConsole_1.0.0_2026-10-29.zip
+  core:
+    metadata:
+      platform_ids:
+      - pdc
+      shortname: PocketDreamConsole
+      description: Pocket Dream Console FPGA core
+      author: fbmrqs
+      url: https://github.com/fbmrqs/openFPGA-PocketDreamConsole
+      version: 1.0.0
+      date_release: '2026-10-29'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: PDC ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-30 18:18:48.000000000 Z
+  download_url: https://github.com/fbmrqs/openFPGA-PocketDreamConsole/releases/download/v1.0.1/fbmrqs.PocketDreamConsole_1.0.1_2026-10-30.zip
+  core:
+    metadata:
+      platform_ids:
+      - pdc
+      shortname: PocketDreamConsole
+      description: Pocket Dream Console FPGA core
+      author: fbmrqs
+      url: https://github.com/fbmrqs/openFPGA-PocketDreamConsole
+      version: 1.0.1
+      date_release: '2026-10-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: PDC ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+    previous: []
+    declare_ai: []
+  info:
+  requires_license: false

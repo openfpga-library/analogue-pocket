@@ -1,0 +1,277 @@
+---
+- date: 2026-12-26 10:04:18.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC/releases/download/1.4.1/Analogizer-GB-Pocket-1.4.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      - analogizer
+      shortname: GB_Analogizer
+      description: Game Boy
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC
+      version: 1.4.1
+      date_release: '2026-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: Analogizer core by RndMnkIII, based on budude2's port of the MiSTer core.
+    Do not insert a game cartridge.
+  requires_license: false
+- date: 2026-12-26 11:23:43.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC/releases/download/1.4.2/Analogizer-GB-Pocket-1.4.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      - analogizer
+      shortname: GB_Analogizer
+      description: Game Boy
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC
+      version: 1.4.2
+      date_release: '2026-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: Analogizer core by RndMnkIII, based on budude2's port of the MiSTer core.
+    Do not insert a game cartridge.
+  requires_license: false
+- date: 2026-12-26 19:14:53.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC/releases/download/1.4.3/Analogizer-GB-Pocket-1.4.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - gb
+      - analogizer
+      shortname: GB_Analogizer
+      description: Game Boy
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC
+      version: 1.4.3
+      date_release: '2026-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: SGB Border
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - name: Palette
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - name: DMG BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - name: SGB BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: Analogizer core by RndMnkIII, based on budude2's port of the MiSTer core.
+    Do not insert a game cartridge.
+  requires_license: false

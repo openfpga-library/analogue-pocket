@@ -1,0 +1,265 @@
+---
+- date: 2026-12-11 12:51:31.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/66c0e91829737616a7315f274d17771a96cbf6aa/Asuka_and_Asuka/Asuka_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka & Asuka
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Asuka & Asuka ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka & Asuka (Taito, 1988)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-12 05:14:51.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/167755a2fd5ea0244f987938bca921bde40b3624/Asuka_and_Asuka/Asuka_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka & Asuka
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Asuka & Asuka ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka & Asuka (Taito, 1988)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-13 23:59:34.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ed86edb6ad5981f19a2b1f176d862ae847b9ca3d/Asuka_and_Asuka/Asuka_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection
+    Three owner-tested games: Asuka & Asuka, Earth Joker, Galmedes. Shared P011 FPGA image. Happy Gaming!
+  requires_license: false
+- date: 2026-12-14 00:30:56.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bccfe5bd8637639b4de878b3dfbab7e23f4b267f/Asuka_and_Asuka/Asuka_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.2
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection
+    Three owner-tested games: Asuka & Asuka, Earth Joker, Galmedes. Shared P011 FPGA image. Happy Gaming!
+
+    Compatibility update 1.0.2: Asuka & Asuka (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.
+  requires_license: false
+- date: 2026-12-14 00:44:21.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/6c1c02640403ddf4f769cc75f8f132b6821e14c6/Asuka_and_Asuka/Asuka_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.2
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection
+    Three owner-tested games: Asuka & Asuka, Earth Joker, Galmedes. Shared P011 FPGA image. Happy Gaming!
+
+    Compatibility update 1.0.2: Asuka & Asuka (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.
+  requires_license: false
+- date: 2026-12-14 00:59:19.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/b2c690ee7c259dc4a014d25936bf44381b543317/Asuka_and_Asuka/Asuka_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.3
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection 1.0.3
+    Four owner-tested arcade games: Asuka & Asuka, Earth Joker, Galmedes and bonus Maze of Flott. Five selectable ROM sets including Japanese Asuka & Asuka. Shared P011 FPGA bitstream. Happy Gaming!
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Asuka_and_Asuka/Asuka_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - asuka
+      shortname: Asuka
+      description: Asuka Shoot 'em Up Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.3
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Asuka Shoot 'em Up Collection 1.0.3
+    Four owner-tested arcade games: Asuka & Asuka, Earth Joker, Galmedes and bonus Maze of Flott. Five selectable ROM sets including Japanese Asuka & Asuka. Shared P011 FPGA bitstream. Happy Gaming!
+  requires_license: false

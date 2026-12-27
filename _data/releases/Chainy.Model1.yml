@@ -1,0 +1,111 @@
+---
+- date: 2026-12-06 02:02:23.000000000 Z
+  download_url: https://github.com/dennisbohn/openfpga-model1/releases/download/v1.0.0/Chainy.Model1_1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - segamodel1
+      shortname: Model1
+      description: 'Sega Model 1 arcade board: Virtua Racing, Virtua Formula, Virtua
+        Fighter, Star Wars Arcade, Wing War'
+      author: Chainy
+      url: https://github.com/dennisbohn/openfpga-model1
+      version: 1.0.0
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Settings
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - eep
+    - name: Backup RAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Input rules
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Cheats
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Description
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - m1g
+    - name: Settings table
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: ROM image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Sega Model 1 for the Analogue Pocket: Virtua Racing,
+    Virtua Formula, Virtua Fighter, Star Wars Arcade, Wing War.
+
+    The game files are built from your own MAME ROM sets
+    by the "Sega Model 1 ROMs" plugin (pupdate, Pocket Sync):
+    github.com/dennisbohn/pocket-plugin-model1
+
+    Test menu: core menu, "Test button". In it: B select, A enter.
+
+    Not a 1:1 replica of the hardware: partly based on MAME's
+    interpretation of the board, and checked against MAME.
+    github.com/dennisbohn/openfpga-model1
+  requires_license: false

@@ -14,7 +14,7 @@ layout: none
         "funding": {{ core.funding | jsonify }}
       },
       "releases": [
-      {%- assign releases = core.releases | reverse -%}
+      {%- assign releases = site.data.releases[core.key] | reverse -%}
       {%- for release in releases %}
         {
           "download_url": {{ release.download_url | jsonify }},

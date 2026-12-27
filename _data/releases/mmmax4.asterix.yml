@@ -1,0 +1,205 @@
+---
+- date: 2026-10-14 07:02:36.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Asterix/releases/download/v0.1.2/mmmax4.asterix-v0.1.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - asterix
+      shortname: asterix
+      description: Asterix (Konami, 1992), World EAD Pocket core
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Asterix
+      version: 0.1.2
+      date_release: '2026-10-14'
+    framework:
+      version_required: '2.0'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename: Asterix (World EAD).json
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: asterix.rom
+      extensions:
+      - rom
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: asterix.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Asterix (World EAD), Konami 1992
+    Analogue Pocket openFPGA port by mmmax4
+
+    0.1.2: Historical playable baseline. The KONAMI logo animation and speech still have known issues.
+
+    D-pad: move; B/X: punch; A/Y: jump.
+    Select: coin; Start: start/select. Dock: 2 players.
+    Cabinet settings: original EEPROM-backed Test menu; save 128 bytes.
+    High scores are in working RAM and reset at startup.
+    Only cabinet EEPROM settings are saved. Save states are not implemented. ROMs and saves are not included.
+
+    Gateware: jlrh/konami-fpga, Jotego/JTCORES/JTFRAME.
+    FX68K: Jorge Cwik. T80: preserved contributor notices.
+    Pocket integration: plasticbugs/Scott/MooBucky,
+    Marcus Andrade/OpenGateware and Analogue.
+    See CREDITS.md and LICENSING.md.
+  requires_license: false
+- date: 2026-10-14 07:02:39.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Asterix/releases/download/v0.1.3/mmmax4.asterix-v0.1.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - asterix
+      shortname: asterix
+      description: Asterix (Konami, 1992), World EAD Pocket core
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Asterix
+      version: 0.1.3
+      date_release: '2026-10-14'
+    framework:
+      version_required: '2.0'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename: Asterix (World EAD).json
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: asterix.rom
+      extensions:
+      - rom
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: asterix.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Asterix (World EAD), Konami 1992
+    Analogue Pocket openFPGA port by mmmax4
+
+    0.1.3: Speech decoding is improved. The colored KONAMI logo wipe is still missing.
+
+    D-pad: move; B/X: punch; A/Y: jump.
+    Select: coin; Start: start/select. Dock: 2 players.
+    Cabinet settings: original EEPROM-backed Test menu; save 128 bytes.
+    High scores are in working RAM and reset at startup.
+    Only cabinet EEPROM settings are saved. Save states are not implemented. ROMs and saves are not included.
+
+    Gateware: jlrh/konami-fpga, Jotego/JTCORES/JTFRAME.
+    FX68K: Jorge Cwik. T80: preserved contributor notices.
+    Pocket integration: plasticbugs/Scott/MooBucky,
+    Marcus Andrade/OpenGateware and Analogue.
+    See CREDITS.md and LICENSING.md.
+  requires_license: false
+- date: 2026-10-14 07:02:43.000000000 Z
+  download_url: https://github.com/mmmax4/openFPGA-Asterix/releases/download/v0.1.4/mmmax4.asterix-v0.1.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - asterix
+      shortname: asterix
+      description: Asterix (Konami, 1992), World EAD Pocket core
+      author: mmmax4
+      url: https://github.com/mmmax4/openFPGA-Asterix
+      version: 0.1.4
+      date_release: '2026-10-14'
+    framework:
+      version_required: '2.0'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename: Asterix (World EAD).json
+      extensions:
+      - json
+    - name: ROM Set
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: asterix.rom
+      extensions:
+      - rom
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: asterix.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Asterix (World EAD), Konami 1992
+    Analogue Pocket openFPGA port by mmmax4
+
+    0.1.4: The colored KONAMI logo animation is corrected and confirmed on Pocket.
+
+    D-pad: move; B/X: punch; A/Y: jump.
+    Select: coin; Start: start/select. Dock: 2 players.
+    Cabinet settings: original EEPROM-backed Test menu; save 128 bytes.
+    High scores are in working RAM and reset at startup.
+    Only cabinet EEPROM settings are saved. Save states are not implemented. ROMs and saves are not included.
+
+    Gateware: jlrh/konami-fpga, Jotego/JTCORES/JTFRAME.
+    FX68K: Jorge Cwik. T80: preserved contributor notices.
+    Pocket integration: plasticbugs/Scott/MooBucky,
+    Marcus Andrade/OpenGateware and Analogue.
+    See CREDITS.md and LICENSING.md.
+  requires_license: false

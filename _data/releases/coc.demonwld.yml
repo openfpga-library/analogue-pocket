@@ -1,0 +1,105 @@
+---
+- date: 2025-10-31 15:07:04.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/c9a43c8465747d37c81969aa58b9a584eba39c9d/Releases/coc.demonwld.zip
+  core:
+    metadata:
+      platform_ids:
+      - demonwld
+      shortname: demonwld
+      description: Demon's World - Toaplan V1
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2025-10-31'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-11-21 23:09:24.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/7618da6890f3872fd2e69a20e6c419711b4dd765/Releases/coc.demonwld.zip
+  core:
+    metadata:
+      platform_ids:
+      - demonwld
+      shortname: demonwld
+      description: Demon's World - Toaplan V1
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.1
+      date_release: '2025-10-31'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

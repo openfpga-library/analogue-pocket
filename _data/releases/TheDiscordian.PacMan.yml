@@ -1,0 +1,115 @@
+---
+- date: 2026-06-16 17:24:47.000000000 Z
+  download_url: https://github.com/TheDiscordian/openfpga-pacman/releases/download/v1.0.0/TheDiscordian.PacMan_1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - pacman
+      shortname: PacMan
+      description: Namco Pac-Man arcade hardware — hardware-compatible FPGA core.
+        Runs Pac-Man, Ms. Pac-Man and same-board variants.
+      author: TheDiscordian
+      url: https://github.com/TheDiscordian/openfpga-pacman
+      version: 1.0.0
+      date_release: '2026-06-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    openFPGA Pac-Man
+
+    Namco Pac-Man arcade hardware for the Analogue Pocket. Hardware-compatible FPGA
+    core covering Pac-Man, Ms. Pac-Man and same-board variants.
+  requires_license: false
+- date: 2026-06-16 21:55:18.000000000 Z
+  download_url: https://github.com/TheDiscordian/openfpga-pacman/releases/download/v1.0.1/TheDiscordian.PacMan_1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - pacman
+      shortname: PacMan
+      description: Namco Pac-Man arcade hardware — hardware-compatible FPGA core.
+        Runs Pac-Man, Ms. Pac-Man and same-board variants.
+      author: TheDiscordian
+      url: https://github.com/TheDiscordian/openfpga-pacman
+      version: 1.0.1
+      date_release: '2026-06-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: |
+    openFPGA Pac-Man
+
+    Namco Pac-Man arcade hardware for the Analogue Pocket. Hardware-compatible FPGA
+    core covering Pac-Man, Ms. Pac-Man and same-board variants.
+  requires_license: false

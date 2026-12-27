@@ -1,0 +1,173 @@
+---
+- date: 2026-10-14 12:13:43.000000000 Z
+  download_url: https://github.com/McBeefy34/openfpga-tempest/releases/download/v0.1.0/tempest-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - tempest
+      shortname: Tempest
+      description: Atari's Tempest (1980), a colour vector arcade game.
+      author: mcbeefy34
+      url: https://github.com/mcbeefy34/openfpga-tempest
+      version: 0.1.0
+      date_release: '2026-10-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: tempest.rom
+      extensions:
+      - rom
+    - name: High Scores
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tempest.sav
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-15 02:16:25.000000000 Z
+  download_url: https://github.com/McBeefy34/openfpga-tempest/releases/download/v0.1.1/tempest-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - tempest
+      shortname: Tempest
+      description: Atari's Tempest (1980), a colour vector arcade game.
+      author: mcbeefy34
+      url: https://github.com/mcbeefy34/openfpga-tempest
+      version: 0.1.1
+      date_release: '2026-10-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: tempest.rom
+      extensions:
+      - rom
+    - name: High Scores
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tempest.sav
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-20 04:21:27.000000000 Z
+  download_url: https://github.com/McBeefy34/openfpga-tempest/releases/download/v0.1.2/tempest-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - tempest
+      shortname: Tempest
+      description: Atari's Tempest (1980), a colour vector arcade game.
+      author: mcbeefy34
+      url: https://github.com/mcbeefy34/openfpga-tempest
+      version: 0.1.2
+      date_release: '2026-10-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: tempest.rom
+      extensions:
+      - rom
+    - name: High Scores
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tempest.sav
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-24 19:09:52.000000000 Z
+  download_url: https://github.com/McBeefy34/openfpga-tempest/releases/download/v0.1.3/tempest-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - tempest
+      shortname: Tempest
+      description: Atari's Tempest (1980), a colour vector arcade game.
+      author: mcbeefy34
+      url: https://github.com/mcbeefy34/openfpga-tempest
+      version: 0.1.3
+      date_release: '2026-10-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: tempest.rom
+      extensions:
+      - rom
+    - name: High Scores
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tempest.sav
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

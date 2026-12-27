@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Arcade Multi
 name: Toaplan 68k Multicore
 manufacturer: Toaplan

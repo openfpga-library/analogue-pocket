@@ -1,0 +1,337 @@
+---
+- date: 2026-11-29 23:11:12.000000000 Z
+  download_url: https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.5.0/groucho.GBC_1.5.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gbc
+      shortname: GBC
+      description: Game Boy Color
+      author: groucho
+      url: https://github.com/GrouchoGlasses42/openfpga-GBC
+      version: 1.5.0
+      date_release: '2026-11-29'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: GBC BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    groucho build of budude2's openfpga-GBC port, original core by the MiSTer community.
+    Adds: ultrasonic audio filter, color correction, arzacore enhancements.
+  requires_license: false
+- date: 2026-11-30 19:04:30.000000000 Z
+  download_url: https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.5.1/groucho.GBC_1.5.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gbc
+      shortname: GBC
+      description: Game Boy Color
+      author: groucho
+      url: https://github.com/GrouchoGlasses42/openfpga-GBC
+      version: 1.5.1
+      date_release: '2026-11-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: GBC BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    groucho build of budude2's openfpga-GBC port, original core by the MiSTer community.
+    Adds: ultrasonic audio filter, color correction, arzacore enhancements.
+  requires_license: false
+- date: 2026-12-02 22:29:15.000000000 Z
+  download_url: https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.0/groucho.GBC_1.6.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gbc
+      shortname: GBC
+      description: Game Boy Color
+      author: groucho
+      url: https://github.com/GrouchoGlasses42/openfpga-GBC
+      version: 1.6.0
+      date_release: '2026-12-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: GBC BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    groucho build of budude2's openfpga-GBC port, original core by the MiSTer community.
+    Adds: ultrasonic audio filter, color correction, arzacore enhancements.
+  requires_license: false
+- date: 2026-12-03 08:28:48.000000000 Z
+  download_url: https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.1/groucho.GBC_1.6.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gbc
+      shortname: GBC
+      description: Game Boy Color
+      author: groucho
+      url: https://github.com/GrouchoGlasses42/openfpga-GBC
+      version: 1.6.1
+      date_release: '2026-12-03'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: GBC BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    groucho build of budude2's openfpga-GBC port, original core by the MiSTer community.
+    Adds: ultrasonic audio filter, color correction, arzacore enhancements.
+  requires_license: false
+- date: 2026-12-03 19:09:34.000000000 Z
+  download_url: https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.2/groucho.GBC_1.6.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gbc
+      shortname: GBC
+      description: Game Boy Color
+      author: groucho
+      url: https://github.com/GrouchoGlasses42/openfpga-GBC
+      version: 1.6.2
+      date_release: '2026-12-03'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: GBC BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    groucho build of budude2's openfpga-GBC port, original core by the MiSTer community.
+    Adds: ultrasonic audio filter, color correction, arzacore enhancements.
+  requires_license: false
+- date: 2026-12-18 00:59:54.000000000 Z
+  download_url: https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.7.0/groucho.GBC_1.7.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gbc
+      shortname: GBC
+      description: Game Boy Color
+      author: groucho
+      url: https://github.com/GrouchoGlasses42/openfpga-GBC
+      version: 1.7.0
+      date_release: '2026-12-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: GBC BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    groucho build of budude2's openfpga-GBC port, original core by the MiSTer community.
+    Adds: ultrasonic audio filter, color correction, arzacore enhancements.
+  requires_license: false

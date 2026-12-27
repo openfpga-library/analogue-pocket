@@ -1,0 +1,57 @@
+---
+- date: 2026-12-26 12:21:15.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_BAZSET_Toaplan68K/releases/download/1.0.0/Toaplan68K_Analogizer_1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - toaplan68k
+      - analogizer
+      shortname: Toaplan68K_Analogizer
+      description: Toaplan 68k Multicore with Analogizer
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/Analogizer_BAZSET_Toaplan68K
+      version: 1.0.0
+      date_release: '2026-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Toaplan 68k Multicore with Analogizer
+    Arcade core: RodimusFVC. Pocket port: BAZSET.
+    Analogizer support: @RndMnkIII
+  requires_license: false

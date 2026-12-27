@@ -1,0 +1,121 @@
+---
+- date: 2026-12-12 13:38:41.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1c2eaf7d018f251a6923b55de302c24660b7e68e/Solomons_Key/SolomonsKey_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - solomon
+      shortname: SolomonsKey
+      description: Solomon's Key (Tecmo, 1986)
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: solomon.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Solomon's Key (Tecmo, 1986)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-12 13:50:29.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fd9fc89563f20844bef93a60d96c11b6935b9016/Solomons_Key/SolomonsKey_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - solomon
+      shortname: SolomonsKey
+      description: Solomon's Key (Tecmo, 1986)
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: solomon.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Solomon's Key (Tecmo, 1986)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Solomons_Key/SolomonsKey_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - solomon
+      shortname: SolomonsKey
+      description: Solomon's Key (Tecmo, 1986)
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: solomon.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Solomon's Key (Tecmo, 1986)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false

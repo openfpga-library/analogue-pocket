@@ -1,0 +1,1767 @@
+---
+- date: 2026-09-27 12:38:48.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.0.11/M_Atari7800_Pocket_2.0.11.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.0.11
+      date_release: '2026-09-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0; the POKEY has Mark
+    Watson's own terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-01 01:25:16.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.0.20/M_Atari7800_Pocket_2.0.20.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.0.20
+      date_release: '2026-09-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0; the POKEY has Mark
+    Watson's own terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-03 01:06:48.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.0.21/M_Atari7800_Pocket_2.0.21.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.0.21
+      date_release: '2026-09-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-04 14:28:18.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.1/M_Atari7800_Pocket_2.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.1.1
+      date_release: '2026-10-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-04 14:28:18.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.1.1/M_Atari7800_Pocket_2.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.1.1
+      date_release: '2026-10-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-04 22:50:14.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.1.2/M_Atari7800_Pocket_2.1.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.1.2
+      date_release: '2026-10-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-10 11:33:19.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.1.3/M_Atari7800_Pocket_2.1.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.1.3
+      date_release: '2026-10-10'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-18 00:15:15.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.1/M_Atari7800_Pocket_2.2.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.2.1
+      date_release: '2026-10-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot 7800 games through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-23 00:10:24.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.2/M_Atari7800_Pocket_2.2.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.2.2
+      date_release: '2026-10-23'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot 7800 games through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-24 01:23:14.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.4/M_Atari7800_Pocket_2.2.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.2.4
+      date_release: '2026-10-23'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+    - name: FA2 flash
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: fa2.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot 7800 games through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-10-31 19:27:16.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.5/M_Atari7800_Pocket_2.2.5.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.2.5
+      date_release: '2026-10-31'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+    - name: FA2 flash
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: fa2.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot 7800 games through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-11-08 00:39:11.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.6/M_Atari7800_Pocket_2.2.6.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.2.6
+      date_release: '2026-11-08'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+    - name: FA2 flash
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: fa2.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot 7800 games through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-11-20 05:45:45.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.7/M_Atari7800_Pocket_2.2.7.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 2.2.7
+      date_release: '2026-11-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - a26
+      - bin
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: Supercharger BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: supercharger.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+    - name: FA2 flash
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: fa2.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot 7800 games through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false
+- date: 2026-12-23 22:00:53.000000000 Z
+  download_url: https://github.com/Miasmark/openFPGA-7800/releases/download/3.0.0/M_Atari7800_Pocket_3.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - '7800'
+      shortname: '7800'
+      description: Atari 7800 ProSystem, ported from the MiSTer Atari7800 core by
+        Jamie Blanks (Kitrinx).
+      author: Miasmark
+      url: https://github.com/Miasmark/openFPGA-7800
+      version: 3.0.0
+      date_release: '2026-12-23'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - a78
+      - bin
+      - s78
+    - name: Atari 7800 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: 7800bios.bin
+      extensions:
+      - bin
+      - rom
+    - name: High Score Cart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.sav
+      extensions:
+      - sav
+    - name: SaveKey
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: savekey.sav
+      extensions:
+      - sav
+    - name: High Score Cart firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: highscor.rom
+      extensions:
+      - rom
+      - bin
+    - name: High Score Cart firmware (A78)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: hsc.a78
+      extensions:
+      - a78
+    - name: BupChip firmware
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: bupchip.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Atari 7800 ProSystem for Analogue Pocket
+    Ported from the MiSTer Atari7800 core by Jamie Blanks (Kitrinx),
+    with thanks to its contributors. See the project README for full credits.
+
+    Cartridges: .a78 (with header), .a26 / .bin (2600).
+    Firmware (all optional, in /Assets/7800/common/):
+      7800bios.bin      7800 BIOS; turn off "Skip BIOS" to boot 7800 games through it
+      highscor.rom      High Score Cartridge firmware (4 KiB), needed for the HSC;
+      or hsc.a78        the same firmware with an A78 header
+      supercharger.bin  Starpath Supercharger BIOS (2 KiB), for 2600 SC games
+      bupchip.bin       BupChip firmware (CoreTone), for the music of Souper
+                        games such as Rikki & Vikki, whose .a78 must carry its
+                        music block (docs/BUPCHIP.md in the source)
+
+    Controls: A/Y left button, B/X right button, L pause (2600: colour/B&W),
+    Select, Start = Reset.
+
+    Saves: the High Score Cart and the SaveKey (port 2) each keep one shared
+    file for all games, hsc.sav and savekey.sav.
+
+    Licenses: see the licenses/ folder. MIT and GPL-3.0. From 2.0.21 the POKEY
+    is the MIT one; 2.0.20 and earlier use Mark Watson's POKEY, under his own
+    terms (non-commercial use only without his permission). Source:
+    https://github.com/Miasmark/openFPGA-7800
+  requires_license: false

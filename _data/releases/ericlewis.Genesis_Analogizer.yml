@@ -1,0 +1,231 @@
+---
+- date: 2024-06-22 11:56:27.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis/releases/download/1.0.0/Analogizer_Genesis_Core_Pocket_1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - genesis
+      shortname: Genesis_Analogizer
+      description: "[Analogizer] Sega Genesis Core"
+      author: ericlewis
+      url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis
+      version: 1.0.0
+      date_release: '2024-06-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - md
+      - bin
+      - gen
+      - smd
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2024-06-24 12:12:03.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis/releases/download/1.0.1/Analogizer_Genesis_Core_Pocket_1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - genesis
+      shortname: Genesis_Analogizer
+      description: "[Analogizer] Sega Genesis Core"
+      author: ericlewis
+      url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis
+      version: 1.0.1
+      date_release: '2024-06-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - md
+      - bin
+      - gen
+      - smd
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-01-18 19:27:01.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis/releases/download/1.0.2/Analogizer_Genesis_Core_Pocket_1.0.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - genesis
+      shortname: Genesis_Analogizer
+      description: "[Analogizer] Sega Genesis Core"
+      author: ericlewis
+      url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis
+      version: 1.0.2
+      date_release: '2025-01-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - md
+      - bin
+      - gen
+      - smd
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-01-19 17:16:54.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis/releases/download/1.0.3/Analogizer_Genesis_Core_Pocket_1.0.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - genesis
+      shortname: Genesis_Analogizer
+      description: "[Analogizer] Sega Genesis Core"
+      author: ericlewis
+      url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis
+      version: 1.0.3
+      date_release: '2025-01-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - md
+      - bin
+      - gen
+      - smd
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2025-08-03 16:13:58.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis/releases/download/1.0.4/Analogizer_Genesis_Core_Pocket_1.0.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - genesis
+      shortname: Genesis_Analogizer
+      description: "[Analogizer] Sega Genesis Core"
+      author: ericlewis
+      url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis
+      version: 1.0.4
+      date_release: '2025-08-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - md
+      - bin
+      - gen
+      - smd
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

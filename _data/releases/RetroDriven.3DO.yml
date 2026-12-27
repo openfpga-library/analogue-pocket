@@ -1,0 +1,179 @@
+---
+- date: 2026-12-23 22:05:38.000000000 Z
+  download_url: https://github.com/RetroDriven/3DO-Pocket/releases/download/Betav1/RetroDriven.3DO-1.0.0-beta.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - 3do
+      shortname: 3DO
+      description: 3DO NTSC for Analogue Pocket | Beta v1
+      author: RetroDriven
+      url: https://github.com/RetroDriven
+      version: 1.0.0-beta.1
+      date_release: '2026-12-23'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - iso
+      - cue
+    - name: 3DO BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: cd_bios.rom
+      extensions:
+      - rom
+      - bin
+    - name: Game NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Disc stream
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - iso
+      - cue
+    - name: Disc
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - iso
+      - cue
+  updaters:
+  info: "RetroDriven.3DO 1.0.0-beta.1\r\n\r\nBeta v1 | NTSC | Pocket OS 2.3+\r\n\r\nUse
+    your own Panasonic FZ-1\r\nBIOS (panafz1.bin, 1 MiB).\r\nRename it and place it
+    here\r\nAssets/3do/common/cd_bios.rom\r\n\r\nPut games in Assets/3do/common.\r\nSelect
+    an ISO or CUE. Keep the\r\nBIN beside its CUE. Single\r\nMode 1 data tracks only.\r\n\r\nPocket
+    X = C, Start = P\r\nSelect = 3DO X\r\n\r\nSave in game, then use Quit\r\nto write
+    progress to the card.\r\n\r\nLoad Game starts a new title.\r\nLoad Disc keeps
+    the first save.\r\nUse it at a disc prompt.\r\nClose the menu to continue.\r\n\r\nReset
+    Game keeps the disc.\r\nReset Core to BIOS ejects it.\r\n\r\nScreen Size changes
+    live.\r\nCrop cuts 20 top, 22 bottom.\r\nThe Dock always uses 4:3.\r\n\r\nBased
+    on 3DO for MiSTer.\r\n"
+  requires_license: false
+- date: 2026-12-27 08:09:39.000000000 Z
+  download_url: https://github.com/RetroDriven/3DO-Pocket/releases/download/Betav2/RetroDriven.3DO-1.0.0-beta.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - 3do
+      shortname: 3DO
+      description: 3DO NTSC for Analogue Pocket | Beta v2
+      author: RetroDriven
+      url: https://github.com/RetroDriven
+      version: 1.0.0-beta.2
+      date_release: '2026-12-25'
+    framework:
+      version_required: '2.3'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - iso
+      - cue
+    - name: 3DO BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: cd_bios.rom
+      extensions:
+      - rom
+      - bin
+    - name: Game NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Disc stream
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - iso
+      - cue
+    - name: Disc
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - iso
+      - cue
+    - name: Opera Boot
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: opera_boot.rom
+      extensions:
+      - rom
+  updaters:
+  info: "RetroDriven.3DO 1.0.0-beta.2\r\n\r\nBeta v2 | NTSC | Firmware 2.3+\r\n\r\nOpera
+    Boot is the default.\r\nBoth BIOS files may stay in\r\nAssets/3do/common/.\r\n\r\nFor
+    retail, use Quit. Keep a\r\n1 MiB FZ-1 as cd_bios.rom and\r\nrename opera_boot.rom
+    to\r\nopera_boot.rom.bak. Relaunch.\r\nRestore the name to switch\r\nback to Opera
+    Boot.\r\n\r\nPut games in Assets/3do/common.\r\nSelect an ISO or CUE. Keep the\r\nBIN
+    beside its CUE. Single\r\nMode 1 data tracks only.\r\n\r\nPocket X = C, Start
+    = P\r\nSelect = 3DO X\r\n\r\nSave in game, then use Quit\r\nto write progress
+    to the card.\r\n\r\nLoad Game starts a new title.\r\nLoad Disc keeps the first
+    save.\r\nUse it at a disc prompt.\r\nClose the menu to continue.\r\n\r\nReset
+    Game keeps the disc.\r\n\r\nScreen Size changes live.\r\nCrop cuts 20 top, 22
+    bottom.\r\nThe Dock always uses 4:3.\r\n\r\nBased on 3DO for MiSTer.\r\n"
+  requires_license: false

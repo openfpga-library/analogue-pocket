@@ -5,7 +5,7 @@ layout: none
   "data": [
     {%- for core_hash in site.data.cores -%}
       {%- assign core = core_hash[1] -%}
-      {%- assign release = core.releases | last -%}
+      {%- assign release = site.data.releases[core.key] | last -%}
       {%- assign platform_id = release.core.metadata.platform_ids | first -%}
       {%- assign platform = site.data.platforms[platform_id] %}
     {

@@ -1,0 +1,189 @@
+---
+- date: 2026-12-12 19:04:07.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c17e829b7912fd73d3f4602f9c6a6845df4cfd84/Nintendo_8080/Nintendo8080_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - nintendo8080
+      shortname: Nintendo8080
+      description: Nintendo 8080 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Nintendo 8080 Arcade Collection (1979-1980)\nSheriff, Space Fever, SF-HiSplitter,\nSpace
+    Launcher and HeliFire\nOriginal MiSTer HDL: Andrea Bogazzi (Meathax)\nPocket port
+    and family extension: BAZSET\nFollow me:\nPatreon: https://www.patreon.com/bazset\nX:
+    https://x.com/bazset_\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-12 20:04:21.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/3ef7265f1ea0796ec4e70e06757b6d6f18ea26d7/Nintendo_8080/Nintendo8080_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - nintendo8080
+      shortname: Nintendo8080
+      description: Nintendo 8080 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Nintendo 8080 Arcade Collection (1979-1980)\nSheriff, Space Fever, SF-HiSplitter,\nSpace
+    Launcher and HeliFire\nOriginal MiSTer HDL: Andrea Bogazzi (Meathax)\nPocket port
+    and family extension: BAZSET\nFollow me:\nPatreon: https://www.patreon.com/bazset\nX:
+    https://x.com/bazset_\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-14 00:30:56.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bccfe5bd8637639b4de878b3dfbab7e23f4b267f/Nintendo_8080/Nintendo8080_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - nintendo8080
+      shortname: Nintendo8080
+      description: Nintendo 8080 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Nintendo 8080 Arcade Collection (1979-1980)\nSheriff, Space Fever, SF-HiSplitter,\nSpace
+    Launcher and HeliFire\nOriginal MiSTer HDL: Andrea Bogazzi (Meathax)\nPocket port
+    and family extension: BAZSET\nFollow me:\nPatreon: https://www.patreon.com/bazset\nX:
+    https://x.com/bazset_\nHappy Gaming!\r\n\nCompatibility update 1.0.1: Bandido.
+    Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows
+    builder from your own MAME archives. No game ROMs included.\n"
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Nintendo_8080/Nintendo8080_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - nintendo8080
+      shortname: Nintendo8080
+      description: Nintendo 8080 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Nintendo 8080 Arcade Collection (1979-1980)\nSheriff, Space Fever, SF-HiSplitter,\nSpace
+    Launcher and HeliFire\nOriginal MiSTer HDL: Andrea Bogazzi (Meathax)\nPocket port
+    and family extension: BAZSET\nFollow me:\nPatreon: https://www.patreon.com/bazset\nX:
+    https://x.com/bazset_\nHappy Gaming!\r\n\nCompatibility update 1.0.1: Bandido.
+    Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows
+    builder from your own MAME archives. No game ROMs included.\n"
+  requires_license: false

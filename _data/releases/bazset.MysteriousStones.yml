@@ -1,0 +1,89 @@
+---
+- date: 2026-12-12 15:19:37.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c3265c8f63d8e213d55c8f9b8e9c8ae364aff708/Mysterious_Stones/MysteriousStones_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - mystston
+      shortname: MysteriousStones
+      description: Mysterious Stones (Technos, 1984)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Mysterious Stones (Technos, 1984)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mysterious_Stones/MysteriousStones_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - mystston
+      shortname: MysteriousStones
+      description: Mysterious Stones (Technos, 1984)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Mysterious Stones (Technos, 1984)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\nHappy Gaming!\r\n"
+  requires_license: false

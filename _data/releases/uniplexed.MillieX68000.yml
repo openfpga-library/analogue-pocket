@@ -1,0 +1,315 @@
+---
+- date: 2026-12-06 21:58:43.000000000 Z
+  download_url: https://github.com/uniplexed/milliex68000/releases/download/v0.5.0/uniplexed.MillieX68000_0.5.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - x68000
+      shortname: MillieX68000
+      description: Sharp X68000, from the MiSTer X68000 RTL
+      author: uniplexed
+      url: https://github.com/uniplexed/milliex68000
+      version: 0.5.0
+      date_release: '2026-12-06'
+    framework:
+      version_required: '2.0'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Boot ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+    - name: FDD0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: FDD1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: SASI HD
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hdf
+    - name: SxSI HD
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hds
+    - name: SRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sram.sav
+      extensions:
+      - sav
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+  info:
+  requires_license: false
+- date: 2026-12-12 21:06:15.000000000 Z
+  download_url: https://github.com/uniplexed/milliex68000/releases/download/v0.5.1/uniplexed.MillieX68000_0.5.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - x68000
+      shortname: MillieX68000
+      description: Sharp X68000, from the MiSTer X68000 RTL
+      author: uniplexed
+      url: https://github.com/uniplexed/milliex68000
+      version: 0.5.1
+      date_release: '2026-12-12'
+    framework:
+      version_required: '2.0'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Boot ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+    - name: FDD0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: FDD1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 4
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 5
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 6
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: Disk 7
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d88
+      - xdf
+      - dim
+      - hdm
+    - name: SASI HD
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hdf
+    - name: SxSI HD
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - hds
+    - name: SRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sram.sav
+      extensions:
+      - sav
+  updaters:
+    previous: []
+    declare_ai:
+    - Claude Code
+  info:
+  requires_license: false

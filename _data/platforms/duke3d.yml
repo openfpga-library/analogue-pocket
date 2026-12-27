@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Computer
 name: Duke Nukem 3D
 manufacturer: ThinkElastic

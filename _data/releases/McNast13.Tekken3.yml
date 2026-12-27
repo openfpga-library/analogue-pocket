@@ -1,0 +1,322 @@
+---
+- date: 2026-11-21 01:45:49.000000000 Z
+  download_url: https://github.com/McNast13/Tekken3-Pocket-Core/releases/download/v0.0.1/Tekken3-pocket-core-v0.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - tekken3
+      shortname: Tekken3
+      description: Tekken 3 arcade (Namco System 12, experimental)
+      author: McNast13
+      url: https://github.com/McNast13/Tekken3-Pocket-Core
+      version: 0.0.1
+      date_release: '2026-11-21'
+    framework:
+      version_required: '2.2'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Config
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Fixed ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Banked ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Banked ROM (2)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: H8 program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Wave ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: C76 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: c76.bin
+      extensions:
+    - name: EEPROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-08 01:39:51.000000000 Z
+  download_url: https://github.com/McNast13/Tekken3-Pocket-Core/releases/download/v0.0.2/Tekken3-pocket-core-v0.0.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - tekken3
+      shortname: Tekken3
+      description: Tekken 3 arcade (Namco System 12, experimental)
+      author: McNast13
+      url: https://github.com/McNast13/Tekken3-Pocket-Core
+      version: 0.0.2
+      date_release: '2026-12-08'
+    framework:
+      version_required: '2.2'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Config
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Fixed ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Banked ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Banked ROM (2)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: H8 program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Wave ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: C76 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: c76.bin
+      extensions:
+    - name: EEPROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-09 21:48:07.000000000 Z
+  download_url: https://github.com/McNast13/Tekken3-Pocket-Core/releases/download/v0.0.3/Tekken3-pocket-core-v0.0.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - tekken3
+      shortname: Tekken3
+      description: Tekken 3 arcade (Namco System 12, experimental)
+      author: McNast13
+      url: https://github.com/McNast13/Tekken3-Pocket-Core
+      version: 0.0.3
+      date_release: '2026-12-09'
+    framework:
+      version_required: '2.2'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Config
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Fixed ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Banked ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Banked ROM (2)
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: H8 program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: Wave ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+    - name: C76 BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: c76.bin
+      extensions:
+    - name: EEPROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

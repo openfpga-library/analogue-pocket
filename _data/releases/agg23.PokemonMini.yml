@@ -1,0 +1,100 @@
+---
+- date: 2022-11-05 21:18:07.000000000 Z
+  download_url: https://github.com/agg23/openfpga-pokemonmini/releases/download/0.1.1/agg23.PokemonMini_0.1.1_2022-11-05.zip
+  core:
+    metadata:
+      platform_ids:
+      - poke_mini
+      shortname: PokemonMini
+      description: A small handheld Tamagotchi-like console by Nintendo
+      author: agg23
+      url: https://github.com/agg23/openfpga-pokemonmini
+      version: 0.1.1
+      date_release: '2022-11-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - min
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: "Port by agg23. Core by Grieverheart.\r\n\r\nA small handheld console released
+    by Nintendo, similar to Tamagotchi, but with cartridge-based games. While it possesses
+    a limited official library, it has various homebrew offerings as well that makes
+    this a special little console.\r\n\r\nDue to the high potential refresh rate of
+    the LCD (75Hz), the core may experience tearing. A quadruple buffer is used to
+    attempt to mitigate this. Please report all issues to agg23, as most likely any
+    issues experienced are issues with the port, not the core."
+  requires_license: false
+- date: 2022-11-12 18:19:53.000000000 Z
+  download_url: https://github.com/agg23/openfpga-pokemonmini/releases/download/0.2.0/agg23.PokemonMini_0.2.0_2022-11-12.zip
+  core:
+    metadata:
+      platform_ids:
+      - poke_mini
+      shortname: PokemonMini
+      description: A small handheld Tamagotchi-like console by Nintendo
+      author: agg23
+      url: https://github.com/agg23/openfpga-pokemonmini
+      version: 0.2.0
+      date_release: '2022-11-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - min
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info: "Port by agg23. Core by Grieverheart.\r\n\r\nA small handheld console released
+    by Nintendo, similar to Tamagotchi, but with cartridge-based games. While it possesses
+    a limited official library, it has various homebrew offerings as well that makes
+    this a special little console.\r\n\r\nDue to the high potential refresh rate of
+    the LCD (75Hz), the core may experience tearing. A quadruple buffer is used to
+    attempt to mitigate this. Rumble is supported using rumble cartridges. Please
+    report all issues to agg23, as most likely any issues experienced are issues with
+    the port, not the core."
+  requires_license: false

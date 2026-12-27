@@ -1,0 +1,171 @@
+---
+- date: 2026-11-04 12:26:28.000000000 Z
+  download_url: https://github.com/defgenx/openfpga-VIC20/releases/download/v0.1.0/defgenx.VIC20.zip
+  core:
+    metadata:
+      platform_ids:
+      - vic20
+      shortname: VIC20
+      description: Commodore VIC-20, port of the VIC20_MiSTer core
+      author: defgenx
+      url: https://github.com/defgenx/openfpga-VIC20
+      version: 0.1.0
+      date_release: '2026-11-04'
+    framework:
+      version_required: '2.0'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Program
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - prg
+    - name: Cartridge
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - crt
+      - a0
+      - prg
+    - name: Disk
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d64
+      - g64
+      - d81
+    - name: Megacart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - crt
+    - name: Tape
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tap
+    - name: System ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-11-04 21:54:45.000000000 Z
+  download_url: https://github.com/defgenx/openfpga-VIC20/releases/download/v0.1.1/defgenx.VIC20.zip
+  core:
+    metadata:
+      platform_ids:
+      - vic20
+      shortname: VIC20
+      description: Commodore VIC-20, port of the VIC20_MiSTer core
+      author: defgenx
+      url: https://github.com/defgenx/openfpga-VIC20
+      version: 0.1.1
+      date_release: '2026-11-04'
+    framework:
+      version_required: '2.0'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Program
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - prg
+    - name: Cartridge
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - crt
+      - a0
+      - prg
+    - name: Disk
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - d64
+      - g64
+      - d81
+    - name: Megacart
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - crt
+    - name: Tape
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tap
+    - name: System ROM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - bin
+  updaters:
+  info:
+  requires_license: false

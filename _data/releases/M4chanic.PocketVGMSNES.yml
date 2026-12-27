@@ -1,0 +1,129 @@
+---
+- date: 2026-12-24 17:52:38.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.3.1/pocketvgm-v0.3.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMSNES
+      description: SNES SPC700 and S-DSP chiptune player
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.3.1
+      date_release: '2026-12-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - name: SNES
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - spc
+    - name: Track
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - spc
+  updaters:
+  info: |
+    PocketVGM SNES
+
+    Super Nintendo music player built around the SPC700 CPU and S-DSP,
+    using nanoSPC/FpgaSnes FPGA RTL. It plays uncompressed .spc snapshots.
+
+    This is a separate bitstream because the S-DSP does not fit alongside the
+    full Arcade chip set. Console and Arcade are unchanged companions.
+
+    Music lives in Assets/pocketvgm/common, shared with the other cores.
+    Use Load SNES and choose a .spc file. RSN archives are not supported.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false
+- date: 2026-12-26 11:57:25.000000000 Z
+  download_url: https://github.com/M4chanic/pocketvgm/releases/download/v0.3.2/pocketvgm-v0.3.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - pocketvgm
+      shortname: PocketVGMSNES
+      description: SNES SPC700 and S-DSP chiptune player
+      author: M4chanic
+      url: https://github.com/M4chanic/pocketvgm
+      version: 0.3.2
+      date_release: '2026-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - bin
+    - name: SNES
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - spc
+    - name: Track
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - spc
+  updaters:
+  info: |
+    PocketVGM SNES
+
+    Super Nintendo music player built around the SPC700 CPU and S-DSP,
+    using nanoSPC/FpgaSnes FPGA RTL. It plays uncompressed .spc snapshots.
+
+    This is a separate bitstream because the S-DSP does not fit alongside the
+    full Arcade chip set. Console and Arcade are unchanged companions.
+
+    Music lives in Assets/pocketvgm/common, shared with the other cores.
+    Use Load SNES and choose a .spc file. RSN archives are not supported.
+
+    Source and releases: https://github.com/M4chanic/pocketvgm
+  requires_license: false

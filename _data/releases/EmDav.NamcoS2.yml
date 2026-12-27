@@ -1,0 +1,130 @@
+---
+- date: 2026-12-07 02:39:16.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-NamcoS2/releases/download/v0.1.0/EmDav.NamcoS2-v0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - namcos2
+      shortname: NamcoS2
+      description: 'Namco System 2 Standard (C65). Board RTL: kuzearcade, GPL-3.0'
+      author: EmDav
+      url: ''
+      version: 0.1.0
+      date_release: '2026-12-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-07 02:47:11.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-NamcoS2/releases/download/v0.1.1/EmDav.NamcoS2-v0.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - namcos2
+      shortname: NamcoS2
+      description: 'Namco System 2 Standard (C65). Board RTL: kuzearcade, GPL-3.0'
+      author: EmDav
+      url: ''
+      version: 0.1.1
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-20 16:02:11.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-NamcoS2/releases/download/v0.1.2/EmDav.NamcoS2-v0.1.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - namcos2
+      shortname: NamcoS2
+      description: 'Namco System 2 Standard (C65). Board RTL: kuzearcade, GPL-3.0'
+      author: EmDav
+      url: ''
+      version: 0.1.2
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

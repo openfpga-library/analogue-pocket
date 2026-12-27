@@ -1,0 +1,76 @@
+---
+- date: 2022-09-20 06:04:49.000000000 Z
+  download_url: https://github.com/opengateware/arcade-digdug/releases/download/0.1.0/boogermann.digdug_pocket-0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - digdug
+      shortname: digdug
+      description: Namco Dig Dug Compatible Gateware IP Core for FPGA
+      author: boogermann
+      url: https://github.com/opengateware/arcade-digdug
+      version: 0.1.0
+      date_release: '2022-09-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Load Game Definition File
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Dig Dug is a maze arcade game developed by Namco. The player controls Dig Dug to defeat all enemies per stage, by either inflating them to bursting or crushing them underneath rocks.
+
+    Note: You must provide your own roms to use this core.
+
+    Developer(s)
+        Namco
+    Publisher(s)
+        JP/EU: Namco
+        NA: Atari, Inc.
+    Designer(s)
+        Masahisa Ikegami
+        Shigeru Yokoyama
+    Programmer(s)
+        Shouichi Fukatani
+        Toshio Sakai
+    Artist(s)
+        Hiroshi Ono[6]
+    Composer(s)
+        Yuriko Keino
+    Release
+        JP: February 20, 1982
+        NA: April 1982
+        EU: April 19, 1982
+
+    This Implementation of a compatible Dig Dug arcade hardware in HDL is the work of MiSTer-X
+
+    Analogue Pocket port by Marcus Andrade (Boogermann)
+
+    Dig Dug © 1982 NAMCO LTD. All rights reserved. Dig Dug is a trademark of BANDAI NAMCO ENTERTAINMENT INC.
+    All other trademarks, logos, and copyrights are property of their respective owners.
+
+    The authors and contributors or any of its maintainers are in no way associated with or endorsed by Bandai Namco Entertainment Inc.
+  requires_license: false

@@ -1,0 +1,69 @@
+---
+- date: 2026-10-04 11:33:36.000000000 Z
+  download_url: https://github.com/maxhoov/CDiPocket/releases/download/v0.1.0/CDiPocket_0.1.0_2026-10-04.zip
+  core:
+    metadata:
+      platform_ids:
+      - cdi
+      shortname: CDi
+      description: Philips CD-i Mono I base hardware
+      author: maxhoov
+      url: https://github.com/Slamy/CDi_MiSTer
+      version: 0.1.0
+      date_release: '2026-10-04'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: CD-ROM CUE
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+    - name: System BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: cdi200.rom
+      extensions:
+    - name: Slave MCU ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: slave.rom
+      extensions:
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: nvram.sav
+      extensions:
+      - sav
+    - name: BIN stream
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false

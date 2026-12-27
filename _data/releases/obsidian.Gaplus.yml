@@ -1,0 +1,53 @@
+---
+- date: 2024-04-05 00:13:57.000000000 Z
+  download_url: https://github.com/obsidian-dot-dev/openFPGA-Gaplus/releases/download/v0.9.0/openFPGA-Gaplus.zip
+  core:
+    metadata:
+      platform_ids:
+      - gaplus
+      shortname: Gaplus
+      description: Gaplus/Galaga3
+      author: obsidian
+      url: https://github.com/obsidian-dot-dev/openFPGA-Gaplus
+      version: 0.9.0
+      date_release: '2024-04-03'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: HISCORE
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

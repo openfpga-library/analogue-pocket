@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Music
 name: PocketVGM
 manufacturer: M4chanic

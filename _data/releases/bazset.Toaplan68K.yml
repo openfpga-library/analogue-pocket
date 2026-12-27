@@ -1,0 +1,50 @@
+---
+- date: 2026-12-25 16:03:54.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/dc64b039083e23e2f539dbde8bc64a5591f1a13c/Toaplan68K/Toaplan68K_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - toaplan68k
+      shortname: Toaplan68K
+      description: Toaplan 68k Multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Toaplan68K
+      version: 1.0.0
+      date_release: '2026-12-25'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Toaplan 68k Multicore (Toaplan, 1987)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false

@@ -10,12 +10,8 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
 
 <h2 class="mt-5">Latest Releases</h2>
 
-{%- assign releases = "" | split: "" -%}
-{%- for core in site.data.cores -%}
-  {%- assign releases = releases | push: core[1].releases.last -%}
-{%- endfor -%}
-{%- assign releases = releases | sort: "date" | reverse -%}
-{%- assign carousel_slides = releases.size | at_most: 10 -%}
+{%- include sorted_cores.html -%}
+{%- assign carousel_slides = sorted_cores.size | at_most: 10 -%}
 <div id="carousel-latest-release" class="carousel slide carousel-fade" data-bs-ride="carousel">
   <div class="carousel-indicators">
     {%- for i in (1..carousel_slides) -%}
@@ -23,11 +19,11 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
     {%- endfor -%}
   </div>
   <div class="carousel-inner">  
-  {%- for release in releases -%}  
+  {%- for core in sorted_cores -%}  
     {%- if forloop.index > carousel_slides -%}
       {%- break -%}
     {%- endif -%}
-    {%- assign platform_id = release.core.metadata.platform_ids | first -%}
+    {%- assign platform_id = core.platform_ids | first -%}
     {%- assign platform = site.data.platforms[platform_id] -%}
     <div class="carousel-item {% if forloop.first %}active{% endif %}">
       {% capture platform_url %}/categories/{{ platform.category | slugify }}/{{ platform_id }}{% endcapture %}
@@ -39,7 +35,7 @@ The [Analogue Pocket](https://www.analogue.co/pocket) is a multi-video-game-syst
       <a href="{{ platform_url | relative_url }}"><img src="{{ platform_image | relative_url }}" class="d-block w-100" alt="{{ platform.name }}"></a>
       <div class="carousel-caption d-none d-md-block">
         <h5><span class="bg-dark bg-opacity-50 text-white rounded p-1">{{ platform.name }}</span></h5>
-        <p><span class="bg-dark bg-opacity-50 text-white rounded p-1">{{ release.core.metadata.description }}</span></p>
+        <p><span class="bg-dark bg-opacity-50 text-white rounded p-1">{{ core.description }}</span></p>
       </div>
     </div>
   {%- endfor -%}

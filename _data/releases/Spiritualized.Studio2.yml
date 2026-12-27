@@ -1,0 +1,46 @@
+---
+- date: 2022-11-08 08:53:05.000000000 Z
+  download_url: https://github.com/spiritualized1997/openFPGA-Studio-2/releases/download/1.0.2/Spiritualized_Studio2_1.0.2_2022_11_08.zip
+  core:
+    metadata:
+      platform_ids:
+      - studio2
+      shortname: Studio2
+      description: Studio 2 core
+      author: Spiritualized
+      url: ''
+      version: 1.0.2
+      date_release: '2022-10-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Studio 2 BIOS
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: rca2bios.bin
+      extensions:
+      - bin
+  updaters:
+  info: "Spiritualized Studio 2\r\n\r\n\r\nTo use it, you must place the 1024 byte
+    Studio 2 BIOS named \"rca2bios.bin\" here:\r\n\r\n/assets/studio2/Spiritualized.Studio2/rca2bios.bin\r\n\r\nSee
+    readme.txt for button mapping.\r\n\r\nEnjoy!"
+  requires_license: false

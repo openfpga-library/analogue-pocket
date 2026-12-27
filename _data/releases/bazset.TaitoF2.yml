@@ -1,0 +1,197 @@
+---
+- date: 2026-12-13 20:37:25.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c2ca71ea7eac860907fe5a3196b040149c9674b7/Taito_F2/Taito_F2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - taitof2
+      shortname: TaitoF2
+      description: Taito F2 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Taito_F2
+      version: 1.0.0
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Taito F2 Arcade Collection (Taito, 1988-1993)\r\nVersion 1.0.0 / P101 - 26
+    selectable sets\r\nPocket port: BAZSET. Based on MiSTer-devel Taito F2 by Martin
+    Donlon and contributors.\r\nFollow BAZSET: https://www.patreon.com/c/bazset\r\nHappy
+    Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-13 23:50:37.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/915b9154a0cbb621329cbf5bc2c7bdba00fad785/Taito_F2/Taito_F2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - taitof2
+      shortname: TaitoF2
+      description: Taito F2 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Taito_F2
+      version: 1.0.0
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Taito F2 Arcade Collection (Taito, 1988-1993)\r\nVersion 1.0.0 / P101 - 26
+    selectable sets\r\nPocket port: BAZSET. Based on MiSTer-devel Taito F2 by Martin
+    Donlon and contributors.\r\nFollow BAZSET: https://www.patreon.com/c/bazset\r\nHappy
+    Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-14 00:30:56.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bccfe5bd8637639b4de878b3dfbab7e23f4b267f/Taito_F2/Taito_F2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - taitof2
+      shortname: TaitoF2
+      description: Taito F2 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Taito_F2
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Taito F2 Arcade Collection (Taito, 1988-1993)\r\nVersion 1.0.0 / P101 - 26
+    selectable sets\r\nPocket port: BAZSET. Based on MiSTer-devel Taito F2 by Martin
+    Donlon and contributors.\r\nFollow BAZSET: https://www.patreon.com/c/bazset\r\nHappy
+    Gaming!\r\n\nCompatibility update 1.0.1: Cameltry (Japan), Dino Rex (Japan), Don
+    Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan),
+    Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken
+    (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve
+    (Japan), The Ninja Kids (Japan), Thunder Fox (Japan). Existing FPGA bitstream
+    unchanged. New ROMs are produced by the included Windows builder from your own
+    MAME archives. No game ROMs included.\n"
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Taito_F2/Taito_F2_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - taitof2
+      shortname: TaitoF2
+      description: Taito F2 Arcade Collection
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Taito_F2
+      version: 1.0.1
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "Taito F2 Arcade Collection (Taito, 1988-1993)\r\nVersion 1.0.0 / P101 - 26
+    selectable sets\r\nPocket port: BAZSET. Based on MiSTer-devel Taito F2 by Martin
+    Donlon and contributors.\r\nFollow BAZSET: https://www.patreon.com/c/bazset\r\nHappy
+    Gaming!\r\n\nCompatibility update 1.0.1: Cameltry (Japan), Dino Rex (Japan), Don
+    Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan),
+    Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken
+    (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve
+    (Japan), The Ninja Kids (Japan), Thunder Fox (Japan). Existing FPGA bitstream
+    unchanged. New ROMs are produced by the included Windows builder from your own
+    MAME archives. No game ROMs included.\n"
+  requires_license: false

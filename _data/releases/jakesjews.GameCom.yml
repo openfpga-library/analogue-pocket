@@ -1,0 +1,213 @@
+---
+- date: 2026-10-07 03:17:48.000000000 Z
+  download_url: https://github.com/jakesjews/Analogue_Pocket_GameCom/releases/download/v0.2.2/jakesjews.GameCom_0.2.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gamecom
+      shortname: GameCom
+      description: Tiger Game.com. MiSTer core by Kitrinx; Pocket port.
+      author: jakesjews
+      url: https://github.com/jakesjews/Analogue_Pocket_GameCom
+      version: 0.2.2
+      date_release: '2026-10-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge 1
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tgc
+      - bin
+    - name: External BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+      - bin
+      - tgc
+    - name: Cartridge 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tgc
+      - bin
+    - name: Console Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gamecom.sav
+      extensions:
+  updaters:
+  info: |
+    Game.com for Analogue Pocket
+    Original FPGA core: Kitrinx. Pocket port: jakesjews.
+    Needs the 256 KB external BIOS at Assets/gamecom/common/boot.rom.
+    L + D-pad: move touch cursor; R or L + A: touch.
+    Start: Pause. Select: Game.com Menu.
+    When the Game.com is off, press A, B, X, Y or Start to turn it on.
+  requires_license: false
+- date: 2026-10-21 05:10:53.000000000 Z
+  download_url: https://github.com/jakesjews/Analogue_Pocket_GameCom/releases/download/v0.3.3/jakesjews.GameCom_0.3.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - gamecom
+      shortname: GameCom
+      description: Tiger Game.com. MiSTer core by Kitrinx; Pocket port.
+      author: jakesjews
+      url: https://github.com/jakesjews/Analogue_Pocket_GameCom
+      version: 0.3.3
+      date_release: '2026-10-21'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge 1
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tgc
+      - bin
+    - name: External BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+      - bin
+      - tgc
+    - name: Cartridge 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tgc
+      - bin
+    - name: Console Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gamecom.sav
+      extensions:
+  updaters:
+  info: |
+    Game.com for Analogue Pocket
+    Original FPGA core: Kitrinx. Pocket port: jakesjews.
+    Needs the 256 KB external BIOS at Assets/gamecom/common/boot.rom.
+    L + D-pad: move touch cursor; R or L + A: touch.
+    Start: Pause. Select: Game.com Menu.
+    When the Game.com is off, press A, B, X, Y or Start to turn it on.
+    Link two Pockets with a Game Boy link cable for Compete.com two-player games.
+  requires_license: false
+- date: 2026-12-18 06:36:16.000000000 Z
+  download_url: https://github.com/jakesjews/Analogue_Pocket_GameCom/releases/download/v0.3.4/jakesjews.GameCom_0.3.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - gamecom
+      shortname: GameCom
+      description: Tiger Game.com. MiSTer core by Kitrinx; Pocket port.
+      author: jakesjews
+      url: https://github.com/jakesjews/Analogue_Pocket_GameCom
+      version: 0.3.4
+      date_release: '2026-12-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge 1
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tgc
+      - bin
+    - name: External BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+      - bin
+      - tgc
+    - name: Cartridge 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - tgc
+      - bin
+    - name: Console Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gamecom.sav
+      extensions:
+  updaters:
+  info: |
+    Game.com for Analogue Pocket
+    Original FPGA core: Kitrinx. Pocket port: jakesjews.
+    Needs the 256 KB external BIOS at Assets/gamecom/common/boot.rom.
+    L + D-pad: move touch cursor; R or L + A: touch.
+    Start: Pause. Select: Game.com Menu.
+    When the Game.com is off, press A, B, X, Y or Start to turn it on.
+    Link two Pockets with a Game Boy link cable for Compete.com two-player games.
+  requires_license: false

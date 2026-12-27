@@ -1,0 +1,130 @@
+---
+- date: 2026-04-02 01:40:41.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/d26e45195222fb3ebe8b2c02a4562382954661ee/Releases/coc.tumblep.zip
+  core:
+    metadata:
+      platform_ids:
+      - tumblep
+      shortname: tumblep
+      description: Tumble Pop FPGA Core
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2026-04-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-04-03 03:55:34.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/78f462c75807dc825a557a8dce9513f0750cc933/Releases/coc.tumblep.zip
+  core:
+    metadata:
+      platform_ids:
+      - tumblep
+      shortname: tumblep
+      description: Tumble Pop FPGA Core
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.1
+      date_release: '2026-04-01'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-31 20:13:25.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/b69d6b01b70efa130c39832070a79ec538d6dad7/Releases/coc.tumblep.zip
+  core:
+    metadata:
+      platform_ids:
+      - tumblep
+      shortname: tumblep
+      description: DECO-16 Platform
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.4
+      date_release: '2026-07-29'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

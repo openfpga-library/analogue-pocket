@@ -1,0 +1,157 @@
+---
+- date: 2026-10-22 14:51:35.000000000 Z
+  download_url: https://github.com/auricom79/openfpga-openice/releases/download/v0.1.0-test.4/auricom79.OpenIce_0.1.0-test.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - openice
+      shortname: OpenIce
+      description: NHL Open Ice - experimental Pocket port.
+      author: auricom79
+      url: https://github.com/auricom79/openfpga-openice
+      version: 0.1.0-test.4
+      date_release: '2026-10-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-program.bin
+      extensions:
+      - bin
+    - name: Graphics
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-graphics.bin
+      extensions:
+      - bin
+    - name: DCS Sound
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-sound.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-22 14:58:38.000000000 Z
+  download_url: https://github.com/auricom79/openfpga-openice/releases/download/v0.1.0-test.4.1/auricom79.OpenIce_0.1.0-test.4.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - openice
+      shortname: OpenIce
+      description: NHL Open Ice - experimental Pocket port.
+      author: auricom79
+      url: https://github.com/auricom79/openfpga-openice
+      version: 0.1.0-test.4.1
+      date_release: '2026-10-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-program.bin
+      extensions:
+      - bin
+    - name: Graphics
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-graphics.bin
+      extensions:
+      - bin
+    - name: DCS Sound
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-sound.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-10-25 09:10:12.000000000 Z
+  download_url: https://github.com/auricom79/openfpga-openice/releases/download/v0.1.0-test.5/auricom79.OpenIce_0.1.0-test.5.zip
+  core:
+    metadata:
+      platform_ids:
+      - openice
+      shortname: OpenIce
+      description: NHL Open Ice - experimental Pocket port.
+      author: auricom79
+      url: https://github.com/auricom79/openfpga-openice
+      version: 0.1.0-test.5
+      date_release: '2026-10-25'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Program
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-program.bin
+      extensions:
+      - bin
+    - name: Graphics
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-graphics.bin
+      extensions:
+      - bin
+    - name: DCS Sound
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: openice-sound.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false

@@ -1,0 +1,121 @@
+---
+- date: 2026-09-26 18:04:42.000000000 Z
+  download_url: https://github.com/RndMnkIII/MiraxPocket/releases/download/0.2/RndMnkIII.MiraxPocket_0.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - mirax
+      - analogizer
+      shortname: MiraxPocket
+      description: Mirax Arcade core for the Pocket
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: '0.2'
+      date_release: '2026-09-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Mirax ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: "Mirax Pocket Core\n=================\n\nThis core is a completely experimental
+    project employing a hybrid method for \nFPGA implementation. Given the game's
+    rarity, obtaining an original PCB is \nvirtually impossible, so alternative sources
+    must be sought to infer its \noperation. \nWe are starting with the MAME driver's
+    C++ code and existing HDL implementations \nof both the Z80 processor and the
+    two GI AY-3-8912 sound chips. High-resolution \nimages of both sides of the PCB
+    are available to help trace the circuit paths \nbetween the ICs and infer the
+    system's functionality. This process will be \niterative and AI-assisted."
+  requires_license: false
+- date: 2026-09-26 19:05:49.000000000 Z
+  download_url: https://github.com/RndMnkIII/MiraxPocket/releases/download/0.3/RndMnkIII.MiraxPocket_0.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - mirax
+      - analogizer
+      shortname: MiraxPocket
+      description: Mirax Arcade core for the Pocket
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: '0.3'
+      date_release: '2026-09-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Mirax ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: "Mirax Pocket Core\n=================\n\nThis core is a completely experimental
+    project employing a hybrid method for \nFPGA implementation. Given the game's
+    rarity, obtaining an original PCB is \nvirtually impossible, so alternative sources
+    must be sought to infer its \noperation. \nWe are starting with the MAME driver's
+    C++ code and existing HDL implementations \nof both the Z80 processor and the
+    two GI AY-3-8912 sound chips. High-resolution \nimages of both sides of the PCB
+    are available to help trace the circuit paths \nbetween the ICs and infer the
+    system's functionality. This process will be \niterative and AI-assisted."
+  requires_license: false

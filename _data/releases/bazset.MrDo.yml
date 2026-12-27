@@ -1,0 +1,106 @@
+---
+- date: 2026-12-12 19:00:42.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/6ea68c720cb8a98ac49f05b2d905da9b4d34797d/Mr_Do/MrDo_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - mrdo
+      shortname: MrDo
+      description: Mr. Do! (Universal, 1982)
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: mrdo.rom
+      extensions:
+      - rom
+  updaters:
+  info: "Mr. Do! (Universal, 1982)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\n\r\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-12 20:04:21.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/3ef7265f1ea0796ec4e70e06757b6d6f18ea26d7/Mr_Do/MrDo_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - mrdo
+      shortname: MrDo
+      description: Mr. Do! (Universal, 1982)
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: mrdo.rom
+      extensions:
+      - rom
+  updaters:
+  info: "Mr. Do! (Universal, 1982)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\n\r\nHappy Gaming!\r\n"
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mr_Do/MrDo_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - mrdo
+      shortname: MrDo
+      description: Mr. Do! (Universal, 1982)
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.0
+      date_release: '2026-12-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: mrdo.rom
+      extensions:
+      - rom
+  updaters:
+  info: "Mr. Do! (Universal, 1982)\r\nFollow me:\r\nPatreon: https://www.patreon.com/bazset\r\nX:
+    https://x.com/bazset_\r\n\r\nHappy Gaming!\r\n"
+  requires_license: false

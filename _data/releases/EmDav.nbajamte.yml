@@ -1,0 +1,157 @@
+---
+- date: 2026-12-08 07:10:57.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Midway-TUnit/releases/download/v1.0.0/nbajamte-Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - nbajamte
+      shortname: nbajamte
+      description: NBA Jam Tournament Edition for Analogue Pocket
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Midway-TUnit
+      version: 0.1.0
+      date_release: '2026-12-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: CMOS
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-08 07:26:57.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Midway-TUnit/releases/download/v1.0.1/nbajamte-Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - nbajamte
+      shortname: nbajamte
+      description: NBA Jam Tournament Edition for Analogue Pocket
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Midway-TUnit
+      version: 1.0.1
+      date_release: '2026-12-08'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: CMOS
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-12-20 16:45:59.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Midway-TUnit/releases/download/v1.0.2/nbajamte-Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - nbajamte
+      shortname: nbajamte
+      description: NBA Jam Tournament Edition for Analogue Pocket
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Midway-TUnit
+      version: 1.0.2
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: CMOS
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

@@ -1,0 +1,177 @@
+---
+- date: 2026-12-08 22:55:12.000000000 Z
+  download_url: https://github.com/alfatreze/SpectrumDeck/releases/download/v1.0.0/alfatreze.SpectrumDeck_1.0.0_2026-12-08.zip
+  core:
+    metadata:
+      platform_ids:
+      - spectrumdeck
+      shortname: SpectrumDeck
+      description: ZX Spectrum core with Cover UI & PicoRV32 Companion
+      author: alfatreze
+      url: https://github.com/alfatreze/SpectrumDeck
+      version: 1.0.0
+      date_release: '2026-12-08'
+    framework:
+      version_required: '2.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: " Disk"
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - trd
+      - img
+      - dsk
+      - mgt
+    - name: " Tape"
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - tap
+      - csw
+      - tzx
+    - name: " Snapshot"
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - z80
+      - sna
+    - name: " DivMMC"
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - vhd
+    - name: ROM
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: boot.rom
+      extensions:
+      - rom
+    - name: CFG
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - cfg
+    - name: Library Index
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: index.bin
+      extensions:
+      - bin
+    - name: Cover Artwork
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: artwork.bin
+      extensions:
+      - bin
+    - name: Font 12R
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-12-regular.bin
+      extensions:
+      - bin
+    - name: Font 12B
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-12-bold.bin
+      extensions:
+      - bin
+    - name: Font 14B
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-14-bold.bin
+      extensions:
+      - bin
+    - name: Font 20B
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: tamzen-20-bold.bin
+      extensions:
+      - bin
+    - name: Control Saves
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: controls.sav
+      extensions:
+      - sav
+    - name: Boot Splash
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: splash.bin
+      extensions:
+      - bin
+    - name: Quick Save
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ''
+      extensions:
+      - ss0
+  updaters:
+    previous: []
+    declare_ai: []
+  info: |
+    SpectrumDeck (1.0.0)
+    Author: alfatreze
+
+    * 320x288 Cover-Art Library, Action Tray, Virtual Keyboard & Per-Game Settings
+    * Multi-Tape Swap, Hardware Save States / Memories & Sleep/Wake support
+    * 16 Screen FX (2x Scalers/CRT/PAL/Phosphor) & 14 Audio FX (x3 Strengths, Pocket Spk), ULA+ & 48K/128K/+2A/+3/Pentagon
+    * Supports TAP / TZX / Z80 / SNA with non-blocking boot.rom recovery
+    * Durable dual-gen A/B controls & per-game overrides saved to controls.sav
+  requires_license: false

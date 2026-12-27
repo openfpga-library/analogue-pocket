@@ -11,15 +11,11 @@ categories: ["Analogue Pocket"]
   <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
     {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
 
-    {%- assign releases = "" | split: "" -%}
-    {%- for core in site.data.cores -%}
-      {%- assign releases = releases | push: core[1].releases.last -%}
-    {%- endfor -%}
-    {%- assign releases = releases | sort: "date" | reverse -%}
+    {%- include sorted_cores.html -%}
 
     {%- assign platform_ids = "" | split: "" -%}
-    {%- for release in releases -%}
-      {%- assign platform_ids = platform_ids | concat: release.core.metadata.platform_ids -%}
+    {%- for core in sorted_cores -%}
+      {%- assign platform_ids = platform_ids | concat: core.platform_ids -%}
     {%- endfor -%}
     {%- assign platform_ids = platform_ids | uniq -%}
 
@@ -40,8 +36,8 @@ categories: ["Analogue Pocket"]
       {%- for platform in category_platform.items -%}
         {%- assign platform_id = platform[0] -%}
 
-        {%- assign latest_release = releases | where_exp: "item", "item.core.metadata.platform_ids contains platform_id" | first -%}
-        {%- assign release_date = latest_release.date | date_to_xmlschema -%}
+        {%- assign latest_core = sorted_cores | where_exp: "item", "item.platform_ids contains platform_id" | first -%}
+        {%- assign release_date = latest_core.date | date_to_xmlschema -%}
         {%- if release_date > latest_date -%}
           {%- assign latest_date = release_date -%}
           {%- assign latest_platform = platform_id -%}

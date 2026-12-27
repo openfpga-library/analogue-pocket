@@ -1,0 +1,78 @@
+---
+- date: 2026-09-14 11:44:02.000000000 Z
+  download_url: https://github.com/harpmudd/HarpMudd.berzerk/releases/download/v1.1.0/HarpMudd.Berzerk_1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - berzerk
+      shortname: Berzerk
+      description: Berzerk (Stern, 1980)
+      author: HarpMudd
+      url: https://github.com/harpmudd/HarpMudd.berzerk
+      version: 1.1.0
+      date_release: '2026-09-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Berzerk ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-09-14 20:52:25.000000000 Z
+  download_url: https://github.com/harpmudd/HarpMudd.berzerk/releases/download/v1.1.1/HarpMudd.Berzerk_1.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - berzerk
+      shortname: Berzerk
+      description: Berzerk (Stern, 1980)
+      author: HarpMudd
+      url: https://github.com/harpmudd/HarpMudd.berzerk
+      version: 1.1.1
+      date_release: '2026-09-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game Definition
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

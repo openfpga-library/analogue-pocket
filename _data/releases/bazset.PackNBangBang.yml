@@ -1,0 +1,121 @@
+---
+- date: 2026-12-09 21:35:28.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/60185c3470305df93801d522c20c862cd8dba15d/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - packbang
+      shortname: PackNBangBang
+      description: Pack n Bang Bang arcade hardware
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.1
+      date_release: '2026-12-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Pack Bang ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: packbang.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Pack'n Bang Bang (Kaneko, 1994)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-12 05:14:51.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/167755a2fd5ea0244f987938bca921bde40b3624/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - packbang
+      shortname: PackNBangBang
+      description: Pack n Bang Bang arcade hardware
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.1
+      date_release: '2026-12-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Pack Bang ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: packbang.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Pack'n Bang Bang (Kaneko, 1994)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - packbang
+      shortname: PackNBangBang
+      description: Pack n Bang Bang arcade hardware
+      author: bazset
+      url: https://github.com/bazset
+      version: 1.0.1
+      date_release: '2026-12-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Pack Bang ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: packbang.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Pack'n Bang Bang (Kaneko, 1994)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false

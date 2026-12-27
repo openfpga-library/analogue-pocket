@@ -1,0 +1,331 @@
+---
+- date: 2026-12-13 18:16:40.000000000 Z
+  download_url: https://github.com/RndMnkIII/AnalogizerToolbox/releases/download/1.0.0/RndMnkIII.AnalogizerToolbox.zip
+  core:
+    metadata:
+      platform_ids:
+      - analogizertool
+      - analogizer
+      - jtpatreon
+      shortname: AnalogizerToolbox
+      description: Analogizer settings and controller/video tests
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: 1.0.0
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Analogizer
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+    - name: Jotego CRT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 2
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Analogizer Toolbox
+
+    Creates the Analogizer settings files:
+    analogizer.bin and jtcores crtcfg.bin.
+
+    L,R: change tab    UP,DOWN: move
+    A: select          START: save
+    SELECT: show the saved settings
+    PADS: test the controllers
+    CRT: test video modes and timings
+  requires_license: false
+- date: 2026-12-15 15:09:05.000000000 Z
+  download_url: https://github.com/RndMnkIII/AnalogizerToolbox/releases/download/v1.0.2/RndMnkIII.AnalogizerToolbox.zip
+  core:
+    metadata:
+      platform_ids:
+      - analogizertool
+      - analogizer
+      - jtpatreon
+      shortname: AnalogizerToolbox
+      description: Analogizer settings and controller/video tests
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: 1.0.2
+      date_release: '2026-12-15'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Analogizer
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+    - name: Jotego CRT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 2
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Analogizer Toolbox
+
+    Creates the Analogizer settings files:
+    analogizer.bin and jtcores crtcfg.bin.
+
+    L,R: change tab    UP,DOWN: move
+    A: select          START: save
+    SELECT: show the saved settings
+    PADS: test the controllers
+    CRT: test video modes and timings
+  requires_license: false
+- date: 2026-12-15 19:27:53.000000000 Z
+  download_url: https://github.com/RndMnkIII/AnalogizerToolbox/releases/download/v1.0.3/RndMnkIII.AnalogizerToolbox.zip
+  core:
+    metadata:
+      platform_ids:
+      - analogizertool
+      - analogizer
+      - jtpatreon
+      shortname: AnalogizerToolbox
+      description: Analogizer settings and controller/video tests
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: 1.0.3
+      date_release: '2026-12-15'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Analogizer
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+    - name: Jotego CRT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 2
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Analogizer Toolbox
+
+    Creates the Analogizer settings files:
+    analogizer.bin and jtcores crtcfg.bin.
+
+    L,R: change tab    UP,DOWN: move
+    A: select          START: save
+    SELECT: show the saved settings
+    PADS: test the controllers
+    CRT: test video modes and timings
+  requires_license: false
+- date: 2026-12-16 08:33:26.000000000 Z
+  download_url: https://github.com/RndMnkIII/AnalogizerToolbox/releases/download/v1.0.4/RndMnkIII.AnalogizerToolbox.zip
+  core:
+    metadata:
+      platform_ids:
+      - analogizertool
+      - analogizer
+      - jtpatreon
+      shortname: AnalogizerToolbox
+      description: Analogizer settings and controller/video tests
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: 1.0.4
+      date_release: '2026-12-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Analogizer
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+    - name: Jotego CRT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 2
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Analogizer Toolbox
+
+    Creates the Analogizer settings files:
+    analogizer.bin and jtcores crtcfg.bin.
+
+    L,R: change tab    UP,DOWN: move
+    A: select          START: save
+    SELECT: show the saved settings
+    PADS: test the controllers
+    CRT: test video modes and timings
+  requires_license: false
+- date: 2026-12-16 21:29:17.000000000 Z
+  download_url: https://github.com/RndMnkIII/AnalogizerToolbox/releases/download/v1.0.5/RndMnkIII.AnalogizerToolbox.zip
+  core:
+    metadata:
+      platform_ids:
+      - analogizertool
+      - analogizer
+      - jtpatreon
+      shortname: AnalogizerToolbox
+      description: Analogizer settings and controller/video tests
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: 1.0.5
+      date_release: '2026-12-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Analogizer
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+    - name: Jotego CRT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 2
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Analogizer Toolbox
+
+    Creates the Analogizer settings files:
+    analogizer.bin and jtcores crtcfg.bin.
+
+    L,R: change tab    UP,DOWN: move
+    A: select          START: save
+    SELECT: show the saved settings
+    PADS: test the controllers
+    CRT: test video modes and timings
+  requires_license: false
+- date: 2026-12-19 19:07:54.000000000 Z
+  download_url: https://github.com/RndMnkIII/AnalogizerToolbox/releases/download/v1.0.6/RndMnkIII.AnalogizerToolbox.zip
+  core:
+    metadata:
+      platform_ids:
+      - analogizertool
+      - analogizer
+      - jtpatreon
+      shortname: AnalogizerToolbox
+      description: Analogizer settings and controller/video tests
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII
+      version: 1.0.6
+      date_release: '2026-12-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Analogizer
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+    - name: Jotego CRT
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 2
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Analogizer Toolbox
+
+    Creates the Analogizer settings files:
+    analogizer.bin and jtcores crtcfg.bin.
+
+    L,R: change tab    UP,DOWN: move
+    A: select          START: save
+    SELECT: show the saved settings
+    PADS: test the controllers
+    CRT: test video modes and timings
+  requires_license: false

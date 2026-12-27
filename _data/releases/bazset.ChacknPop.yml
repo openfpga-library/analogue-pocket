@@ -1,0 +1,161 @@
+---
+- date: 2026-12-09 04:16:42.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ea85a7fb6303ca1fd4c5255aee7555f8ba0c3952/Chack_n_Pop/ChacknPop_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - chaknpop
+      shortname: ChacknPop
+      description: Chack'n Pop (Taito, 1983)
+      author: bazset
+      url: https://github.com/bazset
+      version: B01
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ChacknPop ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chaknpop.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Chack'n Pop (Taito, 1983)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-09 13:42:48.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c046b51e92c1efda04157181f9e3fba67b42af59/Chack_n_Pop/ChacknPop_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - chaknpop
+      shortname: ChacknPop
+      description: Chack'n Pop (Taito, 1983)
+      author: bazset
+      url: https://github.com/bazset
+      version: B01
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ChacknPop ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chaknpop.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Chack'n Pop (Taito, 1983)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-12 05:14:51.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/167755a2fd5ea0244f987938bca921bde40b3624/Chack_n_Pop/ChacknPop_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - chaknpop
+      shortname: ChacknPop
+      description: Chack'n Pop (Taito, 1983)
+      author: bazset
+      url: https://github.com/bazset
+      version: B01
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ChacknPop ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chaknpop.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Chack'n Pop (Taito, 1983)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Chack_n_Pop/ChacknPop_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - chaknpop
+      shortname: ChacknPop
+      description: Chack'n Pop (Taito, 1983)
+      author: bazset
+      url: https://github.com/bazset
+      version: B01
+      date_release: '2026-12-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ChacknPop ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: chaknpop.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Chack'n Pop (Taito, 1983)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false

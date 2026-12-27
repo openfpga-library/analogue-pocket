@@ -1,0 +1,109 @@
+---
+- date: 2026-12-14 03:31:51.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/9c0c893eed4d3890b6ca02cad31f80b67f90a541/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - galaxianhw
+      shortname: GalaxianHardware
+      description: Galaxian Hardware - 23 Game Sets
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.0
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: BAZSET Galaxian Hardware 1.0.0 (P117) - 23 selectable game sets, 21 named
+    titles. Shared original-board hardware family. A Fire, B Action, Start, Select
+    Coin, R Pause. Happy Gaming!
+  requires_license: false
+- date: 2026-12-14 05:47:24.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fef932e81150fc3d2235a77d51f1642be8a3633f/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - galaxianhw
+      shortname: GalaxianHardware
+      description: Galaxian Hardware - 23 Game Sets
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: BAZSET Galaxian Hardware 1.0.0 (P117) - 23 selectable game sets, 21 named
+    titles. Shared original-board hardware family. A Fire, B Action, Start, Select
+    Coin, R Pause. Happy Gaming!
+  requires_license: false
+- date: 2026-12-19 13:14:20.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - galaxianhw
+      shortname: GalaxianHardware
+      description: Galaxian Hardware - 23 Game Sets
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: false
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: BAZSET Galaxian Hardware 1.0.0 (P117) - 23 selectable game sets, 21 named
+    titles. Shared original-board hardware family. A Fire, B Action, Start, Select
+    Coin, R Pause. Happy Gaming!
+  requires_license: false

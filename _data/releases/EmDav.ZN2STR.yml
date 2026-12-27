@@ -1,0 +1,75 @@
+---
+- date: 2026-12-20 14:58:19.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN2/releases/download/v0.1.0/EmDav-Capcom-ZN2-Pocket-v0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - zn2str
+      shortname: ZN2STR
+      description: Capcom ZN-2 (COH-3002C) | Pocket port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN2
+      version: 0.1.0
+      date_release: '2026-12-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: strider2.rom
+      extensions:
+      - rom
+  updaters:
+  info: "Capcom ZN-2 (COH-3002C)\r\nEmDav  |  v0.1.0\r\nSelect adds credit. Start
+    begins play. L2 pauses.\r\nQSound DSP16A + 24-channel SPU voice decoder.\r\nUse
+    Test Mode + Soft Reset to adjust game settings.\r\nBased on ZN MiSTer by XelaNotPu
+    & PSX by Laxer3A. GPL-3.0.\r\n"
+  requires_license: false
+- date: 2026-12-20 16:46:51.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN2/releases/download/v0.1.1/EmDav-Capcom-ZN2-Pocket-v0.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - zn2str
+      shortname: ZN2STR
+      description: Capcom ZN-2 (COH-3002C) | Pocket port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN2
+      version: 0.1.1
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: strider2.rom
+      extensions:
+      - rom
+  updaters:
+  info: "Capcom ZN-2 (COH-3002C)\r\nEmDav  |  v0.1.0\r\nSelect adds credit. Start
+    begins play. L2 pauses.\r\nQSound DSP16A + 24-channel SPU voice decoder.\r\nUse
+    Test Mode + Soft Reset to adjust game settings.\r\nBased on ZN MiSTer by XelaNotPu
+    & PSX by Laxer3A. GPL-3.0.\r\n"
+  requires_license: false

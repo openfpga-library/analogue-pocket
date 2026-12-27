@@ -1,0 +1,1211 @@
+---
+- date: 2026-03-13 19:32:34.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.1.1/mincer_ray.GBA_0.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.1.1
+      date_release: '2026-03-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-03-14 03:43:21.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.1.2/mincer_ray.GBA_0.1.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.1.2
+      date_release: '2026-03-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-03-14 23:54:10.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.1.4/mincer_ray.GBA_0.1.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.1.4
+      date_release: '2026-03-14'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-03-16 14:29:38.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.1.5/mincer_ray.GBA_0.1.5.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.1.5
+      date_release: '2026-03-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-03-16 23:13:53.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.1.6/mincer_ray.GBA_0.1.6.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.1.6
+      date_release: '2026-03-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-03-17 23:07:42.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.1.7/mincer_ray.GBA_0.1.7.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.1.7
+      date_release: '2026-03-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-03-21 13:09:05.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.2.0/mincer_ray.GBA_0.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.2.0
+      date_release: '2026-03-21'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-03-28 16:23:32.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.3.0/mincer_ray.GBA_0.3.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.3.0
+      date_release: '2026-03-28'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-04-09 14:34:22.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.4.0/mincer_ray.GBA_0.4.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.4.0
+      date_release: '2026-04-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-06-05 19:14:38.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.5.0/mincer_ray.GBA_0.5.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.5.0
+      date_release: '2026-06-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-06-12 17:04:18.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.6.0/mincer_ray.GBA_0.6.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.6.0
+      date_release: '2026-06-12'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-06-16 18:10:17.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.6.1/mincer_ray.GBA_0.6.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.6.1
+      date_release: '2026-06-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-06-16 21:40:07.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.6.2/mincer_ray.GBA_0.6.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.6.2
+      date_release: '2026-06-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-09-11 16:19:53.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.7.0/mincer_ray.GBA_0.7.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.7.0
+      date_release: '2026-09-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-09-24 18:41:12.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.7.1/mincer_ray.GBA_0.7.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.7.1
+      date_release: '2026-09-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-09-27 17:46:13.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v0.8.0/mincer_ray.GBA_0.8.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance with RTC. Active development, check the README
+        for more feature info.
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 0.8.0
+      date_release: '2026-09-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: RTC
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rtc
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-10-07 20:11:32.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v1.0.0/mincer_ray.GBA_1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance with RTC. Active development, check the README
+        for more feature info.
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 1.0.0
+      date_release: '2026-10-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: RTC
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rtc
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-10-25 17:52:16.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v1.0.1/mincer_ray.GBA_1.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance with RTC. Active development, check the README
+        for more feature info.
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 1.0.1
+      date_release: '2026-10-25'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: RTC
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rtc
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-11-28 08:29:53.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v1.1.0/mincer_ray.GBA_1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance with RTC. Active development, check the README
+        for more feature info.
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 1.1.0
+      date_release: '2026-11-28'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: RTC
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rtc
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributers.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false
+- date: 2026-12-19 22:45:53.000000000 Z
+  download_url: https://github.com/mincer-ray/openfpga-GBA/releases/download/v2.0.0/mincer_ray.GBA_2.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - gba
+      shortname: GBA
+      description: Game Boy Advance with RTC. Active development, check the README
+        for more feature info.
+      author: mincer_ray
+      url: https://github.com/mincer-ray/openfpga-GBA
+      version: 2.0.0
+      date_release: '2026-12-19'
+    framework:
+      version_required: '1.2'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - name: BIOS
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - name: RTC
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rtc
+  updaters:
+  info: |
+    Port by mincer_ray. Original core GBA_MiSTer by various contributors.
+
+    Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.
+
+    Licensed under GPL-2.0
+  requires_license: false

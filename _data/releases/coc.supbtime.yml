@@ -1,0 +1,44 @@
+---
+- date: 2026-08-02 01:32:51.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/2b34029904a2868f5fe422233c18e12b6448bbb8/Releases/coc.supbtime.zip
+  core:
+    metadata:
+      platform_ids:
+      - supbtime
+      shortname: supbtime
+      description: DECO-16 Platform
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2026-07-31'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

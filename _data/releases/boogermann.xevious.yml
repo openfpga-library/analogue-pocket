@@ -1,0 +1,54 @@
+---
+- date: 2022-09-25 04:12:15.000000000 Z
+  download_url: https://github.com/opengateware/arcade-xevious/releases/download/0.1.0/boogermann.xevious_pocket-0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - xevious
+      shortname: xevious
+      description: Xevious is a shoot 'em up video game franchise published by Bandai
+        Namco Entertainment
+      author: boogermann
+      url: https://github.com/opengateware/arcade-xevious
+      version: 0.1.0
+      date_release: '2022-09-10'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: 'Xevious (pronounced ''zeevious'') is a vertically-scrolling shoot-em-up in
+    which the player pilots the heavily-armed ''Solvalou'' combat ship and must destroy
+    the evil Xevious forces trying to take over the planet. The Solvalou is equipped
+    with two weapon systems; the forwards-firing "air zapper" for shooting air-based
+    enemies and ''blaster bombs'', for destroying ground-based enemies. To enable
+    accurate targetting of the air-to-ground blaster bombs, a white and blue targeting
+    indicator is situated in front of the Solvalou. This flashes when an enemy is
+    in its sights.
+
+    '
+  requires_license: false

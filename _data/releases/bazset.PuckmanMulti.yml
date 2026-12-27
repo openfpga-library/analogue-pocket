@@ -1,0 +1,99 @@
+---
+- date: 2026-12-23 22:54:19.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/50d223ee2f9c962091a927ecc60d0d334b250caf/Puckman_Multi/Puckman_Multi_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - pacman_bf
+      shortname: PuckmanMulti
+      description: Puckman Multi - Pac-Man hardware multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.1.0
+      date_release: '2026-12-23'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Puckman Multi - 159 games on Pac-Man hardware
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- date: 2026-12-23 23:49:26.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/309da3bf0118d336d09aaad6d7090fa308bdc651/Puckman_Multi/Puckman_Multi_Pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - pacman_bf
+      shortname: PuckmanMulti
+      description: Puckman Multi - Pac-Man hardware multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.1.1
+      date_release: '2026-12-23'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Arcade ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Puckman Multi - 159 games on Pac-Man hardware
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false

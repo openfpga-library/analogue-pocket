@@ -1,0 +1,241 @@
+---
+- date: 2026-11-19 19:37:36.000000000 Z
+  download_url: https://github.com/bertrandom/skyroads-pocket/releases/download/v0.2.0/bertrandom.SkyRoads_0.2.0_2026-11-17.zip
+  core:
+    metadata:
+      platform_ids:
+      - skyroads
+      shortname: SkyRoads
+      description: SkyRoads from its decompilation, on a RISC-V CPU in the FPGA
+      author: bertrandom
+      url: https://skyroads.org
+      version: 0.2.0
+      date_release: '2026-11-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_fw.bin
+      extensions:
+    - name: Game data
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_data.bin
+      extensions:
+    - name: Progress
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    SkyRoads (c) 1993 Bluemoon Interactive, freeware: the full game is a free
+    download from http://www.bluemoon.ee/history/skyroads/index.html
+
+    The game's own code, from the decompilation at https://skyroads.org,
+    compiled for a RISC-V CPU that runs in the FPGA, with the VGA screen, the
+    AdLib (an OPL2), the Sound Blaster's samples and the PC speaker as hardware
+    next to it.  The game's files are included.
+
+    Controls: d-pad steer / accelerate / brake; A, B or Y jump (Enter in the
+    menus); Start Enter; X or Select Esc.
+  requires_license: false
+- date: 2026-11-19 19:55:40.000000000 Z
+  download_url: https://github.com/bertrandom/skyroads-pocket/releases/download/v0.2.1/bertrandom.SkyRoads_0.2.1_2026-11-19.zip
+  core:
+    metadata:
+      platform_ids:
+      - skyroads
+      shortname: SkyRoads
+      description: SkyRoads from its decompilation, on a RISC-V CPU in the FPGA
+      author: bertrandom
+      url: https://skyroads.org
+      version: 0.2.1
+      date_release: '2026-11-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_fw.bin
+      extensions:
+    - name: Game data
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_data.bin
+      extensions:
+    - name: Progress
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    SkyRoads (c) 1993 Bluemoon Interactive, freeware: the full game is a free
+    download from http://www.bluemoon.ee/history/skyroads/index.html
+
+    The game's own code, from the decompilation at https://skyroads.org,
+    compiled for a RISC-V CPU that runs in the FPGA, with the VGA screen, the
+    AdLib (an OPL2), the Sound Blaster's samples and the PC speaker as hardware
+    next to it.  The game's files are included.
+
+    Controls: d-pad steer / accelerate / brake; A, B or Y jump (Enter in the
+    menus); Start Enter; X or Select Esc.
+  requires_license: false
+- date: 2026-11-20 01:23:10.000000000 Z
+  download_url: https://github.com/bertrandom/skyroads-pocket/releases/download/v0.2.2/bertrandom.SkyRoads_0.2.2_2026-11-19.zip
+  core:
+    metadata:
+      platform_ids:
+      - skyroads
+      shortname: SkyRoads
+      description: SkyRoads from its decompilation, on a RISC-V CPU in the FPGA
+      author: bertrandom
+      url: https://skyroads.org
+      version: 0.2.2
+      date_release: '2026-11-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_fw.bin
+      extensions:
+    - name: Game data
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_data.bin
+      extensions:
+    - name: Progress
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    SkyRoads (c) 1993 Bluemoon Interactive, freeware: the full game is a free
+    download from http://www.bluemoon.ee/history/skyroads/index.html
+
+    The game's own code, from the decompilation at https://skyroads.org,
+    compiled for a RISC-V CPU that runs in the FPGA, with the VGA screen, the
+    AdLib (an OPL2), the Sound Blaster's samples and the PC speaker as hardware
+    next to it.  The game's files are included.
+
+    Controls: d-pad steer / accelerate / brake; A, B or Y jump (Enter in the
+    menus); Start Enter; X or Select Esc.
+  requires_license: false
+- date: 2026-11-24 15:58:58.000000000 Z
+  download_url: https://github.com/bertrandom/skyroads-pocket/releases/download/v0.2.3/bertrandom.SkyRoads_0.2.3_2026-11-24.zip
+  core:
+    metadata:
+      platform_ids:
+      - skyroads
+      shortname: SkyRoads
+      description: SkyRoads from its decompilation, on a RISC-V CPU in the FPGA
+      author: bertrandom
+      url: https://skyroads.org
+      version: 0.2.3
+      date_release: '2026-11-24'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Firmware
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_fw.bin
+      extensions:
+    - name: Game data
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads_data.bin
+      extensions:
+    - name: Progress
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: skyroads.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    SkyRoads (c) 1993 Bluemoon Interactive, freeware: the full game is a free
+    download from http://www.bluemoon.ee/history/skyroads/index.html
+
+    The game's own code, from the decompilation at https://skyroads.org,
+    compiled for a RISC-V CPU that runs in the FPGA, with the VGA screen, the
+    AdLib (an OPL2), the Sound Blaster's samples and the PC speaker as hardware
+    next to it.  The game's files are included.
+
+    Controls: d-pad steer / accelerate / brake; A, B or Y jump (Enter in the
+    menus); Start Enter; X or Select Esc.
+  requires_license: false

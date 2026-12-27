@@ -1,0 +1,2 @@
+{%- comment -%}Assigns `sorted_cores`: the summary of every core, most recently released first. `where_exp` is used to turn the data hash into an array of its values.{%- endcomment -%}
+{%- assign sorted_cores = site.data.cores | where_exp: "core", "core.id" | sort: "date" | reverse -%}

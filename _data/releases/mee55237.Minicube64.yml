@@ -1,0 +1,106 @@
+---
+- date: 2026-10-24 16:29:15.000000000 Z
+  download_url: https://github.com/mee55237/openfpga-minicube64/releases/download/1.0.0/openfpga-minicube64-1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - minicube64
+      shortname: Minicube64
+      description: Minicube64 for the Analogue Pocket
+      author: mee55237
+      url: https://github.com/mee55237/openFPGA-minicube64
+      version: 1.0.0
+      date_release: '2026-10-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mc64
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-11-04 04:42:10.000000000 Z
+  download_url: https://github.com/mee55237/openfpga-minicube64/releases/download/1.01/openfpga-minicube64-1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - minicube64
+      shortname: Minicube64
+      description: Minicube64 for the Analogue Pocket
+      author: mee55237
+      url: https://github.com/mee55237/openFPGA-minicube64
+      version: 1.0.1
+      date_release: '2026-11-4'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mc64
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-11-08 18:35:00.000000000 Z
+  download_url: https://github.com/mee55237/openfpga-minicube64/releases/download/v1.0.2/openfpga-minicube64-1.0.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - minicube64
+      shortname: Minicube64
+      description: Minicube64 for the Analogue Pocket
+      author: mee55237
+      url: https://github.com/mee55237/openFPGA-minicube64
+      version: 1.0.2
+      date_release: '2026-11-9'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - mc64
+      - bin
+  updaters:
+  info:
+  requires_license: false

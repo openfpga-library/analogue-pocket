@@ -1,0 +1,44 @@
+---
+- date: 2026-07-28 20:27:07.000000000 Z
+  download_url: https://github.com/harpmudd/HarpMudd.shollow/releases/download/v1.1.0/HarpMudd.Shollow_v1.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - shollow
+      shortname: Shollow
+      description: Satan's Hollow (Bally Midway, 1982)
+      author: HarpMudd
+      url: https://github.com/harpmudd/HarpMudd.shollow
+      version: 1.1.0
+      date_release: '2026-07-11'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game Definition
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: Satan's Hollow ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

@@ -1,0 +1,48 @@
+---
+- date: 2022-11-08 08:13:40.000000000 Z
+  download_url: https://github.com/spiritualized1997/openFPGA-Channel-F/releases/download/1.0.0/Spiritualized_ChannelF_1.0.0_2022_11_08.zip
+  core:
+    metadata:
+      platform_ids:
+      - channel_f
+      shortname: ChannelF
+      description: Channel F core
+      author: Spiritualized
+      url: ''
+      version: 1.0.0
+      date_release: '2022-10-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Channel F BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: cfbios.bin
+      extensions:
+      - bin
+  updaters:
+  info: "Spiritualized Channel F\r\n\r\nEnjoy Channel F with this core.\r\n\r\nTo
+    use it, you must place the 2048 byte Channel F BIOS named \"cfbios.bin\" here:\r\n\r\n/assets/channel_f/common/cfbios.bin\r\n\r\nA
+    file named \"play bios games.bin\" has been included if you wish to play\r\nthe
+    built-in games.  This is just an empty file which will make it think no\r\ncartridge
+    is inserted.\r\n\r\nEnjoy!"
+  requires_license: false

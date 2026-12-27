@@ -1,0 +1,37 @@
+---
+- date: 2022-11-08 08:57:18.000000000 Z
+  download_url: https://github.com/spiritualized1997/openFPGA-Supervision/releases/download/1.0.0/Spiritualized_Supervision_1.0.0_2022_11_08.zip
+  core:
+    metadata:
+      platform_ids:
+      - supervision
+      shortname: Supervision
+      description: Supervision core
+      author: Spiritualized
+      url: ''
+      version: 1.0.0
+      date_release: '2022-10-22'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+      - sv
+  updaters:
+  info: "Spiritualized supervision\r\n\r\nEnjoy Supervision games with this core.
+    \r\n\r\n\r\nEnjoy!"
+  requires_license: false

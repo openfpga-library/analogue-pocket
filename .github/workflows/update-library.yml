@@ -65,6 +65,7 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
           add-paths: |
             _data/cores/*.yml
+            _data/releases/*.yml
             _data/platforms/*.yml
             categories/**/*.md
             assets/images/**/*.png

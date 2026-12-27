@@ -1,0 +1,87 @@
+---
+- date: 2024-04-20 20:30:47.000000000 Z
+  download_url: https://github.com/obsidian-dot-dev/openFPGA-Joust2/releases/download/v0.9.0/openFPGA-Joust2.zip
+  core:
+    metadata:
+      platform_ids:
+      - joust2
+      shortname: Joust2
+      description: Williams 6809 HW Rev 2
+      author: obsidian
+      url: https://github.com/obsidian-dot-dev/openFPGA-Joust2
+      version: 0.9.0
+      date_release: '2024-04-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false
+- date: 2024-07-01 17:18:15.000000000 Z
+  download_url: https://github.com/obsidian-dot-dev/openFPGA-Joust2/releases/download/v0.9.1/openFPGA-Joust2.zip
+  core:
+    metadata:
+      platform_ids:
+      - joust2
+      shortname: Joust2
+      description: Williams 6809 HW Rev 2
+      author: obsidian
+      url: https://github.com/obsidian-dot-dev/openFPGA-Joust2
+      version: 0.9.0
+      date_release: '2024-04-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

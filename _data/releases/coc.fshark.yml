@@ -1,0 +1,96 @@
+---
+- date: 2026-01-15 16:59:57.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/5ef8887842a907665f0383651a60f04f560eef50/Releases/coc.fshark.zip
+  core:
+    metadata:
+      platform_ids:
+      - fshark
+      shortname: fshark
+      description: Toaplan Twin Cobra Hardware
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.0
+      date_release: '2025-12-09'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-09-18 17:12:15.000000000 Z
+  download_url: https://raw.githubusercontent.com/Coin-OpCollection/Distribution-OpenFPGA/d9c878fd89183570b79d8d7a2d5fb4db38ffc842/Releases/coc.fshark.zip
+  core:
+    metadata:
+      platform_ids:
+      - fshark
+      shortname: fshark
+      description: Toaplan Twin Cobra Hardware
+      author: coc
+      url: https://coinopcollection.org
+      version: 1.0.4
+      date_release: '2026-09-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game JSON Setup
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info:
+  requires_license: false

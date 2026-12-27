@@ -1,0 +1,109 @@
+---
+- date: 2026-12-08 20:07:37.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-PolyGameMaster/releases/download/v2026.12.08/EmDav-PGM-Catalog-2026-12-08.zip
+  core:
+    metadata:
+      platform_ids:
+      - igspgm
+      shortname: PGMBeeStorm
+      description: DoDonPachi II - Bee Storm on IGS PGM.
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-PolyGameMaster
+      version: 0.0.7
+      date_release: '2026-12-07'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: PGM Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "**IGS PolyGame Master for Analogue Pocket** by EmDav and wolf.\r\n\r\nThis
+    profile is part of the eight-profile collection. All 23 game entries were tested
+    on Pocket.\r\n\r\n| Game or BIOS | Packed ROM filename |\r\n|---|---|\r\n| DoDonPachi
+    II - Bee Storm | ddp2.rom |\r\n\r\nPlace packed ROMs in **Assets/igspgm/common/**.
+    Select inserts a coin and Start begins play.\r\n\r\n[Installation, ROM builder
+    and full game list](https://github.com/emdavfpga-code/openFPGA-PolyGameMaster#install-on-pocket)\r\n\r\n##
+    Collection screenshots\r\n\r\n![demon front title](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/demon-front-title.webp)\r\n\r\n![demon
+    front heroes](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/demon-front-heroes.webp)\r\n\r\n![demon
+    front stage](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/demon-front-stage.webp)\r\n\r\n![vertical
+    boss](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/vertical-boss.webp)\r\n\r\n![vertical
+    boss pattern](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/vertical-boss-pattern.webp)\r\n\r\n![vertical
+    stage](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/vertical-stage.webp)\r\n\r\n"
+  requires_license: false
+- date: 2026-12-20 16:05:19.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-PolyGameMaster/releases/download/v2026.12.20/EmDav-PGM-Catalog-2026-12-20.zip
+  core:
+    metadata:
+      platform_ids:
+      - igspgm
+      shortname: PGMBeeStorm
+      description: DoDonPachi II - Bee Storm on IGS PGM.
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-PolyGameMaster
+      version: 0.0.8
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: PGM Game ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: "**IGS PolyGame Master for Analogue Pocket** by EmDav and wolf.\r\n\r\nThis
+    profile is part of the eight-profile collection. All 23 game entries were tested
+    on Pocket.\r\n\r\n| Game or BIOS | Packed ROM filename |\r\n|---|---|\r\n| DoDonPachi
+    II - Bee Storm | ddp2.rom |\r\n\r\nPlace packed ROMs in **Assets/igspgm/common/**.
+    Select inserts a coin and Start begins play.\r\n\r\n[Installation, ROM builder
+    and full game list](https://github.com/emdavfpga-code/openFPGA-PolyGameMaster#install-on-pocket)\r\n\r\n##
+    Collection screenshots\r\n\r\n![demon front title](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/demon-front-title.webp)\r\n\r\n![demon
+    front heroes](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/demon-front-heroes.webp)\r\n\r\n![demon
+    front stage](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/demon-front-stage.webp)\r\n\r\n![vertical
+    boss](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/vertical-boss.webp)\r\n\r\n![vertical
+    boss pattern](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/vertical-boss-pattern.webp)\r\n\r\n![vertical
+    stage](https://raw.githubusercontent.com/emdavfpga-code/openFPGA-PolyGameMaster/v2026.12.08/screenshots/vertical-stage.webp)\r\n\r\n"
+  requires_license: false

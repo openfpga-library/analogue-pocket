@@ -1,0 +1,146 @@
+---
+- date: 2022-10-16 13:04:34.000000000 Z
+  download_url: https://github.com/ericlewis/openfpga-qbert/releases/download/1.0.0/ericlewis.QBert_1.0.0_2022-10-16.zip
+  core:
+    metadata:
+      platform_ids:
+      - qbert
+      shortname: QBert
+      description: Q*Bert arcade core for Analogue Pocket ported from MiSTer - originally
+        created by Pierco.
+      author: ericlewis
+      url: https://github.com/ericlewis/openFPGA-QBert
+      version: 1.0.0
+      date_release: '2022-10-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: qbert.rom
+      extensions:
+  updaters:
+  info:
+  requires_license: false
+- date: 2022-10-16 16:46:12.000000000 Z
+  download_url: https://github.com/ericlewis/openfpga-qbert/releases/download/1.0.1/ericlewis.QBert_1.0.1_2022-10-16.zip
+  core:
+    metadata:
+      platform_ids:
+      - qbert
+      shortname: QBert
+      description: Q*Bert arcade core for Analogue Pocket ported from MiSTer - originally
+        created by Pierco.
+      author: ericlewis
+      url: https://github.com/ericlewis/openFPGA-QBert
+      version: 1.0.1
+      date_release: '2022-10-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: qbert.rom
+      extensions:
+  updaters:
+  info:
+  requires_license: false
+- date: 2022-10-17 15:47:03.000000000 Z
+  download_url: https://github.com/ericlewis/openfpga-qbert/releases/download/1.1.0/ericlewis.QBert_1.1.0_2022-10-17.zip
+  core:
+    metadata:
+      platform_ids:
+      - qbert
+      shortname: QBert
+      description: Q*Bert arcade core for Analogue Pocket ported from MiSTer - originally
+        created by Pierco.
+      author: ericlewis
+      url: https://github.com/ericlewis/openFPGA-QBert
+      version: 1.1.0
+      date_release: '2022-10-17'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: qbert.rom
+      extensions:
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-04-21 22:25:50.000000000 Z
+  download_url: https://github.com/ericlewis/openfpga-qbert/releases/download/nightly/ericlewis.QBert-pocket.zip
+  core:
+    metadata:
+      platform_ids:
+      - qbert
+      shortname: QBert
+      description: Q*Bert arcade core for Analogue Pocket ported from MiSTer - originally
+        created by Pierco.
+      author: ericlewis
+      url: https://github.com/ericlewis/openFPGA-QBert
+      version: 1.2.0
+      date_release: '2026-04-06'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: qbert.rom
+      extensions:
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: qbert_nvram.sav
+      extensions:
+      - sav
+  updaters:
+  info:
+  requires_license: false

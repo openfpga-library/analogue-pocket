@@ -1,0 +1,160 @@
+---
+- date: 2024-04-27 05:51:37.000000000 Z
+  download_url: https://github.com/rolandking/openFPGA-Athena/releases/download/v1.1/rolandking-Athena-v1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - athena
+      shortname: Athena
+      description: Athena 1986
+      author: rolandking
+      url: https://github.com/rolandking/openFPGA-Athena
+      version: '1.0'
+      date_release: '2024-03-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: HISCORE
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nvm
+  updaters:
+  info: "Analogue Pocket port of Athena, also supports Fighting Golf. \n\nThanks to
+    RndMnkIII who did the original port to MiSTer and all the people whose work he
+    used in that port. \n"
+  requires_license: false
+- date: 2024-04-28 00:23:51.000000000 Z
+  download_url: https://github.com/rolandking/openFPGA-Athena/releases/download/v1.1.1/rolandking-Athena-v1.1.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - athena
+      shortname: Athena
+      description: Athena 1986
+      author: rolandking
+      url: https://github.com/rolandking/openFPGA-Athena
+      version: '1.0'
+      date_release: '2024-03-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: HISCORE
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nvm
+  updaters:
+  info: "Analogue Pocket port of Athena, also supports Fighting Golf. \n\nThanks to
+    RndMnkIII who did the original port to MiSTer and all the people whose work he
+    used in that port. \n"
+  requires_license: false
+- date: 2024-04-30 12:52:21.000000000 Z
+  download_url: https://github.com/rolandking/openFPGA-Athena/releases/download/v1.1.2/rolandking-Athena-v1.1.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - athena
+      shortname: Athena
+      description: Athena 1986
+      author: rolandking
+      url: https://github.com/rolandking/openFPGA-Athena
+      version: 1.1.2
+      date_release: '2024-04-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: HISCORE
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nvm
+  updaters:
+  info: "Analogue Pocket port of Athena, also supports Fighting Golf. \n\nThanks to
+    RndMnkIII who did the original port to MiSTer and all the people whose work he
+    used in that port. \n"
+  requires_license: false

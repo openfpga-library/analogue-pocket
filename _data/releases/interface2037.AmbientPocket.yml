@@ -1,0 +1,127 @@
+---
+- date: 2026-10-19 04:49:25.000000000 Z
+  download_url: https://github.com/interface-2037/PocketAmbient/releases/download/v0.6.0/interface2037.AmbientPocket_0.6.0_2026-10-18.zip
+  core:
+    metadata:
+      platform_ids:
+      - ambient
+      shortname: AmbientPocket
+      description: 'Generative ambient music: DRIFT, TIDES, HUSH and MOTHER.'
+      author: interface2037
+      url: https://github.com/interface-2037/PocketAmbient
+      version: 0.6.0
+      date_release: '2026-10-18'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Saved settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ambient.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Ambient Pocket
+
+    Generative ambient music, indefinitely: DRIFT, TIDES, HUSH and MOTHER.
+    The composer runs on the Pocket (PicoRV32 soft CPU) and plays live. A or Start starts / stops,
+    Left / Right changes mode, B reseeds, Up / Down density, L / R brightness, X cycles the visuals
+    (Full / Minimal / Off), Y shows the info box. Hold Select + Start for 2 s to lock the buttons
+    (Pocket lock). Supports sleep / wake and Memories. Settings are also in the core menu.
+    Based on the openFPGA core template (https://github.com/open-fpga/core-template).
+  requires_license: false
+- date: 2026-11-30 17:33:23.000000000 Z
+  download_url: https://github.com/interface-2037/PocketAmbient/releases/download/v0.7.0/interface2037.AmbientPocket_0.7.0_2026-11-30.zip
+  core:
+    metadata:
+      platform_ids:
+      - ambient
+      shortname: AmbientPocket
+      description: 'Generative ambient music: DRIFT, TIDES, HUSH, MOTHER and RUN.'
+      author: interface2037
+      url: https://github.com/interface-2037/PocketAmbient
+      version: 0.7.0
+      date_release: '2026-11-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Saved settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ambient.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Ambient Pocket
+
+    Generative ambient music, indefinitely: DRIFT, TIDES, HUSH, MOTHER and RUN.
+    The composer runs on the Pocket (PicoRV32 soft CPU) and plays live. A or Start starts / stops,
+    Left / Right changes mode, B reseeds, Up / Down density, L / R brightness, X cycles the visuals
+    (Full / Minimal / Off), Y shows the info box. Hold Select + Start for 2 s to lock the buttons
+    (Pocket lock). Supports sleep / wake and Memories. Settings are also in the core menu.
+    Based on the openFPGA core template (https://github.com/open-fpga/core-template).
+  requires_license: false
+- date: 2026-12-02 21:52:38.000000000 Z
+  download_url: https://github.com/interface-2037/PocketAmbient/releases/download/v0.7.1/interface2037.AmbientPocket_0.7.1_2026-12-02.zip
+  core:
+    metadata:
+      platform_ids:
+      - ambient
+      shortname: AmbientPocket
+      description: 'Generative ambient music: DRIFT, TIDES, HUSH, MOTHER and RUN.'
+      author: interface2037
+      url: https://github.com/interface-2037/PocketAmbient
+      version: 0.7.1
+      date_release: '2026-12-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Saved settings
+      required: false
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: ambient.sav
+      extensions:
+      - sav
+  updaters:
+  info: |
+    Ambient Pocket
+
+    Generative ambient music, indefinitely: DRIFT, TIDES, HUSH, MOTHER and RUN.
+    The composer runs on the Pocket (PicoRV32 soft CPU) and plays live. A or Start starts / stops,
+    Left / Right changes mode, B reseeds, Up / Down density, L / R brightness, X cycles the visuals
+    (Full / Minimal / Off), Y shows the info box. Hold Select + Start for 2 s to lock the buttons
+    (Pocket lock). Supports sleep / wake and Memories. Settings are also in the core menu.
+    Based on the openFPGA core template (https://github.com/open-fpga/core-template).
+  requires_license: false

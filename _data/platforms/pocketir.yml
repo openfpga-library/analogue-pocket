@@ -1,4 +1,4 @@
---- !ruby/object:Analogue::Platform
+---
 category: Utility
 name: PocketIR
 manufacturer: interface2037

@@ -1,0 +1,1090 @@
+---
+- date: 2025-02-01 10:36:13.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/0.3.2/Analogizer_Amiga_Pocket_0.3.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.3.2
+      date_release: '2025-02-01'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: MegaAGS-Kickstart.rom
+      extensions:
+      - rom
+    - name: harddrive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: MegaAGS.hdf
+      extensions:
+      - hdf
+    - name: harddrive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: MegaAGS-Saves.hdf
+      extensions:
+      - hdf
+    - name: harddrive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: harddrive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    The Amiga Core - 0.2.1
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and minimig communities
+    * And Amiga Vision As well for the Images
+  requires_license: false
+- date: 2026-12-20 21:44:06.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre1/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.4.0
+      date_release: '2026-12-20'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false
+- date: 2026-12-21 18:16:33.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre2/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.4.0
+      date_release: '2026-12-20'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false
+- date: 2026-12-21 19:27:37.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre3/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.4.0
+      date_release: '2026-12-20'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false
+- date: 2026-12-22 11:46:49.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre4/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.4.0
+      date_release: '2026-12-20'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false
+- date: 2026-12-22 14:10:02.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre5/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.4.0
+      date_release: '2026-12-20'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false
+- date: 2026-12-22 18:41:32.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre6/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.4.0
+      date_release: '2026-12-20'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false
+- date: 2026-12-26 17:34:51.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.5.0-pre1/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.5.0
+      date_release: '2026-12-26'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false
+- date: 2026-12-26 18:23:08.000000000 Z
+  download_url: https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.5.0/Mazamars312.Amiga_Analogizer.zip
+  core:
+    metadata:
+      platform_ids:
+      - amiga
+      - analogizer
+      shortname: Amiga_Analogizer
+      description: "[Analogizer] Amiga Core"
+      author: Mazamars312
+      url: https://github.com/RndMnkIII/Analogizer-Amiga
+      version: 0.5.0
+      date_release: '2026-12-26'
+    framework:
+      version_required: '2.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: MPU Bios
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: amiga_mpu_bios.bin
+      extensions:
+      - bin
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.rom
+      extensions:
+      - rom
+    - name: Hard Drive - IDE 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: AmigaVision-Saves.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 2
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-3.hdf
+      extensions:
+      - hdf
+    - name: Hard Drive - IDE 3
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: HDD-4.hdf
+      extensions:
+      - hdf
+    - name: Floppy Drive 0
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Floppy Drive 1
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - adf
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Amiga Core for Analogue Pocket
+
+    The Amiga core is a general implementation of the Amiga family of computers.
+    LBA48 support
+    Analogue OS Firmware 2.1 required
+
+    To Be Done:
+    * Clock
+
+    Special Thanks
+    * VexRISCV - For the bases of the MPU for this core
+    * Boogerman for some coding questions - You still owe me on the use of my jtag tho LOL
+    * MIST, Mister, DeMistiFy and Minimig communities
+    * And AmigaVision for their setup and general assistance with getting the core right
+  requires_license: false

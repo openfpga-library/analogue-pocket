@@ -1,0 +1,887 @@
+---
+- date: 2026-07-24 18:47:28.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.0.1/openfpga-megacd-0.0.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD, the CD-ROM add-on for the Sega Genesis / Mega
+        Drive. Adds a second 68000, CD-ROM drive, scaling/rotation ASIC and PCM audio.
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.0.1
+      date_release: '2026-07-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-25 20:08:24.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.0.2/openfpga-megacd-0.0.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD, the CD-ROM add-on for the Sega Genesis / Mega
+        Drive. Adds a second 68000, CD-ROM drive, scaling/rotation ASIC and PCM audio.
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.0.1
+      date_release: '2026-07-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-26 18:48:47.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.1.0/openfpga-megacd-0.1.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD, the CD-ROM add-on for the Sega Genesis / Mega
+        Drive. Adds a second 68000, CD-ROM drive, scaling/rotation ASIC and PCM audio.
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.1.0
+      date_release: '2026-07-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-27 17:55:13.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.2.0/openfpga-megacd-0.2.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD, the CD-ROM add-on for the Sega Genesis / Mega
+        Drive. Adds a second 68000, CD-ROM drive, scaling/rotation ASIC and PCM audio.
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.2.0
+      date_release: '2026-07-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-28 16:21:50.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.2.1/openfpga-megacd-0.2.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.2.1
+      date_release: '2026-07-28'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-30 01:11:35.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.0/openfpga-megacd-0.3.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.0
+      date_release: '2026-07-29'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-30 15:15:06.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.1/openfpga-megacd-0.3.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.0
+      date_release: '2026-07-29'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-31 02:19:17.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.2/openfpga-megacd-0.3.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.2
+      date_release: '2026-07-30'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-07-31 21:25:25.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.3/openfpga-megacd-0.3.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.3
+      date_release: '2026-07-31'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-08-02 23:16:00.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.4/openfpga-megacd-0.3.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.4
+      date_release: '2026-08-02'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-08-13 17:41:58.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.5/openfpga-megacd-0.3.5.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.5
+      date_release: '2026-08-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-08-20 03:29:34.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.6/openfpga-megacd-0.3.6.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.6
+      date_release: '2026-08-19'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-08-20 04:50:41.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.7/openfpga-megacd-0.3.7.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.7
+      date_release: '2026-08-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- date: 2026-11-05 12:23:41.000000000 Z
+  download_url: https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.8/openfpga-megacd-0.3.8.zip
+  core:
+    metadata:
+      platform_ids:
+      - megacd
+      shortname: MegaCD
+      description: Sega CD / Mega CD core for Analogue Pocket
+      author: jeremy
+      url: https://github.com/jeremy/openFPGA-Genesis
+      version: 0.3.8
+      date_release: '2026-11-05'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: BIOS
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CD Image
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cue
+      - bin
+      - iso
+    - name: CD Data
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false

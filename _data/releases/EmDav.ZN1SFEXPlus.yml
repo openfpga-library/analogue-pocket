@@ -1,0 +1,157 @@
+---
+- date: 2026-12-14 02:26:27.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.0/EmDav-Capcom-ZN1-Pocket-v0.3.0.zip
+  core:
+    metadata:
+      platform_ids:
+      - zn1sfexp
+      shortname: ZN1SFEXPlus
+      description: Capcom ZN-1 | Early Release | Pocket port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1
+      version: 0.3.0
+      date_release: '2026-12-13'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfexp.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Street Fighter EX Plus
+    EmDav  |  v0.3.0  |  Early Release
+    Select adds credit. Start begins play.
+    Timing closure pending. Movie decoding disabled.
+    ZN-1 MiSTer by XelaNotPu. GPL-3.0-or-later.
+  requires_license: false
+- date: 2026-12-17 01:30:53.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.1/EmDav-Capcom-ZN1-Pocket-v0.3.1.zip
+  core:
+    metadata:
+      platform_ids:
+      - zn1sfexp
+      shortname: ZN1SFEXPlus
+      description: Capcom ZN-1 | Early Release | Pocket port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1
+      version: 0.3.1
+      date_release: '2026-12-16'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfexp.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Street Fighter EX Plus
+    EmDav  |  v0.3.1  |  Early Release
+    Select adds credit. Start begins play.
+    Timing closure pending. Movie decoding disabled.
+    ZN-1 MiSTer by XelaNotPu. GPL-3.0-or-later.
+  requires_license: false
+- date: 2026-12-20 14:24:56.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.2/EmDav-Capcom-ZN1-Pocket-v0.3.2.zip
+  core:
+    metadata:
+      platform_ids:
+      - zn1sfexp
+      shortname: ZN1SFEXPlus
+      description: Capcom ZN-1 | Early Release | Pocket port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1
+      version: 0.3.2
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfexp.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Street Fighter EX Plus
+    EmDav  |  v0.3.2  |  Early Release
+    Select adds credit. Start begins play.
+    Timing closure pending. Movie decoding disabled.
+    ZN-1 MiSTer by XelaNotPu. GPL-3.0-or-later.
+  requires_license: false
+- date: 2026-12-20 16:46:36.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.3/EmDav-Capcom-ZN1-Pocket-v0.3.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - zn1sfexp
+      shortname: ZN1SFEXPlus
+      description: Capcom ZN-1 | Early Release | Pocket port by EmDav
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1
+      version: 0.3.3
+      date_release: '2026-12-20'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Game image
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sfexp.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Street Fighter EX Plus
+    EmDav  |  v0.3.2  |  Early Release
+    Select adds credit. Start begins play.
+    Timing closure pending. Movie decoding disabled.
+    ZN-1 MiSTer by XelaNotPu. GPL-3.0-or-later.
+  requires_license: false
