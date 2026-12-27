@@ -18,8 +18,8 @@ platform_ids:
 author: jotego
 shortname: jtddrbl
 description: Arcade
-version: '8956118'
-date_release: '2026-12-17'
-date: 2026-12-18 12:17:59.000000000 Z
-download_url: https://raw.githubusercontent.com/jotego/jtbin/e7629d46ddc6bcb545d50118d4174bcac55ce6b3/pocket/zips/jotego.jtddrbl.zip
+version: 7ee9bd0
+date_release: '2026-12-27'
+date: 2026-12-27 16:07:25.000000000 Z
+download_url: https://raw.githubusercontent.com/jotego/jtbin/149b149f8c896b719e41140294c4d4d161ee0063/pocket/zips/jotego.jtddrbl.zip
 requires_license: false

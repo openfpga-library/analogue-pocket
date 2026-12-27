@@ -5303,3 +5303,65 @@
   updaters:
   info:
   requires_license: false
+- date: 2026-12-27 16:07:25.000000000 Z
+  download_url: https://raw.githubusercontent.com/jotego/jtbin/149b149f8c896b719e41140294c4d4d161ee0063/pocket/zips/jotego.jtmikie.zip
+  core:
+    metadata:
+      platform_ids:
+      - jtmikie
+      - jtpatreon
+      shortname: jtmikie
+      description: Arcade
+      author: jotego
+      url: https://patreon.com/jotego
+      version: 7ee9bd0
+      date_release: '2026-12-27'
+    framework:
+      version_required: '1.1'
+      sleep_supported: false
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: false
+  data:
+    data_slots:
+    - name: Arcade Game
+      required: true
+      parameters:
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - name: ROM
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - name: NVRAM
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: CRT config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
