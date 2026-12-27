@@ -6,8 +6,10 @@ layout: none
     {%- for core_hash in site.data.cores -%}
       {%- assign core = core_hash[1] -%}
       {%- assign repository_path = core.repository_key | split: '/' -%}
-      {%- assign repository_owner = site.data.repositories[repository_path[0]] -%}
-      {%- assign repository = repository_owner[repository_path[1]] -%}
+      {%- assign repository_owner_key = repository_path | first -%}
+      {%- assign repository_name_key = repository_path | last -%}
+      {%- assign repository_owner = site.data.repositories[repository_owner_key] -%}
+      {%- assign repository = repository_owner[repository_name_key] -%}
       {%- assign release = site.data.releases[core.key] | last -%}
       {%- assign platform_id = release.core.metadata.platform_ids | first -%}
       {%- assign platform = site.data.platforms[platform_id] %}

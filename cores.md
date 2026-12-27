@@ -20,8 +20,10 @@ categories: ["Analogue Pocket"]
     {%- include sorted_cores.html -%}
     {%- for core in sorted_cores -%}
       {%- assign repository_path = core.repository_key | split: '/' -%}
-      {%- assign repository_owner = site.data.repositories[repository_path[0]] -%}
-      {%- assign repository = repository_owner[repository_path[1]] -%}
+      {%- assign repository_owner_key = repository_path | first -%}
+      {%- assign repository_name_key = repository_path | last -%}
+      {%- assign repository_owner = site.data.repositories[repository_owner_key] -%}
+      {%- assign repository = repository_owner[repository_name_key] -%}
       {%- assign platform_id = core.platform_ids | first -%}
       {%- assign platform = site.data.platforms[platform_id] -%}
       <tr class="d-table-row">
