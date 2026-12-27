@@ -2,7 +2,6 @@
 id: Spiritualized.Megaduck
 key: SpiritualizedMegaduck
 repository_key: spiritualized1997/openfpga-megaduck
-funding:
 platform_ids:
 - mega_duck
 author: Spiritualized

@@ -2,7 +2,6 @@
 id: RndMnkIII.ModPlayer
 key: RndMnkIIIModPlayer
 repository_key: rndmnkiii/modplayer_openfpgaos
-funding:
 platform_ids:
 - modplayer
 author: RndMnkIII

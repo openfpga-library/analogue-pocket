@@ -2,7 +2,6 @@
 id: bazset.Nintendo8080
 key: bazsetNintendo8080
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - nintendo8080
 author: bazset

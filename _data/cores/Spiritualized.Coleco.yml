@@ -2,7 +2,6 @@
 id: Spiritualized.Coleco
 key: SpiritualizedColeco
 repository_key: spiritualized1997/openfpga-coleco
-funding:
 platform_ids:
 - coleco
 author: Spiritualized

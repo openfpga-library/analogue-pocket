@@ -2,7 +2,6 @@
 id: Mazamars312.PC Engine CD_Analogizer
 key: Mazamars312PC_Engine_CD_Analogizer
 repository_key: rndmnkiii/openfpga-pcengine-cd_analogizer
-funding:
 platform_ids:
 - pcecd
 author: Mazamars312

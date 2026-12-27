@@ -2,7 +2,6 @@
 id: plasticbugs.ngage
 key: plasticbugsngage
 repository_key: plasticbugs/n-gage
-funding:
 platform_ids:
 - ngage
 author: plasticbugs

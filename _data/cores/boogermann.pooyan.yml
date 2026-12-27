@@ -2,9 +2,6 @@
 id: boogermann.pooyan
 key: boogermannpooyan
 repository_key: opengateware/arcade-pooyan
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN
 platform_ids:
 - pooyan
 author: boogermann

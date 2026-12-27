@@ -2,9 +2,6 @@
 id: boogermann.gberet
 key: boogermanngberet
 repository_key: opengateware/arcade-gberet
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN
 platform_ids:
 - gberet
 author: boogermann

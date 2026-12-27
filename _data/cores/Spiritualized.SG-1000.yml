@@ -2,7 +2,6 @@
 id: Spiritualized.SG-1000
 key: SpiritualizedSG-1000
 repository_key: spiritualized1997/openfpga-sg1000
-funding:
 platform_ids:
 - sg1000
 author: Spiritualized

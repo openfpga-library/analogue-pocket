@@ -2,7 +2,6 @@
 id: obsidian.Bagman
 key: obsidianBagman
 repository_key: obsidian-dot-dev/openfpga-bagman
-funding:
 platform_ids:
 - bagman
 author: obsidian

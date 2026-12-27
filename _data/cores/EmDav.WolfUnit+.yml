@@ -2,7 +2,6 @@
 id: EmDav.WolfUnit+
 key: EmDavWolfUnit
 repository_key: finner/openfpga-wolfunit
-funding:
 platform_ids:
 - wolfunit
 author: EmDav

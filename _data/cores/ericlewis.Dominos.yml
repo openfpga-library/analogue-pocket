@@ -2,7 +2,6 @@
 id: ericlewis.Dominos
 key: ericlewisDominos
 repository_key: ericlewis/openfpga-dominos
-funding:
 platform_ids:
 - dominos
 author: ericlewis

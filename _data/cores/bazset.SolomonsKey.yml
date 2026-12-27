@@ -2,7 +2,6 @@
 id: bazset.SolomonsKey
 key: bazsetSolomonsKey
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - solomon
 author: bazset

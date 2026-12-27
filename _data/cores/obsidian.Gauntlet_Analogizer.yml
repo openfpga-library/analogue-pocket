@@ -2,7 +2,6 @@
 id: obsidian.Gauntlet_Analogizer
 key: obsidianGauntlet_Analogizer
 repository_key: rndmnkiii/analogizer_openfpga-gauntlet
-funding:
 platform_ids:
 - gauntlet
 author: obsidian

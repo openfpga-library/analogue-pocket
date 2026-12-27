@@ -2,8 +2,6 @@
 id: mmnbass.Jaguar
 key: mmnbassJaguar
 repository_key: mmnbass/openfpga-jaguar
-funding:
-  ko_fi: https://ko-fi.com/mmnbass
 platform_ids:
 - jaguar
 author: mmnbass

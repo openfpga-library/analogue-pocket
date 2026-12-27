@@ -2,7 +2,6 @@
 id: ThinkElastic.ScummVM
 key: ThinkElasticScummVM
 repository_key: openfpgaos/scummvm
-funding:
 platform_ids:
 - scummvm
 author: ThinkElastic

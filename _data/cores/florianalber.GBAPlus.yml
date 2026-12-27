@@ -2,7 +2,6 @@
 id: florianalber.GBAPlus
 key: florianalberGBAPlus
 repository_key: florianalber/gba-plus
-funding:
 platform_ids:
 - gba
 author: florianalber

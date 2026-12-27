@@ -2,7 +2,6 @@
 id: bazset.UPLArcade
 key: bazsetUPLArcade
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - uplarcade
 author: bazset

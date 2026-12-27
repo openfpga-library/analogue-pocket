@@ -2,8 +2,6 @@
 id: mhlin.PocketPlayer
 key: mhlinPocketPlayer
 repository_key: mhlin6402/pocketplayer
-funding:
-  buy_me_a_coffee: https://buymeacoffee.com/mhlin6402
 platform_ids:
 - pocketplayer
 author: mhlin

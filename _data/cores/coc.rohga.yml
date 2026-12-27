@@ -2,7 +2,6 @@
 id: coc.rohga
 key: cocrohga
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - rohga
 author: coc

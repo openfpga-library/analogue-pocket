@@ -2,7 +2,6 @@
 id: opengateware.segasystem1
 key: opengatewaresegasystem1
 repository_key: opengateware/openfpga-vault
-funding:
 platform_ids:
 - segasystem1
 author: opengateware

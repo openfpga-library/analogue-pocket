@@ -3,3 +3,6 @@ name: milliex68000
 owner:
   login: uniplexed
 html_url: https://github.com/uniplexed/milliex68000
+funding:
+  custom:
+  - https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628

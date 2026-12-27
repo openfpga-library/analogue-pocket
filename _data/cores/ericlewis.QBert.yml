@@ -2,7 +2,6 @@
 id: ericlewis.QBert
 key: ericlewisQBert
 repository_key: ericlewis/openfpga-qbert
-funding:
 platform_ids:
 - qbert
 author: ericlewis

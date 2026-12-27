@@ -2,7 +2,6 @@
 id: thinkelastic.Diablo
 key: thinkelasticDiablo
 repository_key: openfpgaos/diablo
-funding:
 platform_ids:
 - diablo
 author: thinkelastic

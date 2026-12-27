@@ -2,7 +2,6 @@
 id: coc.maniach
 key: cocmaniach
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - maniach
 author: coc

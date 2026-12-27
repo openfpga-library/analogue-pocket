@@ -2,9 +2,6 @@
 id: uniplexed.MillieX68000
 key: uniplexedMillieX68000
 repository_key: uniplexed/milliex68000
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628
 platform_ids:
 - x68000
 author: uniplexed

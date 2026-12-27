@@ -2,12 +2,6 @@
 id: jotego.jt88game
 key: jotegojt88game
 repository_key: jotego/jtbin
-funding:
-  github:
-  - https://github.com/sponsors/jotego
-  patreon: https://www.patreon.com/jotego
-  custom:
-  - https://www.paypal.me/topapate
 platform_ids:
 - jt88game
 - jtpatreon

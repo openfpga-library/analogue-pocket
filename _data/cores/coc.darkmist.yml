@@ -2,7 +2,6 @@
 id: coc.darkmist
 key: cocdarkmist
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - darkmist
 - coinopkey

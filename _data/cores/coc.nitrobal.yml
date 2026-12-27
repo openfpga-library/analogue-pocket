@@ -2,7 +2,6 @@
 id: coc.nitrobal
 key: cocnitrobal
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - nitrobal
 author: coc

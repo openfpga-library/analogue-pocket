@@ -2,7 +2,6 @@
 id: coc.zerowing
 key: coczerowing
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - zerowing
 author: coc

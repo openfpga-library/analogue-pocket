@@ -2,7 +2,6 @@
 id: coc.mutantf
 key: cocmutantf
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - mutantf
 author: coc

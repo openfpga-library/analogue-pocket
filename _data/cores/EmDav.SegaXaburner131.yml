@@ -2,7 +2,6 @@
 id: EmDav.SegaXaburner131
 key: EmDavSegaXaburner131
 repository_key: emdavfpga-code/openfpga-segaxboard
-funding:
 platform_ids:
 - sxaburner131
 author: EmDav

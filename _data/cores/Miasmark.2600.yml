@@ -2,7 +2,6 @@
 id: Miasmark.2600
 key: Miasmark2600
 repository_key: miasmark/openfpga-2600
-funding:
 platform_ids:
 - '2600'
 author: Miasmark

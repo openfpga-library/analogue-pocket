@@ -2,7 +2,6 @@
 id: EmDav.ZN2EX2P
 key: EmDavZN2EX2P
 repository_key: emdavfpga-code/openfpga-capcom-zn2
-funding:
 platform_ids:
 - zn2ex2p
 author: EmDav

@@ -2,7 +2,6 @@
 id: frazilpop.PCEngineCD
 key: frazilpopPCEngineCD
 repository_key: frazilpop/pcenginecd-pocket
-funding:
 platform_ids:
 - pcecd
 - analogizer

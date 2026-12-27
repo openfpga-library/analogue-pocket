@@ -2,7 +2,6 @@
 id: bazset.DoCastleFamily
 key: bazsetDoCastleFamily
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - docastlefamily
 author: bazset

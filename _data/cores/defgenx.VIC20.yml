@@ -2,7 +2,6 @@
 id: defgenx.VIC20
 key: defgenxVIC20
 repository_key: defgenx/openfpga-vic20
-funding:
 platform_ids:
 - vic20
 author: defgenx

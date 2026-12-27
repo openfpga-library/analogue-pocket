@@ -2,7 +2,6 @@
 id: medium-fi.PocketMatter
 key: medium-fiPocketMatter
 repository_key: medium-fi/pocketmatter
-funding:
 platform_ids:
 - pocketmatter
 author: medium-fi

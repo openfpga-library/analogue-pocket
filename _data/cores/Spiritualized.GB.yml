@@ -2,7 +2,6 @@
 id: Spiritualized.GB
 key: SpiritualizedGB
 repository_key: spiritualized1997/openfpga-gb-gbc
-funding:
 platform_ids:
 - gb
 author: Spiritualized

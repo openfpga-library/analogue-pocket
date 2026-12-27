@@ -2,7 +2,6 @@
 id: RetroDriven.CommanderKeen
 key: RetroDrivenCommanderKeen
 repository_key: retrodriven/commanderkeen-pocket
-funding:
 platform_ids:
 - keen
 author: RetroDriven

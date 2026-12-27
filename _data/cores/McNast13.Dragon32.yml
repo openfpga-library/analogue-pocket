@@ -2,7 +2,6 @@
 id: McNast13.Dragon32
 key: McNast13Dragon32
 repository_key: mcnast13/openfpga_dragon32
-funding:
 platform_ids:
 - dragon32
 author: McNast13

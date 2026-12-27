@@ -2,9 +2,6 @@
 id: drizzt.SMS
 key: drizztSMS
 repository_key: drizzt/openfpga-sms
-funding:
-  github:
-  - https://github.com/sponsors/drizzt
 platform_ids:
 - sms
 author: drizzt

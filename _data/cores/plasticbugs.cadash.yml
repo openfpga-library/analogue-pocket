@@ -2,7 +2,6 @@
 id: plasticbugs.cadash
 key: plasticbugscadash
 repository_key: plasticbugs/analogue-pocket-cadash
-funding:
 platform_ids:
 - cadash
 author: plasticbugs

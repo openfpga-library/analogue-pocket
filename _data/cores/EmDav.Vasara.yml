@@ -2,7 +2,6 @@
 id: EmDav.Vasara
 key: EmDavVasara
 repository_key: emdavfpga-code/openfpga-ssv
-funding:
 platform_ids:
 - vasara
 author: EmDav

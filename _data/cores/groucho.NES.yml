@@ -2,7 +2,6 @@
 id: groucho.NES
 key: grouchoNES
 repository_key: grouchoglasses42/openfpga-nes
-funding:
 platform_ids:
 - nes
 author: groucho

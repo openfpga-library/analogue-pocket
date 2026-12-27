@@ -2,7 +2,6 @@
 id: frazilpop.Toaplan V2
 key: frazilpopToaplan_V2
 repository_key: frazilpop/toaplan-v2-pocket
-funding:
 platform_ids:
 - toaplan2
 - analogizer

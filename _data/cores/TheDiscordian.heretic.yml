@@ -2,7 +2,6 @@
 id: TheDiscordian.heretic
 key: TheDiscordianheretic
 repository_key: openfpgaos/doom
-funding:
 platform_ids:
 - heretic
 author: TheDiscordian

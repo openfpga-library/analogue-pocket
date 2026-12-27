@@ -2,7 +2,6 @@
 id: Spiritualized.SMS
 key: SpiritualizedSMS
 repository_key: spiritualized1997/openfpga-sms
-funding:
 platform_ids:
 - sms
 author: Spiritualized

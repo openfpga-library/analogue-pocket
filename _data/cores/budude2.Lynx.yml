@@ -2,8 +2,6 @@
 id: budude2.Lynx
 key: budude2Lynx
 repository_key: budude2/openfpga-atarilynx
-funding:
-  ko_fi: https://ko-fi.com/budude2
 platform_ids:
 - lynx
 author: budude2

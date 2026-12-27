@@ -37,23 +37,23 @@ layout: page
           <div class="d-flex justify-content-between align-items-center">
             <div class="btn-group">
               <a href="{{ repository.html_url }}" class="btn btn-sm btn-outline-secondary"><i class="bi bi-github" role="img" aria-label="GitHub"></i></a>
-              {%- if core.funding -%}
+              {%- if repository.funding -%}
               <div class="btn-group">
                 <a href="#" class="btn btn-sm btn-outline-secondary dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-heart-fill" role="img" aria-label="Sponsor"></i></a>
                 <ul class="dropdown-menu">
-                {%- if core.funding.buy_me_a_coffee -%}
-                  <li><a class="dropdown-item" href="{{ core.funding.buy_me_a_coffee }}">Buy Me a Coffee</a></li>
+                {%- if repository.funding.buy_me_a_coffee -%}
+                  <li><a class="dropdown-item" href="{{ repository.funding.buy_me_a_coffee }}">Buy Me a Coffee</a></li>
                 {%- endif -%}
-                {%- for funding_url in core.funding.github -%}
+                {%- for funding_url in repository.funding.github -%}
                   <li><a class="dropdown-item" href="{{ funding_url }}">GitHub Sponsors</a></li>
                 {%- endfor -%}
-                {%- if core.funding.ko_fi -%}
-                  <li><a class="dropdown-item" href="{{ core.funding.ko_fi }}">Ko-fi</a></li>
+                {%- if repository.funding.ko_fi -%}
+                  <li><a class="dropdown-item" href="{{ repository.funding.ko_fi }}">Ko-fi</a></li>
                 {%- endif -%}
-                {%- if core.funding.patreon -%}
-                  <li><a class="dropdown-item" href="{{ core.funding.patreon }}">Patreon</a></li>
+                {%- if repository.funding.patreon -%}
+                  <li><a class="dropdown-item" href="{{ repository.funding.patreon }}">Patreon</a></li>
                 {%- endif -%}
-                {%- for funding_url in core.funding.custom -%}
+                {%- for funding_url in repository.funding.custom -%}
                   <li><a class="dropdown-item" href="{{ funding_url }}">Sponsor</a></li>
                 {%- endfor -%}
                 </ul>

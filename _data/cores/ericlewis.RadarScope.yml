@@ -2,7 +2,6 @@
 id: ericlewis.RadarScope
 key: ericlewisRadarScope
 repository_key: ericlewis/openfpga-radarscope
-funding:
 platform_ids:
 - radarscope
 author: ericlewis

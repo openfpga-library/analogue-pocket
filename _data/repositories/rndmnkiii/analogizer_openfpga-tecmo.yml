@@ -3,3 +3,8 @@ name: Analogizer_openfpga-tecmo
 owner:
   login: RndMnkIII
 html_url: https://github.com/RndMnkIII/Analogizer_openfpga-tecmo
+funding:
+  patreon: https://www.patreon.com/RndMnkIII
+  custom:
+  - https://analogizer-fpga.com
+  - https://paypal.me/analogizer

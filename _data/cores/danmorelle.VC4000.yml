@@ -2,7 +2,6 @@
 id: danmorelle.VC4000
 key: danmorelleVC4000
 repository_key: danmorelle/openfpga-vc4000
-funding:
 platform_ids:
 - vc4000
 author: danmorelle

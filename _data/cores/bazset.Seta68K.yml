@@ -2,7 +2,6 @@
 id: bazset.Seta68K
 key: bazsetSeta68K
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - seta68k
 author: bazset

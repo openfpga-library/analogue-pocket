@@ -16,7 +16,7 @@ layout: none
         "platform": "github",
         "owner": {{ repository.owner.login | jsonify }},
         "name": {{ repository.name | jsonify }},
-        "funding": {{ core.funding | jsonify }}
+        "funding": {{ repository.funding | jsonify }}
       },
       "releases": [
       {%- assign releases = site.data.releases[core.key] | reverse -%}

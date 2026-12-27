@@ -3,3 +3,7 @@ name: radio86-rk-pocket
 owner:
   login: BarabashkaD
 html_url: https://github.com/BarabashkaD/radio86-rk-pocket
+funding:
+  github:
+  - https://github.com/sponsors/barabashkad
+  buy_me_a_coffee: https://buymeacoffee.com/barabashkad

@@ -2,7 +2,6 @@
 id: bazset.Kyugo
 key: bazsetKyugo
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - kyugo
 author: bazset

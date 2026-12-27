@@ -2,11 +2,6 @@
 id: RndMnkIII.XaindSleena
 key: RndMnkIIIXaindSleena
 repository_key: rndmnkiii/analogizer_openfpga-xaindsleena
-funding:
-  patreon: https://www.patreon.com/RndMnkIII
-  custom:
-  - https://analogizer-fpga.com
-  - https://www.patreon.com/cw/RndMnkIII
 platform_ids:
 - xaindsleena
 - analogizer

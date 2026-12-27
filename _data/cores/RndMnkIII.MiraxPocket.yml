@@ -2,11 +2,6 @@
 id: RndMnkIII.MiraxPocket
 key: RndMnkIIIMiraxPocket
 repository_key: rndmnkiii/miraxpocket
-funding:
-  patreon: https://www.patreon.com/RndMnkIII
-  custom:
-  - https://analogizer-fpga.com
-  - https://paypal.me/analogizer
 platform_ids:
 - mirax
 - analogizer

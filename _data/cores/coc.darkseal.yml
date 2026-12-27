@@ -2,7 +2,6 @@
 id: coc.darkseal
 key: cocdarkseal
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - darkseal
 author: coc

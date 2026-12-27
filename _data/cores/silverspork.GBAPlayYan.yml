@@ -2,7 +2,6 @@
 id: silverspork.GBAPlayYan
 key: silversporkGBAPlayYan
 repository_key: silverspork/openfpga-play-yan
-funding:
 platform_ids:
 - gba_playyan
 author: silverspork

@@ -2,7 +2,6 @@
 id: obsidian.MarioBros
 key: obsidianMarioBros
 repository_key: obsidian-dot-dev/openfpga-mariobros
-funding:
 platform_ids:
 - mario
 author: obsidian

@@ -2,7 +2,6 @@
 id: Gm0rk.AtariG1_PitFight
 key: Gm0rkAtariG1_PitFight
 repository_key: gm0rk/arcade-atari-g1_pocket
-funding:
 platform_ids:
 - atari_g1
 author: Gm0rk

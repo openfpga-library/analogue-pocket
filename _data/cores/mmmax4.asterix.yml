@@ -2,7 +2,6 @@
 id: mmmax4.asterix
 key: mmmax4asterix
 repository_key: mmmax4/openfpga-asterix
-funding:
 platform_ids:
 - asterix
 author: mmmax4

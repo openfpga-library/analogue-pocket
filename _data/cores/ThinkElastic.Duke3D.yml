@@ -2,7 +2,6 @@
 id: ThinkElastic.Duke3D
 key: ThinkElasticDuke3D
 repository_key: openfpgaos/duke3d
-funding:
 platform_ids:
 - duke3d
 author: ThinkElastic

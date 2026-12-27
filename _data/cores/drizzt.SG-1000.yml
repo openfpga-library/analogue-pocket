@@ -2,9 +2,6 @@
 id: drizzt.SG-1000
 key: drizztSG-1000
 repository_key: drizzt/openfpga-sms
-funding:
-  github:
-  - https://github.com/sponsors/drizzt
 platform_ids:
 - sg1000
 author: drizzt

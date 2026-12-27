@@ -2,7 +2,6 @@
 id: bazset.IkkiSunsoft
 key: bazsetIkkiSunsoft
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - ikkisunsoft
 author: bazset

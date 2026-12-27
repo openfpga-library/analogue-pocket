@@ -2,7 +2,6 @@
 id: EmDav.totcarn
 key: EmDavtotcarn
 repository_key: emdavfpga-code/openfpga-midway-yunit
-funding:
 platform_ids:
 - totcarn
 author: EmDav

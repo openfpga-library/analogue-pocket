@@ -2,7 +2,6 @@
 id: bazset.Gorf
 key: bazsetGorf
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - gorf
 author: bazset

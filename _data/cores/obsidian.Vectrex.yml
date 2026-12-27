@@ -2,7 +2,6 @@
 id: obsidian.Vectrex
 key: obsidianVectrex
 repository_key: obsidian-dot-dev/openfpga-vectrex
-funding:
 platform_ids:
 - vectrex
 author: obsidian

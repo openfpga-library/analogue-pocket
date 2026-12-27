@@ -2,7 +2,6 @@
 id: coc.edrandy
 key: cocedrandy
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - edrandy
 author: coc

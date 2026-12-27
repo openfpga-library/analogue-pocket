@@ -2,7 +2,6 @@
 id: bazset.IremM62
 key: bazsetIremM62
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - iremm62
 author: bazset

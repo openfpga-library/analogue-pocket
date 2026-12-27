@@ -2,7 +2,6 @@
 id: bazset.Qix
 key: bazsetQix
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - qix
 author: bazset

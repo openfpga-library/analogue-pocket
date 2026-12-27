@@ -2,7 +2,6 @@
 id: laserrapt0r.MegaRace2
 key: laserrapt0rMegaRace2
 repository_key: laserrapt0r/openfpga-megarace2
-funding:
 platform_ids:
 - megarace2
 author: laserrapt0r

@@ -2,7 +2,6 @@
 id: Spiritualized.Gameking
 key: SpiritualizedGameking
 repository_key: spiritualized1997/openfpga-game-king
-funding:
 platform_ids:
 - game_king
 author: Spiritualized

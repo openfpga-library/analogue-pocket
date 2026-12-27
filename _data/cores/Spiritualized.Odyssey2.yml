@@ -2,7 +2,6 @@
 id: Spiritualized.Odyssey2
 key: SpiritualizedOdyssey2
 repository_key: spiritualized1997/openfpga-odyssey-2
-funding:
 platform_ids:
 - odyssey2
 author: Spiritualized

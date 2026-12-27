@@ -2,7 +2,6 @@
 id: nulliocaesar.ATetris
 key: nulliocaesarATetris
 repository_key: nulliocaesar/atetris-pocket
-funding:
 platform_ids:
 - atetris
 author: nulliocaesar

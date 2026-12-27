@@ -2,7 +2,6 @@
 id: pram0d.superhiimpact
 key: pram0dsuperhiimpact
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - superhiimpact
 - coinopkey

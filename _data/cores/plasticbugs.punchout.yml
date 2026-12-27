@@ -2,7 +2,6 @@
 id: plasticbugs.punchout
 key: plasticbugspunchout
 repository_key: plasticbugs/analogue-pocket-punchout
-funding:
 platform_ids:
 - punchout
 author: plasticbugs

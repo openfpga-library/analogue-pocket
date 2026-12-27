@@ -2,7 +2,6 @@
 id: finn2k1.MCatAdv
 key: finn2k1MCatAdv
 repository_key: finner/openfpga-wintechno
-funding:
 platform_ids:
 - mcatadv
 author: finn2k1

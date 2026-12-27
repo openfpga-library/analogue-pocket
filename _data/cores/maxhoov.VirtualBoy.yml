@@ -2,7 +2,6 @@
 id: maxhoov.VirtualBoy
 key: maxhoovVirtualBoy
 repository_key: maxhoov/virtualboypocket
-funding:
 platform_ids:
 - virtualboy
 author: maxhoov

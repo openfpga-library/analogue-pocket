@@ -2,7 +2,6 @@
 id: defgenx.C64
 key: defgenxC64
 repository_key: defgenx/openfpga-c64
-funding:
 platform_ids:
 - c64
 author: defgenx

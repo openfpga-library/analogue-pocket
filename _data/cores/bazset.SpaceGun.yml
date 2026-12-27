@@ -2,7 +2,6 @@
 id: bazset.SpaceGun
 key: bazsetSpaceGun
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - spacegun
 author: bazset

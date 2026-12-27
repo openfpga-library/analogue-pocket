@@ -2,12 +2,6 @@
 id: syltendo.salamander
 key: syltendosalamander
 repository_key: syltendo/openfpga-salamander
-funding:
-  github:
-  - https://github.com/sponsors/jotego
-  patreon: https://www.patreon.com/jotego
-  custom:
-  - https://www.paypal.me/topapate
 platform_ids:
 - salamander
 author: syltendo

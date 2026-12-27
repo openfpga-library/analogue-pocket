@@ -2,7 +2,6 @@
 id: finn2k1.SEGASYS1
 key: finn2k1SEGASYS1
 repository_key: finner/openfpga-segasys1
-funding:
 platform_ids:
 - segasys1
 author: finn2k1

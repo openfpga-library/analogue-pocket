@@ -2,12 +2,6 @@
 id: jotego.jtpinpon
 key: jotegojtpinpon
 repository_key: jotego/jtbin
-funding:
-  github:
-  - https://github.com/sponsors/jotego
-  patreon: https://www.patreon.com/jotego
-  custom:
-  - https://www.paypal.me/topapate
 platform_ids:
 - jtpinpon
 - jtpatreon

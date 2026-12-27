@@ -2,9 +2,6 @@
 id: HarpMudd.Tapper
 key: HarpMuddTapper
 repository_key: harpmudd/harpmudd.tapper
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME
 platform_ids:
 - tapper
 author: HarpMudd

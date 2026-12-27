@@ -2,7 +2,6 @@
 id: obsidian.Robotron
 key: obsidianRobotron
 repository_key: obsidian-dot-dev/openfpga-robotron
-funding:
 platform_ids:
 - robotron
 author: obsidian

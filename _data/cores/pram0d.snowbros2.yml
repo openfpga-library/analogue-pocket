@@ -2,7 +2,6 @@
 id: pram0d.snowbros2
 key: pram0dsnowbros2
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - snowbros2
 author: pram0d

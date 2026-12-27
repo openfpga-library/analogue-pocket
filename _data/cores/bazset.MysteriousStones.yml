@@ -2,7 +2,6 @@
 id: bazset.MysteriousStones
 key: bazsetMysteriousStones
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - mystston
 author: bazset

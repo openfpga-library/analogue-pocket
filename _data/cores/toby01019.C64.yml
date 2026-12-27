@@ -2,7 +2,6 @@
 id: toby01019.C64
 key: toby01019C64
 repository_key: toby01019/openfpga-c64-mister
-funding:
 platform_ids:
 - c64
 author: toby01019

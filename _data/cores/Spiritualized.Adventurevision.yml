@@ -2,7 +2,6 @@
 id: Spiritualized.Adventurevision
 key: SpiritualizedAdventurevision
 repository_key: spiritualized1997/openfpga-adventure-vision
-funding:
 platform_ids:
 - avision
 author: Spiritualized

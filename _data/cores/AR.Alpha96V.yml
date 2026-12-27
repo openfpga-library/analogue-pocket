@@ -2,7 +2,6 @@
 id: AR.Alpha96V
 key: ARAlpha96V
 repository_key: emdavfpga-code/openfpga-alpha96v
-funding:
 platform_ids:
 - alpha96v
 author: AR

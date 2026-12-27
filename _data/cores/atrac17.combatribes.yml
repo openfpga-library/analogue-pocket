@@ -2,7 +2,6 @@
 id: atrac17.combatribes
 key: atrac17combatribes
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - combatribes
 - coinopkey

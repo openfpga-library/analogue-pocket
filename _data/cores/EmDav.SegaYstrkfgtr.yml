@@ -2,7 +2,6 @@
 id: EmDav.SegaYstrkfgtr
 key: EmDavSegaYstrkfgtr
 repository_key: emdavfpga-code/openfpga-segayboard
-funding:
 platform_ids:
 - systrkfgtr
 author: EmDav

@@ -2,7 +2,6 @@
 id: EmDav.CPS3Multi
 key: EmDavCPS3Multi
 repository_key: emdavfpga-code/openfpga-cps3
-funding:
 platform_ids:
 - cps3multi
 author: EmDav

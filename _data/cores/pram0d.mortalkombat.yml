@@ -2,7 +2,6 @@
 id: pram0d.mortalkombat
 key: pram0dmortalkombat
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - mortalkombat
 - coinopkey

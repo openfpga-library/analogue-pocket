@@ -2,7 +2,6 @@
 id: EmDav.MK2
 key: EmDavMK2
 repository_key: emdavfpga-code/openfpga-mortalkombat2
-funding:
 platform_ids:
 - mk2
 author: EmDav

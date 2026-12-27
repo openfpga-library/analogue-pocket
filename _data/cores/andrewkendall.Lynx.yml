@@ -2,8 +2,6 @@
 id: andrewkendall.Lynx
 key: andrewkendallLynx
 repository_key: andrewkendall/openfpga-lynx-savestates
-funding:
-  ko_fi: https://ko-fi.com/budude2
 platform_ids:
 - lynx
 author: andrewkendall

@@ -2,7 +2,6 @@
 id: bazset.MachBreakers
 key: bazsetMachBreakers
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - machbreakers
 author: bazset

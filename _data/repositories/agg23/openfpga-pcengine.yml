@@ -3,3 +3,6 @@ name: openfpga-pcengine
 owner:
   login: agg23
 html_url: https://github.com/agg23/openfpga-pcengine
+funding:
+  github:
+  - https://github.com/sponsors/agg23

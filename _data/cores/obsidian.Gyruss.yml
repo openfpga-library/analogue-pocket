@@ -2,7 +2,6 @@
 id: obsidian.Gyruss
 key: obsidianGyruss
 repository_key: obsidian-dot-dev/openfpga-gyruss
-funding:
 platform_ids:
 - gyruss
 author: obsidian

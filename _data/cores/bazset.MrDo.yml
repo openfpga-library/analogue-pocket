@@ -2,7 +2,6 @@
 id: bazset.MrDo
 key: bazsetMrDo
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - mrdo
 author: bazset

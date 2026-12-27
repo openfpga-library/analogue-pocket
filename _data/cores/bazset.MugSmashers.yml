@@ -2,7 +2,6 @@
 id: bazset.MugSmashers
 key: bazsetMugSmashers
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - mugsmash
 author: bazset

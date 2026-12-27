@@ -2,7 +2,6 @@
 id: plasticbugs.bbcmicro
 key: plasticbugsbbcmicro
 repository_key: plasticbugs/bbcmicro
-funding:
 platform_ids:
 - bbcmicro
 author: plasticbugs

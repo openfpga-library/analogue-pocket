@@ -2,7 +2,6 @@
 id: rolandking.Jailbreak
 key: rolandkingJailbreak
 repository_key: rolandking/openfpga-jailbreak
-funding:
 platform_ids:
 - jailbreak
 author: rolandking

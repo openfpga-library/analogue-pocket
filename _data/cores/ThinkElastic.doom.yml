@@ -2,7 +2,6 @@
 id: ThinkElastic.doom
 key: ThinkElasticdoom
 repository_key: openfpgaos/doom
-funding:
 platform_ids:
 - doom
 author: ThinkElastic

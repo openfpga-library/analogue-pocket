@@ -3,3 +3,6 @@ name: arcade-digdug
 owner:
   login: opengateware
 html_url: https://github.com/opengateware/arcade-digdug
+funding:
+  custom:
+  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN

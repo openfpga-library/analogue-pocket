@@ -2,7 +2,6 @@
 id: obsidian.Starforce
 key: obsidianStarforce
 repository_key: obsidian-dot-dev/openfpga-starforce
-funding:
 platform_ids:
 - starforce
 author: obsidian

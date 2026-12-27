@@ -2,7 +2,6 @@
 id: frazilpop.Genesis
 key: frazilpopGenesis
 repository_key: frazilpop/genesis-pocket
-funding:
 platform_ids:
 - genesis
 - analogizer

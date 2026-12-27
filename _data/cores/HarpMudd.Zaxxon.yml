@@ -2,9 +2,6 @@
 id: HarpMudd.Zaxxon
 key: HarpMuddZaxxon
 repository_key: harpmudd/harpmudd.zaxxon
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME
 platform_ids:
 - zaxxon
 author: HarpMudd

@@ -2,7 +2,6 @@
 id: Miasmark.Intellivision
 key: MiasmarkIntellivision
 repository_key: miasmark/openfpga-intellivision
-funding:
 platform_ids:
 - intv
 author: Miasmark

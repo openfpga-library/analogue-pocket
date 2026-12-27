@@ -2,7 +2,6 @@
 id: EmDav.IGSPGMType2
 key: EmDavIGSPGMType2
 repository_key: emdavfpga-code/openfpga-polygamemaster
-funding:
 platform_ids:
 - igspgm
 author: EmDav

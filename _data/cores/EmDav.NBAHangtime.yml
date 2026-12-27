@@ -2,7 +2,6 @@
 id: EmDav.NBAHangtime
 key: EmDavNBAHangtime
 repository_key: emdavfpga-code/openfpga-nbahangtime
-funding:
 platform_ids:
 - nbahangt
 author: EmDav

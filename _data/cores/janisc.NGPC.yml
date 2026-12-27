@@ -2,7 +2,6 @@
 id: janisc.NGPC
 key: janiscNGPC
 repository_key: janisc/openfpga-ngpc
-funding:
 platform_ids:
 - ngpc
 author: janisc

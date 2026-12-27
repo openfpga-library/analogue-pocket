@@ -2,7 +2,6 @@
 id: coc.thndzone
 key: cocthndzone
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - thndzone
 author: coc

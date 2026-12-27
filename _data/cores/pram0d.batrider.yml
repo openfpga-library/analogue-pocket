@@ -2,7 +2,6 @@
 id: pram0d.batrider
 key: pram0dbatrider
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - batrider
 author: pram0d

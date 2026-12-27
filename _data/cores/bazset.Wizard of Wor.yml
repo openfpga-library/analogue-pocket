@@ -2,7 +2,6 @@
 id: bazset.Wizard of Wor
 key: bazsetWizard_of_Wor
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - wizardofwor
 author: bazset

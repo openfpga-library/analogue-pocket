@@ -2,7 +2,6 @@
 id: bazset.toki_bazset
 key: bazsettoki_bazset
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - toki
 author: bazset

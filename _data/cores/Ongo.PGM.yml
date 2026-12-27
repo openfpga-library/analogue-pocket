@@ -2,7 +2,6 @@
 id: Ongo.PGM
 key: OngoPGM
 repository_key: ongogablogian/openfpga-pgm
-funding:
 platform_ids:
 - pgm
 author: Ongo

@@ -2,7 +2,6 @@
 id: frazilpop.X68000
 key: frazilpopX68000
 repository_key: frazilpop/x68000-pocket
-funding:
 platform_ids:
 - x68000
 author: frazilpop

@@ -3,3 +3,6 @@ name: openfpga-SMS
 owner:
   login: RndMnkIII
 html_url: https://github.com/RndMnkIII/openfpga-SMS
+funding:
+  github:
+  - https://github.com/sponsors/drizzt

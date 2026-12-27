@@ -39,7 +39,8 @@ module Inventory
       releases = File.exist?(releases_file) ? load_yaml(releases_file) : []
 
       repository = load_yaml(repository_path(summary.fetch('repository_key')))
-      @cores_cache[core_id] = Core.new(core_id, repository, releases, summary['funding'])
+      funding = repository.delete('funding')
+      @cores_cache[core_id] = Core.new(core_id, repository, releases, funding)
     end
 
     def cores
@@ -71,7 +72,9 @@ module Inventory
       return if core.releases.empty?
 
       @cores_cache[core.id] = core
-      write_yaml(repository_path(Core.repository_key(core.repository)), core.repository)
+      # Funding is a property of the repository, so it's stored alongside the repository metadata
+      repository = core.funding.nil? ? core.repository : core.repository.merge('funding' => core.funding)
+      write_yaml(repository_path(Core.repository_key(core.repository)), repository)
       write_yaml(File.join(@cores_path, "#{core.id}.yml"), core.to_h)
       write_yaml(File.join(@releases_path, "#{core.id}.yml"), core.releases)
     end

@@ -2,7 +2,6 @@
 id: August.Mazinger
 key: AugustMazinger
 repository_key: augustinwinter/openfpga-cave
-funding:
 platform_ids:
 - cave
 author: August

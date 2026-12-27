@@ -2,7 +2,6 @@
 id: coc.snowbros
 key: cocsnowbros
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - snowbros
 author: coc

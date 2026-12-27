@@ -2,7 +2,6 @@
 id: atrac17.pipibibs
 key: atrac17pipibibs
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - pipibibs
 author: atrac17

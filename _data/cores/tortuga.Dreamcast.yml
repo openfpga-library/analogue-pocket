@@ -2,7 +2,6 @@
 id: tortuga.Dreamcast
 key: tortugaDreamcast
 repository_key: tortugaveloz/pocket-dreamcast
-funding:
 platform_ids:
 - dreamcast
 author: tortuga

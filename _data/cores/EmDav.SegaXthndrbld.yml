@@ -2,7 +2,6 @@
 id: EmDav.SegaXthndrbld
 key: EmDavSegaXthndrbld
 repository_key: emdavfpga-code/openfpga-segaxboard
-funding:
 platform_ids:
 - sxthndrbld
 author: EmDav

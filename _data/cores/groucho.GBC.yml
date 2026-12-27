@@ -2,7 +2,6 @@
 id: groucho.GBC
 key: grouchoGBC
 repository_key: grouchoglasses42/openfpga-gbc
-funding:
 platform_ids:
 - gbc
 author: groucho

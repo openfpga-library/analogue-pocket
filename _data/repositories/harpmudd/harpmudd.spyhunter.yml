@@ -3,3 +3,6 @@ name: HarpMudd.spyhunter
 owner:
   login: harpmudd
 html_url: https://github.com/harpmudd/HarpMudd.spyhunter
+funding:
+  custom:
+  - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME

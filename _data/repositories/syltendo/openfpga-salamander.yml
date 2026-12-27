@@ -3,3 +3,9 @@ name: openfpga-salamander
 owner:
   login: syltendo
 html_url: https://github.com/syltendo/openfpga-salamander
+funding:
+  github:
+  - https://github.com/sponsors/jotego
+  patreon: https://www.patreon.com/jotego
+  custom:
+  - https://www.paypal.me/topapate

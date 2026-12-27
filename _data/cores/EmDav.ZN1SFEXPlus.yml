@@ -2,7 +2,6 @@
 id: EmDav.ZN1SFEXPlus
 key: EmDavZN1SFEXPlus
 repository_key: emdavfpga-code/openfpga-capcom-zn1
-funding:
 platform_ids:
 - zn1sfexp
 author: EmDav

@@ -2,9 +2,6 @@
 id: stilvoid.PocketCPC
 key: stilvoidPocketCPC
 repository_key: stilvoid/pocketcpc
-funding:
-  github:
-  - https://github.com/sponsors/stilvoid
 platform_ids:
 - amstrad
 author: stilvoid

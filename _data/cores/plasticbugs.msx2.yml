@@ -2,7 +2,6 @@
 id: plasticbugs.msx2
 key: plasticbugsmsx2
 repository_key: plasticbugs/analogue-pocket-msx2
-funding:
 platform_ids:
 - msx2
 - analogizer

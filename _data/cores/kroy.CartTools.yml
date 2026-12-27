@@ -2,8 +2,6 @@
 id: kroy.CartTools
 key: kroyCartTools
 repository_key: kroy-the-rabbit/openfpga-carttools
-funding:
-  ko_fi: https://ko-fi.com/mincer_ray
 platform_ids:
 - carttools
 author: kroy

@@ -2,7 +2,6 @@
 id: EmDav.WWFMania
 key: EmDavWWFMania
 repository_key: emdavfpga-code/openfpga-wwfwrestlemania
-funding:
 platform_ids:
 - wwfmania
 author: EmDav

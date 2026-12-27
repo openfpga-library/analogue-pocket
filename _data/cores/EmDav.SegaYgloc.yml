@@ -2,7 +2,6 @@
 id: EmDav.SegaYgloc
 key: EmDavSegaYgloc
 repository_key: emdavfpga-code/openfpga-segayboard
-funding:
 platform_ids:
 - sygloc
 author: EmDav

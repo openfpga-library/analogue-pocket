@@ -2,8 +2,6 @@
 id: GuardianSoul.PlayStation
 key: GuardianSoulPlayStation
 repository_key: guardiansoul/openfpga-playstation
-funding:
-  ko_fi: https://ko-fi.com/guardiansoul7
 platform_ids:
 - playstation
 - analogizer

@@ -2,7 +2,6 @@
 id: atrac17.truxton2
 key: atrac17truxton2
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - truxton2
 author: atrac17

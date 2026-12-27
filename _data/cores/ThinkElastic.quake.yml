@@ -2,7 +2,6 @@
 id: ThinkElastic.quake
 key: ThinkElasticquake
 repository_key: openfpgaos/quake
-funding:
 platform_ids:
 - quake
 author: ThinkElastic

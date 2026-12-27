@@ -2,7 +2,6 @@
 id: obsidian.PocketTyrian
 key: obsidianPocketTyrian
 repository_key: obsidian-dot-dev/pockettyrian
-funding:
 platform_ids:
 - tyrian
 author: obsidian

@@ -2,7 +2,6 @@
 id: EmDav.ZN1StarGlad
 key: EmDavZN1StarGlad
 repository_key: emdavfpga-code/openfpga-capcom-zn1
-funding:
 platform_ids:
 - zn1star
 author: EmDav

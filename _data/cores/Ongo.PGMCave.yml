@@ -2,7 +2,6 @@
 id: Ongo.PGMCave
 key: OngoPGMCave
 repository_key: ongogablogian/openfpga-pgmcave
-funding:
 platform_ids:
 - igspgmcave
 author: Ongo

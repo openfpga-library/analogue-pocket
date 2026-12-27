@@ -2,7 +2,6 @@
 id: ericlewis.Genesis_Analogizer
 key: ericlewisGenesis_Analogizer
 repository_key: rndmnkiii/analogizer_openfpga-genesis
-funding:
 platform_ids:
 - genesis
 author: ericlewis

@@ -2,7 +2,6 @@
 id: EmDav.SegaXMulti
 key: EmDavSegaXMulti
 repository_key: emdavfpga-code/openfpga-segaxboard
-funding:
 platform_ids:
 - segaxmulti
 author: EmDav

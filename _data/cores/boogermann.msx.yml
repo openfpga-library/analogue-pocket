@@ -2,8 +2,6 @@
 id: boogermann.msx
 key: boogermannmsx
 repository_key: opengateware/computer-msx
-funding:
-  ko_fi: https://ko-fi.com/boogermann
 platform_ids:
 - msx
 author: boogermann

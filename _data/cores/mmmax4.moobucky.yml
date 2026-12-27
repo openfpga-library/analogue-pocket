@@ -2,7 +2,6 @@
 id: mmmax4.moobucky
 key: mmmax4moobucky
 repository_key: mmmax4/openfpga-moobucky
-funding:
 platform_ids:
 - moobucky
 author: mmmax4

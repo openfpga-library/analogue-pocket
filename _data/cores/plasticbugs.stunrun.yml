@@ -2,7 +2,6 @@
 id: plasticbugs.stunrun
 key: plasticbugsstunrun
 repository_key: plasticbugs/analogue-pocket-stunrunner
-funding:
 platform_ids:
 - stunrun
 author: plasticbugs

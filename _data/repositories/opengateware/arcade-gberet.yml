@@ -3,3 +3,6 @@ name: arcade-gberet
 owner:
   login: opengateware
 html_url: https://github.com/opengateware/arcade-gberet
+funding:
+  custom:
+  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN

@@ -2,7 +2,6 @@
 id: plasticbugs.timepilot
 key: plasticbugstimepilot
 repository_key: plasticbugs/analogue-pocket-time-pilot
-funding:
 platform_ids:
 - timepilot
 author: plasticbugs

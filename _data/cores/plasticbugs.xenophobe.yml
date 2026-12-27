@@ -2,7 +2,6 @@
 id: plasticbugs.xenophobe
 key: plasticbugsxenophobe
 repository_key: plasticbugs/analogue-pocket-xenophobe
-funding:
 platform_ids:
 - xenophobe
 author: plasticbugs

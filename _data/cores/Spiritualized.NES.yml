@@ -2,7 +2,6 @@
 id: Spiritualized.NES
 key: SpiritualizedNES
 repository_key: spiritualized1997/openfpga-nes
-funding:
 platform_ids:
 - nes
 author: Spiritualized

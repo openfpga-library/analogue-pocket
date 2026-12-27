@@ -2,7 +2,6 @@
 id: pram0d.trog
 key: pram0dtrog
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - trog
 - coinopkey

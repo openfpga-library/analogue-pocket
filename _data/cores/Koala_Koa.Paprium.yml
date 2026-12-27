@@ -2,9 +2,6 @@
 id: Koala_Koa.Paprium
 key: Koala_KoaPaprium
 repository_key: thekoalakoa/paprium-pocket
-funding:
-  github:
-  - https://github.com/sponsors/thekoalakoa
 platform_ids:
 - paprium
 author: Koala_Koa

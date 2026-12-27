@@ -2,7 +2,6 @@
 id: silverspork.PowderToy
 key: silversporkPowderToy
 repository_key: silverspork/powdertoy_openfpga
-funding:
 platform_ids:
 - powdertoy
 author: silverspork

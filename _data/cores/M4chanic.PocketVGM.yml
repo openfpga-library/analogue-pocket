@@ -2,7 +2,6 @@
 id: M4chanic.PocketVGM
 key: M4chanicPocketVGM
 repository_key: m4chanic/pocketvgm
-funding:
 platform_ids:
 - pocketvgm
 author: M4chanic

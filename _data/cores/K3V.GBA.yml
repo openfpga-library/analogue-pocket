@@ -2,7 +2,6 @@
 id: K3V.GBA
 key: K3VGBA
 repository_key: k3v-68/k3v-gba
-funding:
 platform_ids:
 - gba
 author: K3V

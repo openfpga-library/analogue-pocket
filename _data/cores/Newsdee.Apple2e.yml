@@ -2,7 +2,6 @@
 id: Newsdee.Apple2e
 key: NewsdeeApple2e
 repository_key: newsdee/openfpga-apple2e
-funding:
 platform_ids:
 - apple2e
 author: Newsdee

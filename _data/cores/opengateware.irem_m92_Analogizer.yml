@@ -2,8 +2,6 @@
 id: opengateware.irem_m92_Analogizer
 key: opengatewareirem_m92_Analogizer
 repository_key: rndmnkiii/arcade-irem_m92_analogizer
-funding:
-  ko_fi: https://ko-fi.com/boogermann
 platform_ids:
 - irem_m92
 author: opengateware

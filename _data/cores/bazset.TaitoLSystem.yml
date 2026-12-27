@@ -2,7 +2,6 @@
 id: bazset.TaitoLSystem
 key: bazsetTaitoLSystem
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - taitol
 author: bazset

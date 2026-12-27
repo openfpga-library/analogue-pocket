@@ -2,7 +2,6 @@
 id: auricom79.OpenIce
 key: auricom79OpenIce
 repository_key: auricom79/openfpga-openice
-funding:
 platform_ids:
 - openice
 author: auricom79

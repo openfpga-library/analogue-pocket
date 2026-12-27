@@ -2,8 +2,6 @@
 id: nullobject.tecmo
 key: nullobjecttecmo
 repository_key: nullobject/openfpga-tecmo
-funding:
-  patreon: https://www.patreon.com/nullobject
 platform_ids:
 - tecmo
 author: nullobject

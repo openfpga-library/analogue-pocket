@@ -2,7 +2,6 @@
 id: bazset.EXPRO02
 key: bazsetEXPRO02
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - expro02
 author: bazset

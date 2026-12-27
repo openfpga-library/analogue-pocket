@@ -2,7 +2,6 @@
 id: coc.gijoe
 key: cocgijoe
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - gijoe
 author: coc

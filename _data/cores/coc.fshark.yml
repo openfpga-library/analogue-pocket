@@ -2,7 +2,6 @@
 id: coc.fshark
 key: cocfshark
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - fshark
 author: coc

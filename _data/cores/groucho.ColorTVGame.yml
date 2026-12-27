@@ -2,7 +2,6 @@
 id: groucho.ColorTVGame
 key: grouchoColorTVGame
 repository_key: grouchoglasses42/openfpga-colortvgame
-funding:
 platform_ids:
 - colortvgame
 author: groucho

@@ -2,7 +2,6 @@
 id: zenibako.pico8
 key: zenibakopico8
 repository_key: zenibako/pico8pocket
-funding:
 platform_ids:
 - pico8
 author: zenibako

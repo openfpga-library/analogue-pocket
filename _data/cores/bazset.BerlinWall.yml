@@ -2,7 +2,6 @@
 id: bazset.BerlinWall
 key: bazsetBerlinWall
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - berlwall
 author: bazset

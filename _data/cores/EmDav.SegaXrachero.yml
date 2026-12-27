@@ -2,7 +2,6 @@
 id: EmDav.SegaXrachero
 key: EmDavSegaXrachero
 repository_key: emdavfpga-code/openfpga-segaxboard
-funding:
 platform_ids:
 - sxrachero
 author: EmDav

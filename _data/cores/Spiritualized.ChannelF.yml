@@ -2,7 +2,6 @@
 id: Spiritualized.ChannelF
 key: SpiritualizedChannelF
 repository_key: spiritualized1997/openfpga-channel-f
-funding:
 platform_ids:
 - channel_f
 author: Spiritualized

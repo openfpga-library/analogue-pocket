@@ -2,7 +2,6 @@
 id: bazset.Technos6809
 key: bazsetTechnos6809
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - technos6809
 author: bazset

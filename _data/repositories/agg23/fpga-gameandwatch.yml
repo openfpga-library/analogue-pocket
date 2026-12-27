@@ -3,3 +3,6 @@ name: fpga-gameandwatch
 owner:
   login: agg23
 html_url: https://github.com/agg23/fpga-gameandwatch
+funding:
+  github:
+  - https://github.com/sponsors/agg23

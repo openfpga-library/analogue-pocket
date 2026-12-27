@@ -2,10 +2,6 @@
 id: agg23.WonderSwan
 key: agg23WonderSwan
 repository_key: agg23/openfpga-wonderswan
-funding:
-  github:
-  - https://github.com/sponsors/agg23
-  patreon: https://www.patreon.com/FPGAzumSpass
 platform_ids:
 - wonderswan
 author: agg23

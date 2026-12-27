@@ -2,7 +2,6 @@
 id: EmDav.SegaYMulti
 key: EmDavSegaYMulti
 repository_key: emdavfpga-code/openfpga-segayboard
-funding:
 platform_ids:
 - segaymulti
 author: EmDav

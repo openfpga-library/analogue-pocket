@@ -2,9 +2,6 @@
 id: boogermann.digdug
 key: boogermanndigdug
 repository_key: opengateware/arcade-digdug
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN
 platform_ids:
 - digdug
 author: boogermann

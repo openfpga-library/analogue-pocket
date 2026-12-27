@@ -2,7 +2,6 @@
 id: EmDav.StormBlade
 key: EmDavStormBlade
 repository_key: emdavfpga-code/openfpga-ssv
-funding:
 platform_ids:
 - stmblade
 author: EmDav

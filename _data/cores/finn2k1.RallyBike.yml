@@ -2,7 +2,6 @@
 id: finn2k1.RallyBike
 key: finn2k1RallyBike
 repository_key: finner/openfpga-rallybike
-funding:
 platform_ids:
 - rallybike
 author: finn2k1

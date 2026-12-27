@@ -2,7 +2,6 @@
 id: obsidian.System1_Analogizer
 key: obsidianSystem1_Analogizer
 repository_key: rndmnkiii/analogizer-openfpga-atarisystem1
-funding:
 platform_ids:
 - system1
 author: obsidian

@@ -2,9 +2,6 @@
 id: HarpMudd.SpyHunter
 key: HarpMuddSpyHunter
 repository_key: harpmudd/harpmudd.spyhunter
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME
 platform_ids:
 - spyhunter
 author: HarpMudd

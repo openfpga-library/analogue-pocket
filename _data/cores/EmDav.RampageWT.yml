@@ -2,7 +2,6 @@
 id: EmDav.RampageWT
 key: EmDavRampageWT
 repository_key: emdavfpga-code/openfpga-rampageworldtour
-funding:
 platform_ids:
 - rmpgwt
 author: EmDav

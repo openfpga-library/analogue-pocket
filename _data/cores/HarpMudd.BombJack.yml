@@ -2,9 +2,6 @@
 id: HarpMudd.BombJack
 key: HarpMuddBombJack
 repository_key: harpmudd/harpmudd.bombjack
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME
 platform_ids:
 - bombjack
 author: HarpMudd

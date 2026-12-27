@@ -2,7 +2,6 @@
 id: bazset.NintendoVS
 key: bazsetNintendoVS
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - nintendovs
 author: bazset

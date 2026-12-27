@@ -2,7 +2,6 @@
 id: somhi.flappybird
 key: somhiflappybird
 repository_key: somhi/flappybird
-funding:
 platform_ids:
 - flappybird
 author: somhi

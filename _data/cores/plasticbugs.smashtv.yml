@@ -2,7 +2,6 @@
 id: plasticbugs.smashtv
 key: plasticbugssmashtv
 repository_key: plasticbugs/smashtv
-funding:
 platform_ids:
 - smashtv
 author: plasticbugs

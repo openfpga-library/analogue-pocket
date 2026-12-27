@@ -2,7 +2,6 @@
 id: frazilpop.Cave 68000
 key: frazilpopCave_68000
 repository_key: frazilpop/cave-68000-pocket
-funding:
 platform_ids:
 - cave68000
 - analogizer

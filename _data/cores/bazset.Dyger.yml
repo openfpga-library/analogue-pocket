@@ -2,7 +2,6 @@
 id: bazset.Dyger
 key: bazsetDyger
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - dyger
 author: bazset

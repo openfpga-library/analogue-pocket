@@ -2,7 +2,6 @@
 id: EmDav.SegaXabcop
 key: EmDavSegaXabcop
 repository_key: emdavfpga-code/openfpga-segaxboard
-funding:
 platform_ids:
 - sxabcop
 author: EmDav

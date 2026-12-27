@@ -2,11 +2,6 @@
 id: RndMnkIII.NES_Analogizer
 key: RndMnkIIINES_Analogizer
 repository_key: rndmnkiii/openfpga-nes-analogizer
-funding:
-  patreon: https://www.patreon.com/RndMnkIII
-  custom:
-  - https://analogizer-fpga.com
-  - https://paypal.me/analogizer
 platform_ids:
 - nes
 - analogizer

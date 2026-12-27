@@ -2,7 +2,6 @@
 id: pram0d.narc
 key: pram0dnarc
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - narc
 - coinopkey

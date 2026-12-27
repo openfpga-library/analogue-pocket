@@ -2,7 +2,6 @@
 id: EmDav.TUnit
 key: EmDavTUnit
 repository_key: emdavfpga-code/openfpga-midway-tunit
-funding:
 platform_ids:
 - tunit
 author: EmDav

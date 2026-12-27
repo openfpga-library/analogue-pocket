@@ -2,7 +2,6 @@
 id: timboettiger.Pro Action Replay
 key: timboettigerPro_Action_Replay
 repository_key: timboettiger/openfpga-snes-pro-action-replay-mk3
-funding:
 platform_ids:
 - snes
 author: timboettiger

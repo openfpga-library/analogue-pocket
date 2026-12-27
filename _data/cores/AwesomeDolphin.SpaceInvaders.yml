@@ -2,7 +2,6 @@
 id: AwesomeDolphin.SpaceInvaders
 key: AwesomeDolphinSpaceInvaders
 repository_key: awesomedolphin/openfpga-spaceinvaders
-funding:
 platform_ids:
 - spaceinvaders
 author: AwesomeDolphin

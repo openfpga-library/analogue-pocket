@@ -2,7 +2,6 @@
 id: danmorelle.Astrocade
 key: danmorelleAstrocade
 repository_key: danmorelle/openfpga-astrocade
-funding:
 platform_ids:
 - astrocade
 author: danmorelle

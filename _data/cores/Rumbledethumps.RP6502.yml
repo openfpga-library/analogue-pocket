@@ -2,7 +2,6 @@
 id: Rumbledethumps.RP6502
 key: RumbledethumpsRP6502
 repository_key: picocomputer/rp6502
-funding:
 platform_ids:
 - rp6502
 author: Rumbledethumps

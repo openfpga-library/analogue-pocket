@@ -3,3 +3,5 @@ name: openfpga-tecmo
 owner:
   login: nullobject
 html_url: https://github.com/nullobject/openfpga-tecmo
+funding:
+  patreon: https://www.patreon.com/nullobject

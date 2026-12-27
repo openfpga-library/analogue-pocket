@@ -2,7 +2,6 @@
 id: August.Macross II
 key: AugustMacross_II
 repository_key: augustinwinter/openfpga-macross2
-funding:
 platform_ids:
 - nmk16_m2
 author: August

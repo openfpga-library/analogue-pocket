@@ -2,7 +2,6 @@
 id: coc.dblewing
 key: cocdblewing
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - dblewing
 author: coc

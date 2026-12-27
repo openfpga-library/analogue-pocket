@@ -2,7 +2,6 @@
 id: EmDav.SegaYgforce2
 key: EmDavSegaYgforce2
 repository_key: emdavfpga-code/openfpga-segayboard
-funding:
 platform_ids:
 - sygforce2
 author: EmDav

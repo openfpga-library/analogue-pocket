@@ -3,3 +3,9 @@ name: jtbin
 owner:
   login: jotego
 html_url: https://github.com/jotego/jtbin
+funding:
+  github:
+  - https://github.com/sponsors/jotego
+  patreon: https://www.patreon.com/jotego
+  custom:
+  - https://www.paypal.me/topapate

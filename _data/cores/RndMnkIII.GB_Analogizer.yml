@@ -2,8 +2,6 @@
 id: RndMnkIII.GB_Analogizer
 key: RndMnkIIIGB_Analogizer
 repository_key: rndmnkiii/analogizer_openfpga-gbc
-funding:
-  ko_fi: https://ko-fi.com/budude2
 platform_ids:
 - gb
 - analogizer

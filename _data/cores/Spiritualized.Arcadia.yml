@@ -2,7 +2,6 @@
 id: Spiritualized.Arcadia
 key: SpiritualizedArcadia
 repository_key: spiritualized1997/openfpga-arcadia
-funding:
 platform_ids:
 - arcadia
 author: Spiritualized

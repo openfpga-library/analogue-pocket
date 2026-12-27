@@ -2,11 +2,6 @@
 id: RndMnkIII.irem_m72_Analogizer
 key: RndMnkIIIirem_m72_Analogizer
 repository_key: rndmnkiii/arcade-irem_m72_analogizer
-funding:
-  patreon: https://www.patreon.com/RndMnkIII
-  custom:
-  - https://analogizer-fpga.com
-  - https://paypal.me/analogizer
 platform_ids:
 - irem_m72
 - analogizer

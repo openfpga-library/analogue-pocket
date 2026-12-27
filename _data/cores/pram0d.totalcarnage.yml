@@ -2,7 +2,6 @@
 id: pram0d.totalcarnage
 key: pram0dtotalcarnage
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - totalcarnage
 - coinopkey

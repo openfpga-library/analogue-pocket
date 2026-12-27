@@ -2,7 +2,6 @@
 id: Spiritualized.Genesis
 key: SpiritualizedGenesis
 repository_key: spiritualized1997/openfpga-genesis
-funding:
 platform_ids:
 - genesis
 author: Spiritualized

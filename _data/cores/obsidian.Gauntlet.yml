@@ -2,7 +2,6 @@
 id: obsidian.Gauntlet
 key: obsidianGauntlet
 repository_key: obsidian-dot-dev/openfpga-gauntlet
-funding:
 platform_ids:
 - gauntlet
 author: obsidian

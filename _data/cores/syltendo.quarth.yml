@@ -2,7 +2,6 @@
 id: syltendo.quarth
 key: syltendoquarth
 repository_key: syltendo/openfpga-quarth
-funding:
 platform_ids:
 - quarth
 author: syltendo

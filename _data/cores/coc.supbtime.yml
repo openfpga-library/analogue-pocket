@@ -2,7 +2,6 @@
 id: coc.supbtime
 key: cocsupbtime
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - supbtime
 author: coc

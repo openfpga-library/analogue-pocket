@@ -2,7 +2,6 @@
 id: bertrandom.SkyRoads
 key: bertrandomSkyRoads
 repository_key: bertrandom/skyroads-pocket
-funding:
 platform_ids:
 - skyroads
 author: bertrandom

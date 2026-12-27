@@ -2,9 +2,6 @@
 id: agg23.PC Engine_Analogizer
 key: agg23PC_Engine_Analogizer
 repository_key: rndmnkiii/analogizer_openfpga-pcengine
-funding:
-  github:
-  - https://github.com/sponsors/agg23
 platform_ids:
 - pce
 author: agg23

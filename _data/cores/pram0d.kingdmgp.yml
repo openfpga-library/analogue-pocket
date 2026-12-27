@@ -2,7 +2,6 @@
 id: pram0d.kingdmgp
 key: pram0dkingdmgp
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - kingdmgp
 author: pram0d

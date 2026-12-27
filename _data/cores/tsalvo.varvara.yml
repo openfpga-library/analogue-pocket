@@ -2,7 +2,6 @@
 id: tsalvo.varvara
 key: tsalvovarvara
 repository_key: tsalvo/openfpga-varvara
-funding:
 platform_ids:
 - varvara
 author: tsalvo

@@ -3,3 +3,6 @@ name: HarpMudd.tapper
 owner:
   login: harpmudd
 html_url: https://github.com/harpmudd/HarpMudd.tapper
+funding:
+  custom:
+  - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME

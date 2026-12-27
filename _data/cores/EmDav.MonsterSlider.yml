@@ -2,7 +2,6 @@
 id: EmDav.MonsterSlider
 key: EmDavMonsterSlider
 repository_key: emdavfpga-code/openfpga-ssv
-funding:
 platform_ids:
 - mslider
 author: EmDav

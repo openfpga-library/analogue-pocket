@@ -2,7 +2,6 @@
 id: coc.lkage
 key: coclkage
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - lkage
 author: coc

@@ -2,10 +2,6 @@
 id: boogermann.bankpanic
 key: boogermannbankpanic
 repository_key: opengateware/arcade-bankp
-funding:
-  patreon: https://www.patreon.com/pierco
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN
 platform_ids:
 - bankpanic
 author: boogermann

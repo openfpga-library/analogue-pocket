@@ -3,3 +3,7 @@ name: openfpga-SNES-Analogizer
 owner:
   login: RndMnkIII
 html_url: https://github.com/RndMnkIII/openfpga-SNES-Analogizer
+funding:
+  github:
+  - https://github.com/sponsors/agg23
+  patreon: https://www.patreon.com/srg320

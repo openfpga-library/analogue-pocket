@@ -2,9 +2,6 @@
 id: boogermann.galaga
 key: boogermanngalaga
 repository_key: opengateware/arcade-galaga
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN
 platform_ids:
 - galaga
 author: boogermann

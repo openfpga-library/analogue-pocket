@@ -2,7 +2,6 @@
 id: EmDav.trog
 key: EmDavtrog
 repository_key: emdavfpga-code/openfpga-midway-yunit
-funding:
 platform_ids:
 - trog
 author: EmDav

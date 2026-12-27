@@ -3,3 +3,8 @@ name: Analogizer_openFPGA-XaindSleena
 owner:
   login: RndMnkIII
 html_url: https://github.com/RndMnkIII/Analogizer_openFPGA-XaindSleena
+funding:
+  patreon: https://www.patreon.com/RndMnkIII
+  custom:
+  - https://analogizer-fpga.com
+  - https://www.patreon.com/cw/RndMnkIII

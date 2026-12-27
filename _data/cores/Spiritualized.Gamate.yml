@@ -2,7 +2,6 @@
 id: Spiritualized.Gamate
 key: SpiritualizedGamate
 repository_key: spiritualized1997/openfpga-gamate
-funding:
 platform_ids:
 - gamate
 author: Spiritualized

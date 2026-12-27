@@ -2,7 +2,6 @@
 id: bazset.NamcoSystem1
 key: bazsetNamcoSystem1
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - namcos1
 author: bazset

@@ -2,8 +2,6 @@
 id: mmnbass.System32
 key: mmnbassSystem32
 repository_key: mmnbass/openfpga-system32
-funding:
-  ko_fi: https://ko-fi.com/mmnbass
 platform_ids:
 - segas32
 author: mmnbass

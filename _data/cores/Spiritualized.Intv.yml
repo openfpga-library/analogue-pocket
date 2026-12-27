@@ -2,7 +2,6 @@
 id: Spiritualized.Intv
 key: SpiritualizedIntv
 repository_key: spiritualized1997/openfpga-intellivision
-funding:
 platform_ids:
 - intv
 author: Spiritualized

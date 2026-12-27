@@ -2,7 +2,6 @@
 id: bazset.Rally2
 key: bazsetRally2
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - gtmr2
 author: bazset

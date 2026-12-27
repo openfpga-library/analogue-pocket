@@ -2,7 +2,6 @@
 id: obsidian.SpaceInvaders
 key: obsidianSpaceInvaders
 repository_key: obsidian-dot-dev/openfpga-spaceinvaders
-funding:
 platform_ids:
 - spaceinvaders
 author: obsidian

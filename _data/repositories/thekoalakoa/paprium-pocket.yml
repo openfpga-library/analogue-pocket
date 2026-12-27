@@ -3,3 +3,6 @@ name: paprium-pocket
 owner:
   login: thekoalakoa
 html_url: https://github.com/thekoalakoa/paprium-pocket
+funding:
+  github:
+  - https://github.com/sponsors/thekoalakoa

@@ -2,7 +2,6 @@
 id: bazset.gp2test
 key: bazsetgp2test
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - gp2_bazset
 author: bazset

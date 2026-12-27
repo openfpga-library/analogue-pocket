@@ -2,9 +2,6 @@
 id: agg23.Pong
 key: agg23Pong
 repository_key: agg23/openfpga-pong
-funding:
-  github:
-  - https://github.com/sponsors/agg23
 platform_ids:
 - pong
 author: agg23

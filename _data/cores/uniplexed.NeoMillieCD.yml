@@ -2,9 +2,6 @@
 id: uniplexed.NeoMillieCD
 key: uniplexedNeoMillieCD
 repository_key: uniplexed/neomillie
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628
 platform_ids:
 - ngcd
 author: uniplexed

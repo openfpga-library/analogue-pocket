@@ -2,8 +2,6 @@
 id: budude2.GB
 key: budude2GB
 repository_key: budude2/openfpga-gbc
-funding:
-  ko_fi: https://ko-fi.com/budude2
 platform_ids:
 - gb
 author: budude2

@@ -2,7 +2,6 @@
 id: EmDav.UltraXWeapons
 key: EmDavUltraXWeapons
 repository_key: emdavfpga-code/openfpga-ssv
-funding:
 platform_ids:
 - ultrax
 author: EmDav

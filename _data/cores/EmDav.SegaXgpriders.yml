@@ -2,7 +2,6 @@
 id: EmDav.SegaXgpriders
 key: EmDavSegaXgpriders
 repository_key: emdavfpga-code/openfpga-segaxboard
-funding:
 platform_ids:
 - sxgpriders
 author: EmDav

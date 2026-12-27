@@ -2,7 +2,6 @@
 id: bazset.Toaplan68K
 key: bazsetToaplan68K
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - toaplan68k
 author: bazset

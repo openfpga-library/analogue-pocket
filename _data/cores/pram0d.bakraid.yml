@@ -2,7 +2,6 @@
 id: pram0d.bakraid
 key: pram0dbakraid
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - bakraid
 author: pram0d

@@ -2,7 +2,6 @@
 id: TheDiscordian.hexen
 key: TheDiscordianhexen
 repository_key: openfpgaos/doom
-funding:
 platform_ids:
 - hexen
 author: TheDiscordian

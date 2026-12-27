@@ -2,7 +2,6 @@
 id: obsidian.DonkeyKongJr
 key: obsidianDonkeyKongJr
 repository_key: obsidian-dot-dev/openfpga-donkeykongjunior
-funding:
 platform_ids:
 - dkongjr
 author: obsidian

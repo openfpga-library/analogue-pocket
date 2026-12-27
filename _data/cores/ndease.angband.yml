@@ -2,7 +2,6 @@
 id: ndease.angband
 key: ndeaseangband
 repository_key: ndease/pocketangband
-funding:
 platform_ids:
 - angband
 author: ndease

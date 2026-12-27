@@ -2,9 +2,6 @@
 id: agg23.GameAndWatch
 key: agg23GameAndWatch
 repository_key: agg23/fpga-gameandwatch
-funding:
-  github:
-  - https://github.com/sponsors/agg23
 platform_ids:
 - gameandwatch
 author: agg23

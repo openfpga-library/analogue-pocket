@@ -2,7 +2,6 @@
 id: MorganVieira.Rally-X
 key: MorganVieiraRally-X
 repository_key: morgan-vieira/openfpga-rallyx
-funding:
 platform_ids:
 - rallyx
 - analogizer

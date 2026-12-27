@@ -2,7 +2,6 @@
 id: desaster.PCXT
 key: desasterPCXT
 repository_key: desaster/openfpga-pcxt
-funding:
 platform_ids:
 - pcxt
 author: desaster

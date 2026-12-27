@@ -2,7 +2,6 @@
 id: Spiritualized.Supervision
 key: SpiritualizedSupervision
 repository_key: spiritualized1997/openfpga-supervision
-funding:
 platform_ids:
 - supervision
 author: Spiritualized

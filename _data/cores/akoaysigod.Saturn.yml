@@ -2,7 +2,6 @@
 id: akoaysigod.Saturn
 key: akoaysigodSaturn
 repository_key: akoaysigod/pocket_saturn_core
-funding:
 platform_ids:
 - saturn
 author: akoaysigod

@@ -2,7 +2,6 @@
 id: EmDav.SegaXsmgp
 key: EmDavSegaXsmgp
 repository_key: emdavfpga-code/openfpga-segaxboard
-funding:
 platform_ids:
 - sxsmgp
 author: EmDav

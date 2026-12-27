@@ -2,7 +2,6 @@
 id: obsidian.Druaga
 key: obsidianDruaga
 repository_key: obsidian-dot-dev/openfpga-druaga
-funding:
 platform_ids:
 - druaga
 author: obsidian

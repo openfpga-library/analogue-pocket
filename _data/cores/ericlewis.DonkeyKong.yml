@@ -2,7 +2,6 @@
 id: ericlewis.DonkeyKong
 key: ericlewisDonkeyKong
 repository_key: ericlewis/openfpga-donkeykong
-funding:
 platform_ids:
 - donkeykong
 author: ericlewis

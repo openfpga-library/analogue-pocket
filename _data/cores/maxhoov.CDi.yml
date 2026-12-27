@@ -2,7 +2,6 @@
 id: maxhoov.CDi
 key: maxhoovCDi
 repository_key: maxhoov/cdipocket
-funding:
 platform_ids:
 - cdi
 author: maxhoov

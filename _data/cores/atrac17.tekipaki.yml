@@ -2,7 +2,6 @@
 id: atrac17.tekipaki
 key: atrac17tekipaki
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - tekipaki
 author: atrac17

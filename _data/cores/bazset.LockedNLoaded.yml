@@ -2,7 +2,6 @@
 id: bazset.LockedNLoaded
 key: bazsetLockedNLoaded
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - lockloadu
 author: bazset

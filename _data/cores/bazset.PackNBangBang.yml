@@ -2,7 +2,6 @@
 id: bazset.PackNBangBang
 key: bazsetPackNBangBang
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - packbang
 author: bazset

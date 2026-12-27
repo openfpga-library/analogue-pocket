@@ -2,7 +2,6 @@
 id: mee55237.GameTank
 key: mee55237GameTank
 repository_key: mee55237/openfpga-gametank
-funding:
 platform_ids:
 - gametank
 author: mee55237

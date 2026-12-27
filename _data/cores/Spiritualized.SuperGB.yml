@@ -2,7 +2,6 @@
 id: Spiritualized.SuperGB
 key: SpiritualizedSuperGB
 repository_key: spiritualized1997/openfpga-super-gb
-funding:
 platform_ids:
 - sgb
 author: Spiritualized

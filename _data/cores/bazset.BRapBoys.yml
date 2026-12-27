@@ -2,7 +2,6 @@
 id: bazset.BRapBoys
 key: bazsetBRapBoys
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - brapboys
 author: bazset

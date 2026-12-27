@@ -2,10 +2,6 @@
 id: agg23.SNES
 key: agg23SNES
 repository_key: agg23/openfpga-snes
-funding:
-  github:
-  - https://github.com/sponsors/agg23
-  patreon: https://www.patreon.com/srg320
 platform_ids:
 - snes
 author: agg23

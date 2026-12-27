@@ -2,7 +2,6 @@
 id: spoonelli.klaxp
 key: spoonelliklaxp
 repository_key: spoonelli/atari-dual-68k
-funding:
 platform_ids:
 - klaxp
 author: spoonelli

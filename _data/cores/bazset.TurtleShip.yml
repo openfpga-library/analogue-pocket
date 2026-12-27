@@ -2,7 +2,6 @@
 id: bazset.TurtleShip
 key: bazsetTurtleShip
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - turtship
 author: bazset

@@ -2,7 +2,6 @@
 id: EmDav.ChangeAirBlade
 key: EmDavChangeAirBlade
 repository_key: emdavfpga-code/openfpga-ssv
-funding:
 platform_ids:
 - cairblad
 author: EmDav

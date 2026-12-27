@@ -3,3 +3,6 @@ name: Analogizer_openfpga-pcengine
 owner:
   login: RndMnkIII
 html_url: https://github.com/RndMnkIII/Analogizer_openfpga-pcengine
+funding:
+  github:
+  - https://github.com/sponsors/agg23

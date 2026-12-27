@@ -2,11 +2,6 @@
 id: nullobject.tecmo_Analogizer
 key: nullobjecttecmo_Analogizer
 repository_key: rndmnkiii/analogizer_openfpga-tecmo
-funding:
-  patreon: https://www.patreon.com/RndMnkIII
-  custom:
-  - https://analogizer-fpga.com
-  - https://paypal.me/analogizer
 platform_ids:
 - tecmo
 - analogizer

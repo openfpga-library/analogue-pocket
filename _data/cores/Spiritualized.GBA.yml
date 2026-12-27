@@ -2,7 +2,6 @@
 id: Spiritualized.GBA
 key: SpiritualizedGBA
 repository_key: spiritualized1997/openfpga-gba
-funding:
 platform_ids:
 - gba
 author: Spiritualized

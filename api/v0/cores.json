@@ -47,7 +47,7 @@ layout: none
         {%- endfor %}
       ],
       "requires_license": {{ release.requires_license | jsonify }},
-      "sponsor": {{ core.funding | jsonify }},
+      "sponsor": {{ repository.funding | jsonify }},
       "updaters": {{ release.updaters | jsonify }}
     }
     {%- unless forloop.last %},{% endunless %}

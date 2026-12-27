@@ -2,10 +2,6 @@
 id: agg23.SNES_Analogizer
 key: agg23SNES_Analogizer
 repository_key: rndmnkiii/openfpga-snes-analogizer
-funding:
-  github:
-  - https://github.com/sponsors/agg23
-  patreon: https://www.patreon.com/srg320
 platform_ids:
 - snes
 author: agg23

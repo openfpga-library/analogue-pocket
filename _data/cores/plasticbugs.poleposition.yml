@@ -2,7 +2,6 @@
 id: plasticbugs.poleposition
 key: plasticbugspoleposition
 repository_key: plasticbugs/analogue-pocket-poleposition
-funding:
 platform_ids:
 - poleposition
 author: plasticbugs

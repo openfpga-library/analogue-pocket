@@ -2,7 +2,6 @@
 id: bazset.DiverBoy
 key: bazsetDiverBoy
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - diverboy
 author: bazset

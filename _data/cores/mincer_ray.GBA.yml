@@ -2,8 +2,6 @@
 id: mincer_ray.GBA
 key: mincer_rayGBA
 repository_key: mincer-ray/openfpga-gba
-funding:
-  ko_fi: https://ko-fi.com/mincer_ray
 platform_ids:
 - gba
 author: mincer_ray

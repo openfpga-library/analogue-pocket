@@ -2,7 +2,6 @@
 id: EmDav.SegaYpdrift
 key: EmDavSegaYpdrift
 repository_key: emdavfpga-code/openfpga-segayboard
-funding:
 platform_ids:
 - sypdrift
 author: EmDav

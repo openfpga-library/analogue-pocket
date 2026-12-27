@@ -2,7 +2,6 @@
 id: Spiritualized.Creativision
 key: SpiritualizedCreativision
 repository_key: spiritualized1997/openfpga-creativision
-funding:
 platform_ids:
 - creativision
 author: Spiritualized

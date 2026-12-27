@@ -2,7 +2,6 @@
 id: bazset.TaitoF2
 key: bazsetTaitoF2
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - taitof2
 author: bazset

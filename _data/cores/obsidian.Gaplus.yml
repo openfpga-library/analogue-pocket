@@ -2,7 +2,6 @@
 id: obsidian.Gaplus
 key: obsidianGaplus
 repository_key: obsidian-dot-dev/openfpga-gaplus
-funding:
 platform_ids:
 - gaplus
 author: obsidian

@@ -2,7 +2,6 @@
 id: mmmax4.pregx
 key: mmmax4pregx
 repository_key: mmmax4/openfpga-konami-pregx
-funding:
 platform_ids:
 - pregx
 author: mmmax4

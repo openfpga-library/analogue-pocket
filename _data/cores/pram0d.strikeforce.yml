@@ -2,7 +2,6 @@
 id: pram0d.strikeforce
 key: pram0dstrikeforce
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - strikeforce
 - coinopkey

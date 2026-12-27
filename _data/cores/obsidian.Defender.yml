@@ -2,7 +2,6 @@
 id: obsidian.Defender
 key: obsidianDefender
 repository_key: obsidian-dot-dev/openfpga-defender
-funding:
 platform_ids:
 - defender
 author: obsidian

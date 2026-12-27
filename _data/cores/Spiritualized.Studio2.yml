@@ -2,7 +2,6 @@
 id: Spiritualized.Studio2
 key: SpiritualizedStudio2
 repository_key: spiritualized1997/openfpga-studio-2
-funding:
 platform_ids:
 - studio2
 author: Spiritualized

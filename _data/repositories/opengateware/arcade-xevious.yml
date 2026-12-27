@@ -3,3 +3,6 @@ name: arcade-xevious
 owner:
   login: opengateware
 html_url: https://github.com/opengateware/arcade-xevious
+funding:
+  custom:
+  - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN

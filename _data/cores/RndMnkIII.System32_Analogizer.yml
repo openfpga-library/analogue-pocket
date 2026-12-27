@@ -2,8 +2,6 @@
 id: RndMnkIII.System32_Analogizer
 key: RndMnkIIISystem32_Analogizer
 repository_key: rndmnkiii/openfpga-system32
-funding:
-  ko_fi: https://ko-fi.com/mmnbass
 platform_ids:
 - segas32
 - analogizer

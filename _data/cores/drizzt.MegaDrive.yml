@@ -2,9 +2,6 @@
 id: drizzt.MegaDrive
 key: drizztMegaDrive
 repository_key: drizzt/openfpga-megadrive
-funding:
-  github:
-  - https://github.com/sponsors/drizzt
 platform_ids:
 - genesis
 author: drizzt

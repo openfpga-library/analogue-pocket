@@ -3,3 +3,6 @@ name: PocketCPC
 owner:
   login: stilvoid
 html_url: https://github.com/stilvoid/PocketCPC
+funding:
+  github:
+  - https://github.com/sponsors/stilvoid

@@ -2,7 +2,6 @@
 id: RetroDriven.SimCity
 key: RetroDrivenSimCity
 repository_key: retrodriven/retrodriven.simcity
-funding:
 platform_ids:
 - simcity
 author: RetroDriven

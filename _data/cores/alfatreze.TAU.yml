@@ -2,7 +2,6 @@
 id: alfatreze.TAU
 key: alfatrezeTAU
 repository_key: alfatreze/tau-alpha
-funding:
 platform_ids:
 - tau
 author: alfatreze

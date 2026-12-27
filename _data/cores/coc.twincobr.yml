@@ -2,7 +2,6 @@
 id: coc.twincobr
 key: coctwincobr
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - twincobr
 author: coc

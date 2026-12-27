@@ -2,7 +2,6 @@
 id: EmDav.SegaYrchase
 key: EmDavSegaYrchase
 repository_key: emdavfpga-code/openfpga-segayboard
-funding:
 platform_ids:
 - syrchase
 author: EmDav

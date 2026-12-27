@@ -2,7 +2,6 @@
 id: August.Macross
 key: AugustMacross
 repository_key: augustinwinter/openfpga-nmk16
-funding:
 platform_ids:
 - nmk16
 author: August

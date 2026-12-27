@@ -2,7 +2,6 @@
 id: Gorek.TamagotchiColor
 key: GorekTamagotchiColor
 repository_key: gorek-dmg/tamaemu-fpga-pocket
-funding:
 platform_ids:
 - tamagotchi
 author: Gorek

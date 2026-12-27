@@ -2,7 +2,6 @@
 id: coc.robocop2
 key: cocrobocop2
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - robocop2
 author: coc

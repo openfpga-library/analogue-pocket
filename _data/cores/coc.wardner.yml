@@ -2,7 +2,6 @@
 id: coc.wardner
 key: cocwardner
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - wardner
 author: coc

@@ -2,7 +2,6 @@
 id: neoge.MP3Player
 key: neogeMP3Player
 repository_key: neoge/pocket-mp3
-funding:
 platform_ids:
 - pocketmp3
 author: neoge

@@ -2,7 +2,6 @@
 id: mee55237.Minicube64
 key: mee55237Minicube64
 repository_key: mee55237/openfpga-minicube64
-funding:
 platform_ids:
 - minicube64
 author: mee55237

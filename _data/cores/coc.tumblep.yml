@@ -2,7 +2,6 @@
 id: coc.tumblep
 key: coctumblep
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - tumblep
 author: coc

@@ -2,9 +2,6 @@
 id: HarpMudd.Popeye
 key: HarpMuddPopeye
 repository_key: harpmudd/harpmudd.popeye
-funding:
-  custom:
-  - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME
 platform_ids:
 - popeye
 author: HarpMudd

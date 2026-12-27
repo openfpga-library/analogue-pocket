@@ -2,8 +2,6 @@
 id: EmDav.NightSlashers
 key: EmDavNightSlashers
 repository_key: emdavfpga-code/openfpga-nightslashers
-funding:
-  buy_me_a_coffee: https://buymeacoffee.com/emdavfpgav
 platform_ids:
 - nslashers
 author: EmDav

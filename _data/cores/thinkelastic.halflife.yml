@@ -2,7 +2,6 @@
 id: thinkelastic.halflife
 key: thinkelastichalflife
 repository_key: openfpgaos/half-life
-funding:
 platform_ids:
 - halflife
 author: thinkelastic

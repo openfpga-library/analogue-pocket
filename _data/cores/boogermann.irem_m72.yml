@@ -2,8 +2,6 @@
 id: boogermann.irem_m72
 key: boogermannirem_m72
 repository_key: opengateware/arcade-irem_m72
-funding:
-  ko_fi: https://ko-fi.com/boogermann
 platform_ids:
 - irem_m72
 author: boogermann

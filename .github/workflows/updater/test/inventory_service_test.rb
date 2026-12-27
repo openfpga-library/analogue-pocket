@@ -55,6 +55,9 @@ class InventoryServiceTest < Minitest::Test
     assert_equal [@release], loaded.releases
     assert_equal({ 'patreon' => 'https://example.com' }, loaded.funding)
     assert_equal summary, loaded.to_h
+    refute summary.key?('funding')
+    repository = YAML.safe_load_file(File.join(@directory, 'repositories', 'author', 'openfpga.example.yml'))
+    assert_equal({ 'patreon' => 'https://example.com' }, repository['funding'])
   end
 
   def test_empty_core_does_not_create_repository_file

@@ -2,7 +2,6 @@
 id: thinkelastic.Wolfenstein
 key: thinkelasticWolfenstein
 repository_key: openfpgaos/wolfenstein
-funding:
 platform_ids:
 - wolfenstein
 author: thinkelastic

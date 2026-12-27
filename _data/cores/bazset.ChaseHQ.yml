@@ -2,7 +2,6 @@
 id: bazset.ChaseHQ
 key: bazsetChaseHQ
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - chasehq
 author: bazset

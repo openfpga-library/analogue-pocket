@@ -2,7 +2,6 @@
 id: plasticbugs.toobin
 key: plasticbugstoobin
 repository_key: plasticbugs/toobin
-funding:
 platform_ids:
 - toobin
 author: plasticbugs

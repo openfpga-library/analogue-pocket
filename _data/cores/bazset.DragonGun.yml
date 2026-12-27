@@ -2,7 +2,6 @@
 id: bazset.DragonGun
 key: bazsetDragonGun
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - dragngun
 author: bazset

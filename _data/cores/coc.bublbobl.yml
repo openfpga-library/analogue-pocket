@@ -2,7 +2,6 @@
 id: coc.bublbobl
 key: cocbublbobl
 repository_key: coin-opcollection/distribution-openfpga
-funding:
 platform_ids:
 - bublbobl
 - coinopkey

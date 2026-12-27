@@ -2,7 +2,6 @@
 id: bazset.SegaSystemE
 key: bazsetSegaSystemE
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - segasysteme
 author: bazset

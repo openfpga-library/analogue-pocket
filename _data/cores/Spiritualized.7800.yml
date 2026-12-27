@@ -2,7 +2,6 @@
 id: Spiritualized.7800
 key: Spiritualized7800
 repository_key: spiritualized1997/openfpga-7800
-funding:
 platform_ids:
 - '7800'
 author: Spiritualized

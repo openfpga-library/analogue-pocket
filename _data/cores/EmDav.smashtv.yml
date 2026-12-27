@@ -2,7 +2,6 @@
 id: EmDav.smashtv
 key: EmDavsmashtv
 repository_key: emdavfpga-code/openfpga-midway-yunit
-funding:
 platform_ids:
 - smashtv
 author: EmDav

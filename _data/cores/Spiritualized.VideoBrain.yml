@@ -2,7 +2,6 @@
 id: Spiritualized.VideoBrain
 key: SpiritualizedVideoBrain
 repository_key: spiritualized1997/openfpga-videobrain
-funding:
 platform_ids:
 - videobrain
 author: Spiritualized

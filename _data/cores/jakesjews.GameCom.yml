@@ -2,7 +2,6 @@
 id: jakesjews.GameCom
 key: jakesjewsGameCom
 repository_key: jakesjews/analogue_pocket_gamecom
-funding:
 platform_ids:
 - gamecom
 author: jakesjews

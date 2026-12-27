@@ -2,7 +2,6 @@
 id: RndMnkIII.Amiga_Analogizer
 key: RndMnkIIIAmiga_Analogizer
 repository_key: rndmnkiii/analogizer-amiga
-funding:
 platform_ids:
 - amiga
 - analogizer

@@ -2,7 +2,6 @@
 id: EmDav.DriftOut94
 key: EmDavDriftOut94
 repository_key: emdavfpga-code/openfpga-ssv
-funding:
 platform_ids:
 - drifto94
 author: EmDav

@@ -2,8 +2,6 @@
 id: Interface2037.PocketWIDENES
 key: Interface2037PocketWIDENES
 repository_key: interface-2037/pocketwide-nes
-funding:
-  buy_me_a_coffee: https://buymeacoffee.com/interface2037
 platform_ids:
 - pocketwide_nes
 author: Interface2037

@@ -2,7 +2,6 @@
 id: opengateware.system_c
 key: opengatewaresystem_c
 repository_key: opengateware/openfpga-vault
-funding:
 platform_ids:
 - system_c
 author: opengateware

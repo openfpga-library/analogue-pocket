@@ -2,7 +2,6 @@
 id: bazset.CPS3
 key: bazsetCPS3
 repository_key: bazset/openfpga_bazset
-funding:
 platform_ids:
 - cps3
 author: bazset

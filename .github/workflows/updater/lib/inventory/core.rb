@@ -61,7 +61,6 @@ module Inventory
         'id' => @id,
         'key' => key,
         'repository_key' => Core.repository_key(@repository),
-        'funding' => @funding,
         'platform_ids' => metadata['platform_ids'],
         'author' => metadata['author'],
         'shortname' => metadata['shortname'],

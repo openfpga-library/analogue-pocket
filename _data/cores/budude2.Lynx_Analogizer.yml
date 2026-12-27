@@ -2,8 +2,6 @@
 id: budude2.Lynx_Analogizer
 key: budude2Lynx_Analogizer
 repository_key: rndmnkiii/analogizer-openfpga-atarilynx
-funding:
-  ko_fi: https://ko-fi.com/budude2
 platform_ids:
 - lynx
 author: budude2

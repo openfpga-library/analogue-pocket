@@ -2,7 +2,6 @@
 id: dave18.memtest
 key: dave18memtest
 repository_key: dave18/memtest_pocket
-funding:
 platform_ids:
 - memtest
 author: dave18

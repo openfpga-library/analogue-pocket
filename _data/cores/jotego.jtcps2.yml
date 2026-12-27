@@ -2,12 +2,6 @@
 id: jotego.jtcps2
 key: jotegojtcps2
 repository_key: jotego/jtbin
-funding:
-  github:
-  - https://github.com/sponsors/jotego
-  patreon: https://www.patreon.com/jotego
-  custom:
-  - https://www.paypal.me/topapate
 platform_ids:
 - jtcps2
 - jtpatreon

@@ -2,7 +2,6 @@
 id: EmDav.nbajam
 key: EmDavnbajam
 repository_key: emdavfpga-code/openfpga-midway-tunit
-funding:
 platform_ids:
 - nbajam
 author: EmDav

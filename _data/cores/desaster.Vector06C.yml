@@ -2,7 +2,6 @@
 id: desaster.Vector06C
 key: desasterVector06C
 repository_key: desaster/openfpga-vector06c
-funding:
 platform_ids:
 - vector06c
 author: desaster

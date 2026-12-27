@@ -2,7 +2,6 @@
 id: EmDav.term2
 key: EmDavterm2
 repository_key: emdavfpga-code/openfpga-midway-yunit
-funding:
 platform_ids:
 - term2
 author: EmDav

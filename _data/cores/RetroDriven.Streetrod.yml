@@ -2,7 +2,6 @@
 id: RetroDriven.Streetrod
 key: RetroDrivenStreetrod
 repository_key: retrodriven/streetrod-pocket
-funding:
 platform_ids:
 - streetrod
 author: RetroDriven

@@ -2,7 +2,6 @@
 id: frazilpop.World Rally
 key: frazilpopWorld_Rally
 repository_key: frazilpop/world-rally-pocket
-funding:
 platform_ids:
 - wrally
 author: frazilpop
