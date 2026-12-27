@@ -1,0 +1,119 @@
+---
+- date: 2026-12-26 13:50:52.000000000 Z
+  download_url: https://github.com/RndMnkIII/openfpga-SMS/releases/download/v1.6.3/openfpga-GG_Analogizer_1.6.3.zip
+  core:
+    metadata:
+      platform_ids:
+      - gg
+      - analogizer
+      shortname: GG_Analogizer
+      description: Sega Game Gear
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/openfpga-SMS
+      version: 1.6.3
+      date_release: '2026-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gg
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Sega Master System / Game Gear / SG-1000 for Analogue Pocket.
+    Port by drizzt, Analogizer support by RndMnkIII.
+    Original core SMS_MiSTer by various contributors.
+    Do not insert a game cartridge.
+    Report bugs to RndMnkIII/openfpga-SMS, not to the MiSTer repo.
+    Licensed under GPLv3.
+  requires_license: false
+- date: 2026-12-26 19:51:32.000000000 Z
+  download_url: https://github.com/RndMnkIII/openfpga-SMS/releases/download/v1.6.4/openfpga-GG_Analogizer_1.6.4.zip
+  core:
+    metadata:
+      platform_ids:
+      - gg
+      - analogizer
+      shortname: GG_Analogizer
+      description: Sega Game Gear
+      author: RndMnkIII
+      url: https://github.com/RndMnkIII/openfpga-SMS
+      version: 1.6.4
+      date_release: '2026-12-26'
+    framework:
+      version_required: '1.1'
+      sleep_supported: true
+      dock:
+        supported: true
+        analog_output: false
+      hardware:
+        link_port: true
+  data:
+    data_slots:
+    - name: Cartridge
+      required: true
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gg
+    - name: Save
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - name: Analogizer config
+      required: false
+      parameters:
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: analogizer.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Sega Master System / Game Gear / SG-1000 for Analogue Pocket.
+    Port by drizzt, Analogizer support by RndMnkIII.
+    Original core SMS_MiSTer by various contributors.
+    Do not insert a game cartridge.
+    Report bugs to RndMnkIII/openfpga-SMS, not to the MiSTer repo.
+    Licensed under GPLv3.
+  requires_license: false

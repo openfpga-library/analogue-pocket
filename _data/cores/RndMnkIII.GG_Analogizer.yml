@@ -1,0 +1,22 @@
+---
+id: RndMnkIII.GG_Analogizer
+key: RndMnkIIIGG_Analogizer
+repository:
+  name: openfpga-SMS
+  owner:
+    login: RndMnkIII
+  html_url: https://github.com/RndMnkIII/openfpga-SMS
+funding:
+  github:
+  - https://github.com/sponsors/drizzt
+platform_ids:
+- gg
+- analogizer
+author: RndMnkIII
+shortname: GG_Analogizer
+description: Sega Game Gear
+version: 1.6.4
+date_release: '2026-12-26'
+date: 2026-12-26 19:51:32.000000000 Z
+download_url: https://github.com/RndMnkIII/openfpga-SMS/releases/download/v1.6.4/openfpga-GG_Analogizer_1.6.4.zip
+requires_license: false
