@@ -4,7 +4,7 @@ require 'minitest/autorun'
 require 'tmpdir'
 require 'yaml'
 
-require_relative '../.github/workflows/updater/lib/inventory/inventory_service'
+require_relative '../lib/inventory/inventory_service'
 
 class InventoryServiceTest < Minitest::Test
   def setup

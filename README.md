@@ -25,6 +25,9 @@ Then navigate to `http://localhost:4000/`
 ## Cores API
 openFPGA Library provides a read-only API for developers. More information can be found in the [documentation](https://openfpga-library.github.io/analogue-pocket/api/swagger/).
 
+## Inventory data
+Core summaries in `_data/cores` reference shared repository metadata in `_data/repositories` by `repository_key`. Release histories remain in `_data/releases`.
+
 ## Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
