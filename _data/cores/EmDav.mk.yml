@@ -1,11 +1,7 @@
 ---
 id: EmDav.mk
 key: EmDavmk
-repository:
-  name: openFPGA-Midway-TUnit
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-Midway-TUnit
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtbWlkd2F5LXR1bml0
 funding:
 platform_ids:
 - mk

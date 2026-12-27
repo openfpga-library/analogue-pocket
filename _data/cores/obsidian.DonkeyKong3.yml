@@ -1,11 +1,7 @@
 ---
 id: obsidian.DonkeyKong3
 key: obsidianDonkeyKong3
-repository:
-  name: openFPGA-DonkeyKong3
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-DonkeyKong3
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1kb25rZXlrb25nMw
 funding:
 platform_ids:
 - dkong3

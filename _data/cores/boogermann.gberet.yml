@@ -1,11 +1,7 @@
 ---
 id: boogermann.gberet
 key: boogermanngberet
-repository:
-  name: arcade-gberet
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-gberet
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1nYmVyZXQ
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN

@@ -1,11 +1,7 @@
 ---
 id: interface2037.AmbientPocket
 key: interface2037AmbientPocket
-repository:
-  name: PocketAmbient
-  owner:
-    login: interface-2037
-  html_url: https://github.com/interface-2037/PocketAmbient
+repository_key: raW50ZXJmYWNlLTIwMzcvcG9ja2V0YW1iaWVudA
 funding:
 platform_ids:
 - ambient

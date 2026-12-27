@@ -1,11 +1,7 @@
 ---
 id: opengateware.system_c
 key: opengatewaresystem_c
-repository:
-  name: openFPGA-vault
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/openFPGA-vault
+repository_key: rb3BlbmdhdGV3YXJlL29wZW5mcGdhLXZhdWx0
 funding:
 platform_ids:
 - system_c

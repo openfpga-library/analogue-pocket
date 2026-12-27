@@ -1,11 +1,7 @@
 ---
 id: EmDav.Vasara
 key: EmDavVasara
-repository:
-  name: openFPGA-SSV
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-SSV
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2Etc3N2
 funding:
 platform_ids:
 - vasara

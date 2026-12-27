@@ -1,11 +1,7 @@
 ---
 id: tortuga.Mirlo64 Enhanced
 key: tortugaMirlo64_Enhanced
-repository:
-  name: MIRLO64
-  owner:
-    login: tortugaveloz
-  html_url: https://github.com/tortugaveloz/MIRLO64
+repository_key: rdG9ydHVnYXZlbG96L21pcmxvNjQ
 funding:
 platform_ids:
 - n64

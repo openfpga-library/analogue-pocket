@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.SG-1000
 key: SpiritualizedSG-1000
-repository:
-  name: openFPGA-SG1000
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-SG1000
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2Etc2cxMDAw
 funding:
 platform_ids:
 - sg1000

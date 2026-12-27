@@ -1,11 +1,7 @@
 ---
 id: nullobject.tecmo
 key: nullobjecttecmo
-repository:
-  name: openfpga-tecmo
-  owner:
-    login: nullobject
-  html_url: https://github.com/nullobject/openfpga-tecmo
+repository_key: rbnVsbG9iamVjdC9vcGVuZnBnYS10ZWNtbw
 funding:
   patreon: https://www.patreon.com/nullobject
 platform_ids:

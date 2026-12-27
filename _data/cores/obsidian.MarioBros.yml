@@ -1,11 +1,7 @@
 ---
 id: obsidian.MarioBros
 key: obsidianMarioBros
-repository:
-  name: openFPGA-MarioBros
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-MarioBros
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1tYXJpb2Jyb3M
 funding:
 platform_ids:
 - mario

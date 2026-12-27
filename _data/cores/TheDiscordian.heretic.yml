@@ -1,11 +1,7 @@
 ---
 id: TheDiscordian.heretic
 key: TheDiscordianheretic
-repository:
-  name: Doom
-  owner:
-    login: openfpgaOS
-  html_url: https://github.com/openfpgaOS/Doom
+repository_key: rb3BlbmZwZ2Fvcy9kb29t
 funding:
 platform_ids:
 - heretic

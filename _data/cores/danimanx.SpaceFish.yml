@@ -1,11 +1,7 @@
 ---
 id: danimanx.SpaceFish
 key: danimanxSpaceFish
-repository:
-  name: SpaceFish
-  owner:
-    login: DanimanX
-  html_url: https://github.com/DanimanX/SpaceFish
+repository_key: rZGFuaW1hbngvc3BhY2VmaXNo
 funding:
 platform_ids:
 - taitof3

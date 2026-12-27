@@ -1,11 +1,7 @@
 ---
 id: EmDav.totcarn
 key: EmDavtotcarn
-repository:
-  name: openFPGA-Midway-YUnit
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-Midway-YUnit
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtbWlkd2F5LXl1bml0
 funding:
 platform_ids:
 - totcarn

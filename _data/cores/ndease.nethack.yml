@@ -1,11 +1,7 @@
 ---
 id: ndease.nethack
 key: ndeasenethack
-repository:
-  name: PocketNetHack
-  owner:
-    login: ndease
-  html_url: https://github.com/ndease/PocketNetHack
+repository_key: rbmRlYXNlL3BvY2tldG5ldGhhY2s
 funding:
 platform_ids:
 - nethack

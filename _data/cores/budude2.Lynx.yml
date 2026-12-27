@@ -1,11 +1,7 @@
 ---
 id: budude2.Lynx
 key: budude2Lynx
-repository:
-  name: openfpga-AtariLynx
-  owner:
-    login: budude2
-  html_url: https://github.com/budude2/openfpga-AtariLynx
+repository_key: rYnVkdWRlMi9vcGVuZnBnYS1hdGFyaWx5bng
 funding:
   ko_fi: https://ko-fi.com/budude2
 platform_ids:

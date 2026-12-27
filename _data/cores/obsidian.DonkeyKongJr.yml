@@ -1,11 +1,7 @@
 ---
 id: obsidian.DonkeyKongJr
 key: obsidianDonkeyKongJr
-repository:
-  name: openFPGA-DonkeyKongJunior
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-DonkeyKongJunior
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1kb25rZXlrb25nanVuaW9y
 funding:
 platform_ids:
 - dkongjr

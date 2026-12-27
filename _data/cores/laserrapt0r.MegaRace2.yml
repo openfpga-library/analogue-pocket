@@ -1,11 +1,7 @@
 ---
 id: laserrapt0r.MegaRace2
 key: laserrapt0rMegaRace2
-repository:
-  name: openfpga-megarace2
-  owner:
-    login: laserrapt0r
-  html_url: https://github.com/laserrapt0r/openfpga-megarace2
+repository_key: rbGFzZXJyYXB0MHIvb3BlbmZwZ2EtbWVnYXJhY2Uy
 funding:
 platform_ids:
 - megarace2

@@ -1,11 +1,7 @@
 ---
 id: frazilpop.Cave 68000
 key: frazilpopCave_68000
-repository:
-  name: Cave-68000-Pocket
-  owner:
-    login: Frazilpop
-  html_url: https://github.com/Frazilpop/Cave-68000-Pocket
+repository_key: rZnJhemlscG9wL2NhdmUtNjgwMDAtcG9ja2V0
 funding:
 platform_ids:
 - cave68000

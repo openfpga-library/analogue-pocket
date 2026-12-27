@@ -1,11 +1,7 @@
 ---
 id: agg23.SNES
 key: agg23SNES
-repository:
-  name: openfpga-SNES
-  owner:
-    login: agg23
-  html_url: https://github.com/agg23/openfpga-SNES
+repository_key: rYWdnMjMvb3BlbmZwZ2Etc25lcw
 funding:
   github:
   - https://github.com/sponsors/agg23

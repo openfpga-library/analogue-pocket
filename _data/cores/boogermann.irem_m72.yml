@@ -1,11 +1,7 @@
 ---
 id: boogermann.irem_m72
 key: boogermannirem_m72
-repository:
-  name: arcade-irem_m72
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-irem_m72
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1pcmVtX203Mg
 funding:
   ko_fi: https://ko-fi.com/boogermann
 platform_ids:

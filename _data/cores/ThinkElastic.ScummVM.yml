@@ -1,11 +1,7 @@
 ---
 id: ThinkElastic.ScummVM
 key: ThinkElasticScummVM
-repository:
-  name: ScummVM
-  owner:
-    login: openfpgaOS
-  html_url: https://github.com/openfpgaOS/ScummVM
+repository_key: rb3BlbmZwZ2Fvcy9zY3VtbXZt
 funding:
 platform_ids:
 - scummvm

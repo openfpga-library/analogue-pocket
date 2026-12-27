@@ -1,11 +1,7 @@
 ---
 id: syltendo.bomberman
 key: syltendobomberman
-repository:
-  name: openfpga-bomberman
-  owner:
-    login: syltendo
-  html_url: https://github.com/syltendo/openfpga-bomberman
+repository_key: rc3lsdGVuZG8vb3BlbmZwZ2EtYm9tYmVybWFu
 funding:
 platform_ids:
 - bomberman

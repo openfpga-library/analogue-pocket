@@ -1,11 +1,7 @@
 ---
 id: janisc.NGPC
 key: janiscNGPC
-repository:
-  name: openfpga-NGPC
-  owner:
-    login: janisc
-  html_url: https://github.com/janisc/openfpga-NGPC
+repository_key: ramFuaXNjL29wZW5mcGdhLW5ncGM
 funding:
 platform_ids:
 - ngpc

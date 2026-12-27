@@ -1,11 +1,7 @@
 ---
 id: obsidian.Bagman
 key: obsidianBagman
-repository:
-  name: openFPGA-Bagman
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Bagman
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1iYWdtYW4
 funding:
 platform_ids:
 - bagman

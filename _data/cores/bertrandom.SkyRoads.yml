@@ -1,11 +1,7 @@
 ---
 id: bertrandom.SkyRoads
 key: bertrandomSkyRoads
-repository:
-  name: skyroads-pocket
-  owner:
-    login: bertrandom
-  html_url: https://github.com/bertrandom/skyroads-pocket
+repository_key: rYmVydHJhbmRvbS9za3lyb2Fkcy1wb2NrZXQ
 funding:
 platform_ids:
 - skyroads

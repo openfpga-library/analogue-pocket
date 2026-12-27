@@ -1,11 +1,7 @@
 ---
 id: groucho.ColorTVGame
 key: grouchoColorTVGame
-repository:
-  name: openfpga-ColorTVGame
-  owner:
-    login: GrouchoGlasses42
-  html_url: https://github.com/GrouchoGlasses42/openfpga-ColorTVGame
+repository_key: rZ3JvdWNob2dsYXNzZXM0Mi9vcGVuZnBnYS1jb2xvcnR2Z2FtZQ
 funding:
 platform_ids:
 - colortvgame

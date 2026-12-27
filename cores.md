@@ -19,6 +19,7 @@ categories: ["Analogue Pocket"]
     {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
     {%- include sorted_cores.html -%}
     {%- for core in sorted_cores -%}
+      {%- assign repository = site.data.repositories[core.repository_key] -%}
       {%- assign platform_id = core.platform_ids | first -%}
       {%- assign platform = site.data.platforms[platform_id] -%}
       <tr class="d-table-row">
@@ -26,7 +27,7 @@ categories: ["Analogue Pocket"]
         {% capture platform_url %}{{ category_url }}/{{ platform_id }}{% endcapture %}
         <td><a href="{{ platform_url | relative_url }}"><span class="me-2">{{ platform.name }}</span></a>{%- if core.requires_license -%}<i class="bi bi-lock-fill" data-bs-toggle="tooltip" data-bs-title="License Required"></i>{%- endif -%}</td>
         <td><a href="{{ category_url | relative_url }}">{{ platform.category }}</a></td>
-        <td><a href="{{ core.repository.html_url }}" target="_blank">{{ core.author }}</a></td>
+        <td><a href="{{ repository.html_url }}" target="_blank">{{ core.author }}</a></td>
         <td><a href="{{ core.download_url }}">{{ core.version }}</a></td>
         <td data-order="{{ core.date | date_to_xmlschema }}">{{ core.date | date: date_format }}</td>
       </tr>

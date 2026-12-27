@@ -1,11 +1,7 @@
 ---
 id: budude2.Lynx_Analogizer
 key: budude2Lynx_Analogizer
-repository:
-  name: Analogizer-openfpga-AtariLynx
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer-openfpga-AtariLynx
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXItb3BlbmZwZ2EtYXRhcmlseW54
 funding:
   ko_fi: https://ko-fi.com/budude2
 platform_ids:

@@ -1,11 +1,7 @@
 ---
 id: tsalvo.varvara
 key: tsalvovarvara
-repository:
-  name: openfpga-varvara
-  owner:
-    login: tsalvo
-  html_url: https://github.com/tsalvo/openfpga-varvara
+repository_key: rdHNhbHZvL29wZW5mcGdhLXZhcnZhcmE
 funding:
 platform_ids:
 - varvara

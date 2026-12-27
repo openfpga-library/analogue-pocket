@@ -1,11 +1,7 @@
 ---
 id: antongale.performan
 key: antongaleperforman
-repository:
-  name: arcade-performan
-  owner:
-    login: antongale
-  html_url: https://github.com/antongale/arcade-performan
+repository_key: rYW50b25nYWxlL2FyY2FkZS1wZXJmb3JtYW4
 funding:
 platform_ids:
 - performan

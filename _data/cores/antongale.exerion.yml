@@ -1,11 +1,7 @@
 ---
 id: antongale.exerion
 key: antongaleexerion
-repository:
-  name: arcade-exerion
-  owner:
-    login: antongale
-  html_url: https://github.com/antongale/arcade-exerion
+repository_key: rYW50b25nYWxlL2FyY2FkZS1leGVyaW9u
 funding:
 platform_ids:
 - exerion

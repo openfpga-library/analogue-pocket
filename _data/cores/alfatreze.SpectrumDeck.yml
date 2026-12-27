@@ -1,11 +1,7 @@
 ---
 id: alfatreze.SpectrumDeck
 key: alfatrezeSpectrumDeck
-repository:
-  name: SpectrumDeck
-  owner:
-    login: alfatreze
-  html_url: https://github.com/alfatreze/SpectrumDeck
+repository_key: rYWxmYXRyZXplL3NwZWN0cnVtZGVjaw
 funding:
 platform_ids:
 - spectrumdeck

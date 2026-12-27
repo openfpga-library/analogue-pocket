@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.Amiga_Analogizer_YC
 key: RndMnkIIIAmiga_Analogizer_YC
-repository:
-  name: Analogizer-Amiga
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer-Amiga
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXItYW1pZ2E
 funding:
 platform_ids:
 - amiga

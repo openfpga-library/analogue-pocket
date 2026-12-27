@@ -1,11 +1,7 @@
 ---
 id: syltendo.gradius
 key: syltendogradius
-repository:
-  name: openfpga-gradius
-  owner:
-    login: syltendo
-  html_url: https://github.com/syltendo/openfpga-gradius
+repository_key: rc3lsdGVuZG8vb3BlbmZwZ2EtZ3JhZGl1cw
 funding:
   github:
   - https://github.com/sponsors/jotego

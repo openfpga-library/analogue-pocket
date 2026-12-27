@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.bbcmicro
 key: plasticbugsbbcmicro
-repository:
-  name: bbcmicro
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/bbcmicro
+repository_key: rcGxhc3RpY2J1Z3MvYmJjbWljcm8
 funding:
 platform_ids:
 - bbcmicro

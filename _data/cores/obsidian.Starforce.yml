@@ -1,11 +1,7 @@
 ---
 id: obsidian.Starforce
 key: obsidianStarforce
-repository:
-  name: openFPGA-StarForce
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-StarForce
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1zdGFyZm9yY2U
 funding:
 platform_ids:
 - starforce

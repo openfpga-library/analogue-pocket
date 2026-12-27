@@ -1,11 +1,7 @@
 ---
 id: BitBird.GBA
 key: BitBirdGBA
-repository:
-  name: gba-core
-  owner:
-    login: kewalker
-  html_url: https://github.com/kewalker/gba-core
+repository_key: ra2V3YWxrZXIvZ2JhLWNvcmU
 funding:
 platform_ids:
 - gba

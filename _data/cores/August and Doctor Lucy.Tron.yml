@@ -1,11 +1,7 @@
 ---
 id: August and Doctor Lucy.Tron
 key: August_and_Doctor_LucyTron
-repository:
-  name: openfpga-tron
-  owner:
-    login: augustinwinter
-  html_url: https://github.com/augustinwinter/openfpga-tron
+repository_key: rYXVndXN0aW53aW50ZXIvb3BlbmZwZ2EtdHJvbg
 funding:
 platform_ids:
 - midway_mcr2

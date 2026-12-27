@@ -1,11 +1,7 @@
 ---
 id: fugudaro.BrickBoy
 key: fugudaroBrickBoy
-repository:
-  name: brickboy-dmg-fpgacore
-  owner:
-    login: kathoc
-  html_url: https://github.com/kathoc/brickboy-dmg-fpgacore
+repository_key: ra2F0aG9jL2JyaWNrYm95LWRtZy1mcGdhY29yZQ
 funding:
   github:
   - https://github.com/sponsors/kathoc

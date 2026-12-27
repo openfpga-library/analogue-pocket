@@ -1,11 +1,7 @@
 ---
 id: jotego.jttrojan
 key: jotegojttrojan
-repository:
-  name: jtbin
-  owner:
-    login: jotego
-  html_url: https://github.com/jotego/jtbin
+repository_key: ram90ZWdvL2p0Ymlu
 funding:
   github:
   - https://github.com/sponsors/jotego

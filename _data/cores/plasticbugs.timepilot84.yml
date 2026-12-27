@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.timepilot84
 key: plasticbugstimepilot84
-repository:
-  name: analogue-pocket-time-pilot-84
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-time-pilot-84
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LXRpbWUtcGlsb3QtODQ
 funding:
 platform_ids:
 - timepilot84

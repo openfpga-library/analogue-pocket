@@ -1,11 +1,7 @@
 ---
 id: budude2.GBC_Analogizer
 key: budude2GBC_Analogizer
-repository:
-  name: Analogizer_openfpga-GBC
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer_openfpga-GBC
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXJfb3BlbmZwZ2EtZ2Jj
 funding:
   ko_fi: https://ko-fi.com/budude2
 platform_ids:

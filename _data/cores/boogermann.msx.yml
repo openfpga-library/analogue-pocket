@@ -1,11 +1,7 @@
 ---
 id: boogermann.msx
 key: boogermannmsx
-repository:
-  name: computer-msx
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/computer-msx
+repository_key: rb3BlbmdhdGV3YXJlL2NvbXB1dGVyLW1zeA
 funding:
   ko_fi: https://ko-fi.com/boogermann
 platform_ids:

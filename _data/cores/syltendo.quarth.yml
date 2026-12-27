@@ -1,11 +1,7 @@
 ---
 id: syltendo.quarth
 key: syltendoquarth
-repository:
-  name: openfpga-quarth
-  owner:
-    login: syltendo
-  html_url: https://github.com/syltendo/openfpga-quarth
+repository_key: rc3lsdGVuZG8vb3BlbmZwZ2EtcXVhcnRo
 funding:
 platform_ids:
 - quarth

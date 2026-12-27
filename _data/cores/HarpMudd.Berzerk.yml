@@ -1,11 +1,7 @@
 ---
 id: HarpMudd.Berzerk
 key: HarpMuddBerzerk
-repository:
-  name: HarpMudd.berzerk
-  owner:
-    login: harpmudd
-  html_url: https://github.com/harpmudd/HarpMudd.berzerk
+repository_key: raGFycG11ZGQvaGFycG11ZGQuYmVyemVyaw
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME

@@ -1,11 +1,7 @@
 ---
 id: mee55237.GameTank
 key: mee55237GameTank
-repository:
-  name: openfpga-gametank
-  owner:
-    login: mee55237
-  html_url: https://github.com/mee55237/openfpga-gametank
+repository_key: rbWVlNTUyMzcvb3BlbmZwZ2EtZ2FtZXRhbms
 funding:
 platform_ids:
 - gametank

@@ -1,11 +1,7 @@
 ---
 id: finn2k1.SEGASYSC
 key: finn2k1SEGASYSC
-repository:
-  name: openFPGA-SEGASYSC
-  owner:
-    login: finner
-  html_url: https://github.com/finner/openFPGA-SEGASYSC
+repository_key: rZmlubmVyL29wZW5mcGdhLXNlZ2FzeXNj
 funding:
 platform_ids:
 - segasysc

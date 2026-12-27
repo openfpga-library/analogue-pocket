@@ -1,11 +1,7 @@
 ---
 id: silverspork.GBAPlayYan
 key: silversporkGBAPlayYan
-repository:
-  name: OpenFPGA-Play-Yan
-  owner:
-    login: SilverSpork
-  html_url: https://github.com/SilverSpork/OpenFPGA-Play-Yan
+repository_key: rc2lsdmVyc3Bvcmsvb3BlbmZwZ2EtcGxheS15YW4
 funding:
 platform_ids:
 - gba_playyan

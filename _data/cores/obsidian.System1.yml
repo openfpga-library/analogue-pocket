@@ -1,11 +1,7 @@
 ---
 id: obsidian.System1
 key: obsidianSystem1
-repository:
-  name: openFPGA-AtariSystem1
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-AtariSystem1
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1hdGFyaXN5c3RlbTE
 funding:
 platform_ids:
 - system1

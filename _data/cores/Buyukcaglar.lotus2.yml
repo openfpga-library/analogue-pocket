@@ -1,11 +1,7 @@
 ---
 id: Buyukcaglar.lotus2
 key: Buyukcaglarlotus2
-repository:
-  name: PocketLotus2
-  owner:
-    login: Buyukcaglar
-  html_url: https://github.com/Buyukcaglar/PocketLotus2
+repository_key: rYnV5dWtjYWdsYXIvcG9ja2V0bG90dXMy
 funding:
 platform_ids:
 - lotus2

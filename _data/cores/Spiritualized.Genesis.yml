@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.Genesis
 key: SpiritualizedGenesis
-repository:
-  name: openFPGA-Genesis
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Genesis
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtZ2VuZXNpcw
 funding:
 platform_ids:
 - genesis

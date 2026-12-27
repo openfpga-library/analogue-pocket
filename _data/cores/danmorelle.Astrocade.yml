@@ -1,11 +1,7 @@
 ---
 id: danmorelle.Astrocade
 key: danmorelleAstrocade
-repository:
-  name: openfpga-Astrocade
-  owner:
-    login: danmorelle
-  html_url: https://github.com/danmorelle/openfpga-Astrocade
+repository_key: rZGFubW9yZWxsZS9vcGVuZnBnYS1hc3Ryb2NhZGU
 funding:
 platform_ids:
 - astrocade

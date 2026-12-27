@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.AnalogizerToolbox
 key: RndMnkIIIAnalogizerToolbox
-repository:
-  name: AnalogizerToolbox
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/AnalogizerToolbox
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXJ0b29sYm94
 funding:
 platform_ids:
 - analogizertool

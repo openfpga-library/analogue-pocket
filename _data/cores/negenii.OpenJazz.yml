@@ -1,11 +1,7 @@
 ---
 id: negenii.OpenJazz
 key: negeniiOpenJazz
-repository:
-  name: openJazz_pocket
-  owner:
-    login: Negenii
-  html_url: https://github.com/Negenii/openJazz_pocket
+repository_key: rbmVnZW5paS9vcGVuamF6el9wb2NrZXQ
 funding:
 platform_ids:
 - openjazz

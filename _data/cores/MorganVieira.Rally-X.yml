@@ -1,11 +1,7 @@
 ---
 id: MorganVieira.Rally-X
 key: MorganVieiraRally-X
-repository:
-  name: openfpga-rallyx
-  owner:
-    login: morgan-vieira
-  html_url: https://github.com/morgan-vieira/openfpga-rallyx
+repository_key: rbW9yZ2FuLXZpZWlyYS9vcGVuZnBnYS1yYWxseXg
 funding:
 platform_ids:
 - rallyx

@@ -1,11 +1,7 @@
 ---
 id: desaster.Vector06C
 key: desasterVector06C
-repository:
-  name: openfpga-vector06c
-  owner:
-    login: desaster
-  html_url: https://github.com/desaster/openfpga-vector06c
+repository_key: rZGVzYXN0ZXIvb3BlbmZwZ2EtdmVjdG9yMDZj
 funding:
 platform_ids:
 - vector06c

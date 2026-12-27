@@ -1,11 +1,7 @@
 ---
 id: thinkelastic.halflife
 key: thinkelastichalflife
-repository:
-  name: Half-Life
-  owner:
-    login: openfpgaOS
-  html_url: https://github.com/openfpgaOS/Half-Life
+repository_key: rb3BlbmZwZ2Fvcy9oYWxmLWxpZmU
 funding:
 platform_ids:
 - halflife

@@ -1,11 +1,7 @@
 ---
 id: K3V.GBA
 key: K3VGBA
-repository:
-  name: k3v-gba
-  owner:
-    login: K3v-68
-  html_url: https://github.com/K3v-68/k3v-gba
+repository_key: razN2LTY4L2szdi1nYmE
 funding:
 platform_ids:
 - gba

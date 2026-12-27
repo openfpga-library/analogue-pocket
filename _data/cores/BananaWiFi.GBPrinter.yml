@@ -1,11 +1,7 @@
 ---
 id: BananaWiFi.GBPrinter
 key: BananaWiFiGBPrinter
-repository:
-  name: openFPGA-Game-Boy-Printer
-  owner:
-    login: BananaWiFi
-  html_url: https://github.com/BananaWiFi/openFPGA-Game-Boy-Printer
+repository_key: rYmFuYW5hd2lmaS9vcGVuZnBnYS1nYW1lLWJveS1wcmludGVy
 funding:
 platform_ids:
 - gbprinter

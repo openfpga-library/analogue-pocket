@@ -1,11 +1,7 @@
 ---
 id: opengateware.deco32
 key: opengatewaredeco32
-repository:
-  name: arcade-deco32
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-deco32
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1kZWNvMzI
 funding:
 platform_ids:
 - deco32

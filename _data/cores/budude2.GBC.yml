@@ -1,11 +1,7 @@
 ---
 id: budude2.GBC
 key: budude2GBC
-repository:
-  name: openfpga-GBC
-  owner:
-    login: budude2
-  html_url: https://github.com/budude2/openfpga-GBC
+repository_key: rYnVkdWRlMi9vcGVuZnBnYS1nYmM
 funding:
   ko_fi: https://ko-fi.com/budude2
 platform_ids:

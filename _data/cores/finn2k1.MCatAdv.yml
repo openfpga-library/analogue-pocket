@@ -1,11 +1,7 @@
 ---
 id: finn2k1.MCatAdv
 key: finn2k1MCatAdv
-repository:
-  name: openFPGA-Wintechno
-  owner:
-    login: finner
-  html_url: https://github.com/finner/openFPGA-Wintechno
+repository_key: rZmlubmVyL29wZW5mcGdhLXdpbnRlY2hubw
 funding:
 platform_ids:
 - mcatadv

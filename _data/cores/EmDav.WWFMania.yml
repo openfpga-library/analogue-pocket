@@ -1,11 +1,7 @@
 ---
 id: EmDav.WWFMania
 key: EmDavWWFMania
-repository:
-  name: openFPGA-WWFWrestleMania
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-WWFWrestleMania
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2Etd3dmd3Jlc3RsZW1hbmlh
 funding:
 platform_ids:
 - wwfmania

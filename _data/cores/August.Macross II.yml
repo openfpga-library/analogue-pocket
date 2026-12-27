@@ -1,11 +1,7 @@
 ---
 id: August.Macross II
 key: AugustMacross_II
-repository:
-  name: openfpga-macross2
-  owner:
-    login: augustinwinter
-  html_url: https://github.com/augustinwinter/openfpga-macross2
+repository_key: rYXVndXN0aW53aW50ZXIvb3BlbmZwZ2EtbWFjcm9zczI
 funding:
 platform_ids:
 - nmk16_m2

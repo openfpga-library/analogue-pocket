@@ -1,11 +1,7 @@
 ---
 id: agg23.WonderSwan
 key: agg23WonderSwan
-repository:
-  name: openfpga-wonderswan
-  owner:
-    login: agg23
-  html_url: https://github.com/agg23/openfpga-wonderswan
+repository_key: rYWdnMjMvb3BlbmZwZ2Etd29uZGVyc3dhbg
 funding:
   github:
   - https://github.com/sponsors/agg23

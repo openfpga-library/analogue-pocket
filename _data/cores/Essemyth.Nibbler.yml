@@ -1,11 +1,7 @@
 ---
 id: Essemyth.Nibbler
 key: EssemythNibbler
-repository:
-  name: openfpga-nibbler
-  owner:
-    login: essemyth
-  html_url: https://github.com/essemyth/openfpga-nibbler
+repository_key: rZXNzZW15dGgvb3BlbmZwZ2EtbmliYmxlcg
 funding:
 platform_ids:
 - nibbler

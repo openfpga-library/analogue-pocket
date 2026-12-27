@@ -1,11 +1,7 @@
 ---
 id: silverspork.PowderToy
 key: silversporkPowderToy
-repository:
-  name: PowderToy_OpenFPGA
-  owner:
-    login: SilverSpork
-  html_url: https://github.com/SilverSpork/PowderToy_OpenFPGA
+repository_key: rc2lsdmVyc3BvcmsvcG93ZGVydG95X29wZW5mcGdh
 funding:
 platform_ids:
 - powdertoy

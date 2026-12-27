@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.poleposition
 key: plasticbugspoleposition
-repository:
-  name: analogue-pocket-poleposition
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-poleposition
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LXBvbGVwb3NpdGlvbg
 funding:
 platform_ids:
 - poleposition

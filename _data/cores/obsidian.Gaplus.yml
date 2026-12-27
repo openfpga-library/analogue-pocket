@@ -1,11 +1,7 @@
 ---
 id: obsidian.Gaplus
 key: obsidianGaplus
-repository:
-  name: openFPGA-Gaplus
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Gaplus
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1nYXBsdXM
 funding:
 platform_ids:
 - gaplus

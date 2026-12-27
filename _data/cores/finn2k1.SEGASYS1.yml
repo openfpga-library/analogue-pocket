@@ -1,11 +1,7 @@
 ---
 id: finn2k1.SEGASYS1
 key: finn2k1SEGASYS1
-repository:
-  name: openFPGA-SEGASYS1
-  owner:
-    login: finner
-  html_url: https://github.com/finner/openFPGA-SEGASYS1
+repository_key: rZmlubmVyL29wZW5mcGdhLXNlZ2FzeXMx
 funding:
 platform_ids:
 - segasys1

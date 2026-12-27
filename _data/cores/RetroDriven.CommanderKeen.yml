@@ -1,11 +1,7 @@
 ---
 id: RetroDriven.CommanderKeen
 key: RetroDrivenCommanderKeen
-repository:
-  name: CommanderKeen-Pocket
-  owner:
-    login: RetroDriven
-  html_url: https://github.com/RetroDriven/CommanderKeen-Pocket
+repository_key: rcmV0cm9kcml2ZW4vY29tbWFuZGVya2Vlbi1wb2NrZXQ
 funding:
 platform_ids:
 - keen

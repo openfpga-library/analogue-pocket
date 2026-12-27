@@ -1,11 +1,7 @@
 ---
 id: HarpMudd.BombJack
 key: HarpMuddBombJack
-repository:
-  name: HarpMudd.bombjack
-  owner:
-    login: harpmudd
-  html_url: https://github.com/harpmudd/HarpMudd.bombjack
+repository_key: raGFycG11ZGQvaGFycG11ZGQuYm9tYmphY2s
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME

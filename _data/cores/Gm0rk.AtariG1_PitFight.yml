@@ -1,11 +1,7 @@
 ---
 id: Gm0rk.AtariG1_PitFight
 key: Gm0rkAtariG1_PitFight
-repository:
-  name: arcade-atari-g1_pocket
-  owner:
-    login: Gm0rk
-  html_url: https://github.com/Gm0rk/arcade-atari-g1_pocket
+repository_key: rZ20wcmsvYXJjYWRlLWF0YXJpLWcxX3BvY2tldA
 funding:
 platform_ids:
 - atari_g1

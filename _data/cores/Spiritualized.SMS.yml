@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.SMS
 key: SpiritualizedSMS
-repository:
-  name: openFPGA-SMS
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-SMS
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2Etc21z
 funding:
 platform_ids:
 - sms

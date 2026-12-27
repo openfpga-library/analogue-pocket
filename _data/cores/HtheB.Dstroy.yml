@@ -1,11 +1,7 @@
 ---
 id: HtheB.Dstroy
 key: HtheBDstroy
-repository:
-  name: Dstroy-AnaloguePocket
-  owner:
-    login: HtheB
-  html_url: https://github.com/HtheB/Dstroy-AnaloguePocket
+repository_key: raHRoZWIvZHN0cm95LWFuYWxvZ3VlcG9ja2V0
 funding:
 platform_ids:
 - dstroy

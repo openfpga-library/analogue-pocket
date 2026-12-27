@@ -1,11 +1,7 @@
 ---
 id: thinkelastic.Wolfenstein
 key: thinkelasticWolfenstein
-repository:
-  name: Wolfenstein
-  owner:
-    login: openfpgaOS
-  html_url: https://github.com/openfpgaOS/Wolfenstein
+repository_key: rb3BlbmZwZ2Fvcy93b2xmZW5zdGVpbg
 funding:
 platform_ids:
 - wolfenstein

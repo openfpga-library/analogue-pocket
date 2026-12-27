@@ -1,11 +1,7 @@
 ---
 id: rolandking.Athena
 key: rolandkingAthena
-repository:
-  name: openFPGA-Athena
-  owner:
-    login: rolandking
-  html_url: https://github.com/rolandking/openFPGA-Athena
+repository_key: rcm9sYW5ka2luZy9vcGVuZnBnYS1hdGhlbmE
 funding:
 platform_ids:
 - athena

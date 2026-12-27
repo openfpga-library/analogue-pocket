@@ -1,11 +1,7 @@
 ---
 id: EmDav.SegaYpdrift
 key: EmDavSegaYpdrift
-repository:
-  name: openFPGA-SegaYBoard
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-SegaYBoard
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2Etc2VnYXlib2FyZA
 funding:
 platform_ids:
 - sypdrift

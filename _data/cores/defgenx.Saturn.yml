@@ -1,11 +1,7 @@
 ---
 id: defgenx.Saturn
 key: defgenxSaturn
-repository:
-  name: openfpga-Saturn
-  owner:
-    login: defgenx
-  html_url: https://github.com/defgenx/openfpga-Saturn
+repository_key: rZGVmZ2VueC9vcGVuZnBnYS1zYXR1cm4
 funding:
 platform_ids:
 - saturn

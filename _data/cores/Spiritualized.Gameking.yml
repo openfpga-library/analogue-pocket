@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.Gameking
 key: SpiritualizedGameking
-repository:
-  name: openFPGA-Game-King
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Game-King
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtZ2FtZS1raW5n
 funding:
 platform_ids:
 - game_king

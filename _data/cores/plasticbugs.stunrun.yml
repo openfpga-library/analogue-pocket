@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.stunrun
 key: plasticbugsstunrun
-repository:
-  name: analogue-pocket-stunrunner
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-stunrunner
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LXN0dW5ydW5uZXI
 funding:
 platform_ids:
 - stunrun

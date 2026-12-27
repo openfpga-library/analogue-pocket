@@ -1,11 +1,7 @@
 ---
 id: Alius.ChisKit
 key: AliusChisKit
-repository:
-  name: ChisKit
-  owner:
-    login: gpzi994
-  html_url: https://github.com/gpzi994/ChisKit
+repository_key: rZ3B6aTk5NC9jaGlza2l0
 funding:
 platform_ids:
 - chiskit

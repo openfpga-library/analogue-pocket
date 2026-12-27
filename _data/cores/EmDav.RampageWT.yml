@@ -1,11 +1,7 @@
 ---
 id: EmDav.RampageWT
 key: EmDavRampageWT
-repository:
-  name: openFPGA-RampageWorldTour
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-RampageWorldTour
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtcmFtcGFnZXdvcmxkdG91cg
 funding:
 platform_ids:
 - rmpgwt

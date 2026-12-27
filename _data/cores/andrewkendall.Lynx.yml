@@ -1,11 +1,7 @@
 ---
 id: andrewkendall.Lynx
 key: andrewkendallLynx
-repository:
-  name: openfpga-Lynx-savestates
-  owner:
-    login: andrewkendall
-  html_url: https://github.com/andrewkendall/openfpga-Lynx-savestates
+repository_key: rYW5kcmV3a2VuZGFsbC9vcGVuZnBnYS1seW54LXNhdmVzdGF0ZXM
 funding:
   ko_fi: https://ko-fi.com/budude2
 platform_ids:

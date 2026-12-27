@@ -1,11 +1,7 @@
 ---
 id: boogermann.pooyan
 key: boogermannpooyan
-repository:
-  name: arcade-pooyan
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-pooyan
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1wb295YW4
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN

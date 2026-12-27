@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.Megaduck
 key: SpiritualizedMegaduck
-repository:
-  name: openFPGA-Megaduck
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Megaduck
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtbWVnYWR1Y2s
 funding:
 platform_ids:
 - mega_duck

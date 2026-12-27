@@ -1,11 +1,7 @@
 ---
 id: frazilpop.PCEngineCD
 key: frazilpopPCEngineCD
-repository:
-  name: PCEngineCD-Pocket
-  owner:
-    login: Frazilpop
-  html_url: https://github.com/Frazilpop/PCEngineCD-Pocket
+repository_key: rZnJhemlscG9wL3BjZW5naW5lY2QtcG9ja2V0
 funding:
 platform_ids:
 - pcecd

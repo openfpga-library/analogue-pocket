@@ -1,11 +1,7 @@
 ---
 id: BarabashkaD.Radio86RK
 key: BarabashkaDRadio86RK
-repository:
-  name: radio86-rk-pocket
-  owner:
-    login: BarabashkaD
-  html_url: https://github.com/BarabashkaD/radio86-rk-pocket
+repository_key: rYmFyYWJhc2hrYWQvcmFkaW84Ni1yay1wb2NrZXQ
 funding:
   github:
   - https://github.com/sponsors/barabashkad

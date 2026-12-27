@@ -1,11 +1,7 @@
 ---
 id: mee55237.Minicube64
 key: mee55237Minicube64
-repository:
-  name: openfpga-minicube64
-  owner:
-    login: mee55237
-  html_url: https://github.com/mee55237/openfpga-minicube64
+repository_key: rbWVlNTUyMzcvb3BlbmZwZ2EtbWluaWN1YmU2NA
 funding:
 platform_ids:
 - minicube64

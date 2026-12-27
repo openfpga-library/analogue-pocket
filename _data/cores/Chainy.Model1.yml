@@ -1,11 +1,7 @@
 ---
 id: Chainy.Model1
 key: ChainyModel1
-repository:
-  name: openfpga-model1
-  owner:
-    login: dennisbohn
-  html_url: https://github.com/dennisbohn/openfpga-model1
+repository_key: rZGVubmlzYm9obi9vcGVuZnBnYS1tb2RlbDE
 funding:
 platform_ids:
 - segamodel1

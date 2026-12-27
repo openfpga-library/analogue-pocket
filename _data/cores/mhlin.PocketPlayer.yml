@@ -1,11 +1,7 @@
 ---
 id: mhlin.PocketPlayer
 key: mhlinPocketPlayer
-repository:
-  name: PocketPlayer
-  owner:
-    login: MHLin6402
-  html_url: https://github.com/MHLin6402/PocketPlayer
+repository_key: rbWhsaW42NDAyL3BvY2tldHBsYXllcg
 funding:
   buy_me_a_coffee: https://buymeacoffee.com/mhlin6402
 platform_ids:

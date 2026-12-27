@@ -1,11 +1,7 @@
 ---
 id: mcbeefy34.Tempest
 key: mcbeefy34Tempest
-repository:
-  name: openfpga-tempest
-  owner:
-    login: McBeefy34
-  html_url: https://github.com/McBeefy34/openfpga-tempest
+repository_key: rbWNiZWVmeTM0L29wZW5mcGdhLXRlbXBlc3Q
 funding:
 platform_ids:
 - tempest

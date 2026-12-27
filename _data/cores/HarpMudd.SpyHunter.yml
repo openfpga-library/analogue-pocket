@@ -1,11 +1,7 @@
 ---
 id: HarpMudd.SpyHunter
 key: HarpMuddSpyHunter
-repository:
-  name: HarpMudd.spyhunter
-  owner:
-    login: harpmudd
-  html_url: https://github.com/harpmudd/HarpMudd.spyhunter
+repository_key: raGFycG11ZGQvaGFycG11ZGQuc3B5aHVudGVy
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME

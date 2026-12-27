@@ -1,11 +1,7 @@
 ---
 id: opengateware.irem_m92
 key: opengatewareirem_m92
-repository:
-  name: arcade-irem_m92
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-irem_m92
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1pcmVtX205Mg
 funding:
   ko_fi: https://ko-fi.com/boogermann
 platform_ids:

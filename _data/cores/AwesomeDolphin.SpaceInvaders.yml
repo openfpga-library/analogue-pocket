@@ -1,11 +1,7 @@
 ---
 id: AwesomeDolphin.SpaceInvaders
 key: AwesomeDolphinSpaceInvaders
-repository:
-  name: openFPGA-SpaceInvaders
-  owner:
-    login: AwesomeDolphin
-  html_url: https://github.com/AwesomeDolphin/openFPGA-SpaceInvaders
+repository_key: rYXdlc29tZWRvbHBoaW4vb3BlbmZwZ2Etc3BhY2VpbnZhZGVycw
 funding:
 platform_ids:
 - spaceinvaders

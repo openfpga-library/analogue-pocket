@@ -1,11 +1,7 @@
 ---
 id: bertrandom.Traders
 key: bertrandomTraders
-repository:
-  name: traders-pocket
-  owner:
-    login: bertrandom
-  html_url: https://github.com/bertrandom/traders-pocket
+repository_key: rYmVydHJhbmRvbS90cmFkZXJzLXBvY2tldA
 funding:
 platform_ids:
 - traders

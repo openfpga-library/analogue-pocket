@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.Studio2
 key: SpiritualizedStudio2
-repository:
-  name: openFPGA-Studio-2
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Studio-2
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2Etc3R1ZGlvLTI
 funding:
 platform_ids:
 - studio2

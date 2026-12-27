@@ -1,11 +1,7 @@
 ---
 id: spoonelli.klaxp
 key: spoonelliklaxp
-repository:
-  name: Atari-Dual-68k
-  owner:
-    login: spoonelli
-  html_url: https://github.com/spoonelli/Atari-Dual-68k
+repository_key: rc3Bvb25lbGxpL2F0YXJpLWR1YWwtNjhr
 funding:
 platform_ids:
 - klaxp

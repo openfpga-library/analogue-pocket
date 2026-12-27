@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.Coleco
 key: SpiritualizedColeco
-repository:
-  name: openFPGA-Coleco
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Coleco
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtY29sZWNv
 funding:
 platform_ids:
 - coleco

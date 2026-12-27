@@ -1,11 +1,7 @@
 ---
 id: obsidian.Vectrex
 key: obsidianVectrex
-repository:
-  name: openFPGA-Vectrex
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Vectrex
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS12ZWN0cmV4
 funding:
 platform_ids:
 - vectrex

@@ -1,11 +1,7 @@
 ---
 id: Koala_Koa.Paprium
 key: Koala_KoaPaprium
-repository:
-  name: paprium-pocket
-  owner:
-    login: thekoalakoa
-  html_url: https://github.com/thekoalakoa/paprium-pocket
+repository_key: rdGhla29hbGFrb2EvcGFwcml1bS1wb2NrZXQ
 funding:
   github:
   - https://github.com/sponsors/thekoalakoa

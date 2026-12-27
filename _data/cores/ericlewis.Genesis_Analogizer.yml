@@ -1,11 +1,7 @@
 ---
 id: ericlewis.Genesis_Analogizer
 key: ericlewisGenesis_Analogizer
-repository:
-  name: Analogizer_openFPGA-Genesis
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXJfb3BlbmZwZ2EtZ2VuZXNpcw
 funding:
 platform_ids:
 - genesis

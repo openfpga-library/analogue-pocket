@@ -1,11 +1,7 @@
 ---
 id: fbmrqs.PocketDreamConsole
 key: fbmrqsPocketDreamConsole
-repository:
-  name: openFPGA-PocketDreamConsole
-  owner:
-    login: fbmrqs
-  html_url: https://github.com/fbmrqs/openFPGA-PocketDreamConsole
+repository_key: rZmJtcnFzL29wZW5mcGdhLXBvY2tldGRyZWFtY29uc29sZQ
 funding:
 platform_ids:
 - pdc

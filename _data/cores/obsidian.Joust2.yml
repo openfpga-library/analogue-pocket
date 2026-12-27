@@ -1,11 +1,7 @@
 ---
 id: obsidian.Joust2
 key: obsidianJoust2
-repository:
-  name: openFPGA-Joust2
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Joust2
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1qb3VzdDI
 funding:
 platform_ids:
 - joust2

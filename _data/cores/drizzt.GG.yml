@@ -1,11 +1,7 @@
 ---
 id: drizzt.GG
 key: drizztGG
-repository:
-  name: openfpga-SMS
-  owner:
-    login: drizzt
-  html_url: https://github.com/drizzt/openfpga-SMS
+repository_key: rZHJpenp0L29wZW5mcGdhLXNtcw
 funding:
   github:
   - https://github.com/sponsors/drizzt

@@ -1,11 +1,7 @@
 ---
 id: maxhoov.CDi
 key: maxhoovCDi
-repository:
-  name: CDiPocket
-  owner:
-    login: maxhoov
-  html_url: https://github.com/maxhoov/CDiPocket
+repository_key: rbWF4aG9vdi9jZGlwb2NrZXQ
 funding:
 platform_ids:
 - cdi

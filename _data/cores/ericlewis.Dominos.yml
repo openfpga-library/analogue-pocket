@@ -1,11 +1,7 @@
 ---
 id: ericlewis.Dominos
 key: ericlewisDominos
-repository:
-  name: openfpga-dominos
-  owner:
-    login: ericlewis
-  html_url: https://github.com/ericlewis/openfpga-dominos
+repository_key: rZXJpY2xld2lzL29wZW5mcGdhLWRvbWlub3M
 funding:
 platform_ids:
 - dominos

@@ -1,11 +1,7 @@
 ---
 id: stilvoid.PocketCPC
 key: stilvoidPocketCPC
-repository:
-  name: PocketCPC
-  owner:
-    login: stilvoid
-  html_url: https://github.com/stilvoid/PocketCPC
+repository_key: rc3RpbHZvaWQvcG9ja2V0Y3Bj
 funding:
   github:
   - https://github.com/sponsors/stilvoid

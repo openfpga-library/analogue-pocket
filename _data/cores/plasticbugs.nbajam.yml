@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.nbajam
 key: plasticbugsnbajam
-repository:
-  name: analogue-pocket-nbajam
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-nbajam
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LW5iYWphbQ
 funding:
 platform_ids:
 - nbajam

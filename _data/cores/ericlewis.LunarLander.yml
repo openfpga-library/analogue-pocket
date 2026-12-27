@@ -1,11 +1,7 @@
 ---
 id: ericlewis.LunarLander
 key: ericlewisLunarLander
-repository:
-  name: openfpga-lunarlander
-  owner:
-    login: ericlewis
-  html_url: https://github.com/ericlewis/openfpga-lunarlander
+repository_key: rZXJpY2xld2lzL29wZW5mcGdhLWx1bmFybGFuZGVy
 funding:
 platform_ids:
 - lunarlander

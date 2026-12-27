@@ -1,11 +1,7 @@
 ---
 id: RetroDriven.Streetrod
 key: RetroDrivenStreetrod
-repository:
-  name: StreetRod-Pocket
-  owner:
-    login: RetroDriven
-  html_url: https://github.com/RetroDriven/StreetRod-Pocket
+repository_key: rcmV0cm9kcml2ZW4vc3RyZWV0cm9kLXBvY2tldA
 funding:
 platform_ids:
 - streetrod

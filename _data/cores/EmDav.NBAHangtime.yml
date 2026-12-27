@@ -1,11 +1,7 @@
 ---
 id: EmDav.NBAHangtime
 key: EmDavNBAHangtime
-repository:
-  name: openFPGA-NBAHangtime
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-NBAHangtime
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtbmJhaGFuZ3RpbWU
 funding:
 platform_ids:
 - nbahangt

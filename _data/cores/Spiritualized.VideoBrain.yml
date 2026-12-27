@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.VideoBrain
 key: SpiritualizedVideoBrain
-repository:
-  name: openFPGA-VideoBrain
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-VideoBrain
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtdmlkZW9icmFpbg
 funding:
 platform_ids:
 - videobrain

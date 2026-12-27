@@ -1,11 +1,7 @@
 ---
 id: dave18.memtest
 key: dave18memtest
-repository:
-  name: MemTest_Pocket
-  owner:
-    login: dave18
-  html_url: https://github.com/dave18/MemTest_Pocket
+repository_key: rZGF2ZTE4L21lbXRlc3RfcG9ja2V0
 funding:
 platform_ids:
 - memtest

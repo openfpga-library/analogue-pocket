@@ -1,11 +1,7 @@
 ---
 id: mmnbass.System32
 key: mmnbassSystem32
-repository:
-  name: openfpga-System32
-  owner:
-    login: mmnbass
-  html_url: https://github.com/mmnbass/openfpga-System32
+repository_key: rbW1uYmFzcy9vcGVuZnBnYS1zeXN0ZW0zMg
 funding:
   ko_fi: https://ko-fi.com/mmnbass
 platform_ids:

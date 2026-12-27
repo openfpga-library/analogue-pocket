@@ -1,11 +1,7 @@
 ---
 id: toby01019.C64
 key: toby01019C64
-repository:
-  name: openFPGA-C64-MiSTer
-  owner:
-    login: toby01019
-  html_url: https://github.com/toby01019/openFPGA-C64-MiSTer
+repository_key: rdG9ieTAxMDE5L29wZW5mcGdhLWM2NC1taXN0ZXI
 funding:
 platform_ids:
 - c64

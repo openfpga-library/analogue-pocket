@@ -1,11 +1,7 @@
 ---
 id: agg23.SNES_Analogizer
 key: agg23SNES_Analogizer
-repository:
-  name: openfpga-SNES-Analogizer
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/openfpga-SNES-Analogizer
+repository_key: rcm5kbW5raWlpL29wZW5mcGdhLXNuZXMtYW5hbG9naXplcg
 funding:
   github:
   - https://github.com/sponsors/agg23

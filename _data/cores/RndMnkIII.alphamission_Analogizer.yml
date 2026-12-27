@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.alphamission_Analogizer
 key: RndMnkIIIalphamission_Analogizer
-repository:
-  name: Analogizer-Pocket-Alpha-Mission
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer-Pocket-Alpha-Mission
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXItcG9ja2V0LWFscGhhLW1pc3Npb24
 funding:
 platform_ids:
 - alphamission

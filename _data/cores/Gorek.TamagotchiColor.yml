@@ -1,11 +1,7 @@
 ---
 id: Gorek.TamagotchiColor
 key: GorekTamagotchiColor
-repository:
-  name: Tamaemu-FPGA-Pocket
-  owner:
-    login: Gorek-DMG
-  html_url: https://github.com/Gorek-DMG/Tamaemu-FPGA-Pocket
+repository_key: rZ29yZWstZG1nL3RhbWFlbXUtZnBnYS1wb2NrZXQ
 funding:
 platform_ids:
 - tamagotchi

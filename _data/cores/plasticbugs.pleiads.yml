@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.pleiads
 key: plasticbugspleiads
-repository:
-  name: analogue-pocket-pleiads
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-pleiads
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LXBsZWlhZHM
 funding:
 platform_ids:
 - pleiads

@@ -1,11 +1,7 @@
 ---
 id: alfatreze.TAU
 key: alfatrezeTAU
-repository:
-  name: Tau-Alpha
-  owner:
-    login: alfatreze
-  html_url: https://github.com/alfatreze/Tau-Alpha
+repository_key: rYWxmYXRyZXplL3RhdS1hbHBoYQ
 funding:
 platform_ids:
 - tau

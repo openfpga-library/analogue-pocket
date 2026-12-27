@@ -1,11 +1,7 @@
 ---
 id: ericlewis.Genesis
 key: ericlewisGenesis
-repository:
-  name: openFPGA-Genesis
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/openFPGA-Genesis
+repository_key: rb3BlbmdhdGV3YXJlL29wZW5mcGdhLWdlbmVzaXM
 funding:
 platform_ids:
 - genesis

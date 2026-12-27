@@ -1,11 +1,7 @@
 ---
 id: negenii.Prehistorik2
 key: negeniiPrehistorik2
-repository:
-  name: prehistorik2-pocket
-  owner:
-    login: Negenii
-  html_url: https://github.com/Negenii/prehistorik2-pocket
+repository_key: rbmVnZW5paS9wcmVoaXN0b3JpazItcG9ja2V0
 funding:
 platform_ids:
 - prehistorik2

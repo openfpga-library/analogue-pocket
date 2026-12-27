@@ -1,11 +1,7 @@
 ---
 id: August.Macross
 key: AugustMacross
-repository:
-  name: openfpga-nmk16
-  owner:
-    login: augustinwinter
-  html_url: https://github.com/augustinwinter/openfpga-nmk16
+repository_key: rYXVndXN0aW53aW50ZXIvb3BlbmZwZ2Etbm1rMTY
 funding:
 platform_ids:
 - nmk16

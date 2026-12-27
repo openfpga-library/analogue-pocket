@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.Toaplan68K_Analogizer
 key: RndMnkIIIToaplan68K_Analogizer
-repository:
-  name: Analogizer_BAZSET_Toaplan68K
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer_BAZSET_Toaplan68K
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXJfYmF6c2V0X3RvYXBsYW42OGs
 funding:
 platform_ids:
 - toaplan68k

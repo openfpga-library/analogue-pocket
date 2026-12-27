@@ -1,11 +1,7 @@
 ---
 id: boogermann.supervision
 key: boogermannsupervision
-repository:
-  name: console-supervision
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/console-supervision
+repository_key: rb3BlbmdhdGV3YXJlL2NvbnNvbGUtc3VwZXJ2aXNpb24
 funding:
   patreon: https://www.patreon.com/pierco
   custom:

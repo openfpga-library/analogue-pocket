@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.World Rally 2_Analogizer
 key: RndMnkIIIWorld_Rally_2_Analogizer
-repository:
-  name: World-Rally-2-Pocket
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/World-Rally-2-Pocket
+repository_key: rcm5kbW5raWlpL3dvcmxkLXJhbGx5LTItcG9ja2V0
 funding:
 platform_ids:
 - wrally2

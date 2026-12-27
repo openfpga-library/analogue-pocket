@@ -1,11 +1,7 @@
 ---
 id: M4chanic.PocketVGMSNES
 key: M4chanicPocketVGMSNES
-repository:
-  name: pocketvgm
-  owner:
-    login: M4chanic
-  html_url: https://github.com/M4chanic/pocketvgm
+repository_key: rbTRjaGFuaWMvcG9ja2V0dmdt
 funding:
 platform_ids:
 - pocketvgm

@@ -1,11 +1,7 @@
 ---
 id: boogermann.bankpanic
 key: boogermannbankpanic
-repository:
-  name: arcade-bankp
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-bankp
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1iYW5rcA
 funding:
   patreon: https://www.patreon.com/pierco
   custom:

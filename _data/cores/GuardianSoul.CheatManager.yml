@@ -1,11 +1,7 @@
 ---
 id: GuardianSoul.CheatManager
 key: GuardianSoulCheatManager
-repository:
-  name: openfpga-CheatManager
-  owner:
-    login: GuardianSoul
-  html_url: https://github.com/GuardianSoul/openfpga-CheatManager
+repository_key: rZ3VhcmRpYW5zb3VsL29wZW5mcGdhLWNoZWF0bWFuYWdlcg
 funding:
   ko_fi: https://ko-fi.com/guardiansoul7
 platform_ids:

@@ -1,11 +1,7 @@
 ---
 id: nlhomme.Bosconian
 key: nlhommeBosconian
-repository:
-  name: Arcade-Bosconian_Analogue-Pocket
-  owner:
-    login: nlhomme
-  html_url: https://github.com/nlhomme/Arcade-Bosconian_Analogue-Pocket
+repository_key: rbmxob21tZS9hcmNhZGUtYm9zY29uaWFuX2FuYWxvZ3VlLXBvY2tldA
 funding:
 platform_ids:
 - bosconian

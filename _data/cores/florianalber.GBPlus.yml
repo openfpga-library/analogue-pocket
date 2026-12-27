@@ -1,11 +1,7 @@
 ---
 id: florianalber.GBPlus
 key: florianalberGBPlus
-repository:
-  name: gbc-plus
-  owner:
-    login: florianalber
-  html_url: https://github.com/florianalber/gbc-plus
+repository_key: rZmxvcmlhbmFsYmVyL2diYy1wbHVz
 funding:
   ko_fi: https://ko-fi.com/budude2
 platform_ids:

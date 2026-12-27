@@ -1,11 +1,7 @@
 ---
 id: danimanx.TengaiPoketto
 key: danimanxTengaiPoketto
-repository:
-  name: TengaiPoketto
-  owner:
-    login: DanimanX
-  html_url: https://github.com/DanimanX/TengaiPoketto
+repository_key: rZGFuaW1hbngvdGVuZ2FpcG9rZXR0bw
 funding:
 platform_ids:
 - psikyo

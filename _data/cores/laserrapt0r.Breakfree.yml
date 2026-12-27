@@ -1,11 +1,7 @@
 ---
 id: laserrapt0r.Breakfree
 key: laserrapt0rBreakfree
-repository:
-  name: openfpga-breakfree
-  owner:
-    login: laserrapt0r
-  html_url: https://github.com/laserrapt0r/openfpga-breakfree
+repository_key: rbGFzZXJyYXB0MHIvb3BlbmZwZ2EtYnJlYWtmcmVl
 funding:
 platform_ids:
 - breakfree

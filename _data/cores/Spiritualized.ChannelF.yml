@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.ChannelF
 key: SpiritualizedChannelF
-repository:
-  name: openFPGA-Channel-F
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Channel-F
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtY2hhbm5lbC1m
 funding:
 platform_ids:
 - channel_f

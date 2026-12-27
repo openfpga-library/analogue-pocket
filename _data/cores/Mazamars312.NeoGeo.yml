@@ -1,11 +1,7 @@
 ---
 id: Mazamars312.NeoGeo
 key: Mazamars312NeoGeo
-repository:
-  name: Analogue_Pocket_Neogeo
-  owner:
-    login: Mazamars312
-  html_url: https://github.com/Mazamars312/Analogue_Pocket_Neogeo
+repository_key: rbWF6YW1hcnMzMTIvYW5hbG9ndWVfcG9ja2V0X25lb2dlbw
 funding:
 platform_ids:
 - ng

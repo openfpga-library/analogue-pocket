@@ -1,11 +1,7 @@
 ---
 id: GuardianSoul.PlayStation
 key: GuardianSoulPlayStation
-repository:
-  name: openfpga-PlayStation
-  owner:
-    login: GuardianSoul
-  html_url: https://github.com/GuardianSoul/openfpga-PlayStation
+repository_key: rZ3VhcmRpYW5zb3VsL29wZW5mcGdhLXBsYXlzdGF0aW9u
 funding:
   ko_fi: https://ko-fi.com/guardiansoul7
 platform_ids:

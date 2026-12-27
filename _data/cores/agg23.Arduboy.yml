@@ -1,11 +1,7 @@
 ---
 id: agg23.Arduboy
 key: agg23Arduboy
-repository:
-  name: openfpga-arduboy
-  owner:
-    login: agg23
-  html_url: https://github.com/agg23/openfpga-arduboy
+repository_key: rYWdnMjMvb3BlbmZwZ2EtYXJkdWJveQ
 funding:
   github:
   - https://github.com/sponsors/agg23

@@ -1,11 +1,7 @@
 ---
 id: EmDav.STV
 key: EmDavSTV
-repository:
-  name: openFPGA-STV
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-STV
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2Etc3R2
 funding:
 platform_ids:
 - stv

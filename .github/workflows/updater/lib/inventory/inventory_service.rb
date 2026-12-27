@@ -12,16 +12,18 @@ module Inventory
     CORES_DIRECTORY = 'cores'
     PLATFORMS_DIRECTORY = 'platforms'
     RELEASES_DIRECTORY = 'releases'
+    REPOSITORIES_DIRECTORY = 'repositories'
 
     SOURCES_FILE = 'sources.yml'
 
-    attr_reader :data_path, :cores_path, :platforms_path, :releases_path, :cores_cache, :platforms_cache
+    attr_reader :data_path, :cores_path, :platforms_path, :releases_path, :repositories_path, :cores_cache, :platforms_cache
 
     def initialize(data_path)
       @data_path = data_path
       @cores_path = File.join(data_path, CORES_DIRECTORY)
       @platforms_path = File.join(data_path, PLATFORMS_DIRECTORY)
       @releases_path = File.join(data_path, RELEASES_DIRECTORY)
+      @repositories_path = File.join(data_path, REPOSITORIES_DIRECTORY)
       @cores_cache = {}
       @platforms_cache = {}
     end
@@ -36,7 +38,8 @@ module Inventory
       releases_file = File.join(@releases_path, "#{core_id}.yml")
       releases = File.exist?(releases_file) ? load_yaml(releases_file) : []
 
-      @cores_cache[core_id] = Core.new(core_id, summary['repository'], releases, summary['funding'])
+      repository = load_yaml(File.join(@repositories_path, "#{summary.fetch('repository_key')}.yml"))
+      @cores_cache[core_id] = Core.new(core_id, repository, releases, summary['funding'])
     end
 
     def cores
@@ -68,6 +71,7 @@ module Inventory
       return if core.releases.empty?
 
       @cores_cache[core.id] = core
+      write_yaml(File.join(@repositories_path, "#{Core.repository_key(core.repository)}.yml"), core.repository)
       write_yaml(File.join(@cores_path, "#{core.id}.yml"), core.to_h)
       write_yaml(File.join(@releases_path, "#{core.id}.yml"), core.releases)
     end

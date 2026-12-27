@@ -1,11 +1,7 @@
 ---
 id: jeremy.MegaCD
 key: jeremyMegaCD
-repository:
-  name: openfpga-megacd
-  owner:
-    login: neutralinsomniac
-  html_url: https://github.com/neutralinsomniac/openfpga-megacd
+repository_key: rbmV1dHJhbGluc29tbmlhYy9vcGVuZnBnYS1tZWdhY2Q
 funding:
 platform_ids:
 - megacd

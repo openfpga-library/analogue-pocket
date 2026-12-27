@@ -1,11 +1,7 @@
 ---
 id: florianalber.GBAPlus
 key: florianalberGBAPlus
-repository:
-  name: gba-plus
-  owner:
-    login: florianalber
-  html_url: https://github.com/florianalber/gba-plus
+repository_key: rZmxvcmlhbmFsYmVyL2diYS1wbHVz
 funding:
 platform_ids:
 - gba

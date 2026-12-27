@@ -1,11 +1,7 @@
 ---
 id: thinkelastic.Diablo
 key: thinkelasticDiablo
-repository:
-  name: Diablo
-  owner:
-    login: openfpgaOS
-  html_url: https://github.com/openfpgaOS/Diablo
+repository_key: rb3BlbmZwZ2Fvcy9kaWFibG8
 funding:
 platform_ids:
 - diablo

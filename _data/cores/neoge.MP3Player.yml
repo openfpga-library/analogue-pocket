@@ -1,11 +1,7 @@
 ---
 id: neoge.MP3Player
 key: neogeMP3Player
-repository:
-  name: pocket-mp3
-  owner:
-    login: neoge
-  html_url: https://github.com/neoge/pocket-mp3
+repository_key: rbmVvZ2UvcG9ja2V0LW1wMw
 funding:
 platform_ids:
 - pocketmp3

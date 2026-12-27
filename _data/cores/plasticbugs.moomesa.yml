@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.moomesa
 key: plasticbugsmoomesa
-repository:
-  name: moomesa
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/moomesa
+repository_key: rcGxhc3RpY2J1Z3MvbW9vbWVzYQ
 funding:
 platform_ids:
 - moomesa

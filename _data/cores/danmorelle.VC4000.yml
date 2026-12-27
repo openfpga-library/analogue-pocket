@@ -1,11 +1,7 @@
 ---
 id: danmorelle.VC4000
 key: danmorelleVC4000
-repository:
-  name: openfpga-VC4000
-  owner:
-    login: danmorelle
-  html_url: https://github.com/danmorelle/openfpga-VC4000
+repository_key: rZGFubW9yZWxsZS9vcGVuZnBnYS12YzQwMDA
 funding:
 platform_ids:
 - vc4000

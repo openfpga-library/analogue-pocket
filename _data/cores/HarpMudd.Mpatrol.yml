@@ -1,11 +1,7 @@
 ---
 id: HarpMudd.Mpatrol
 key: HarpMuddMpatrol
-repository:
-  name: HarpMudd.mpatrol
-  owner:
-    login: harpmudd
-  html_url: https://github.com/harpmudd/HarpMudd.mpatrol
+repository_key: raGFycG11ZGQvaGFycG11ZGQubXBhdHJvbA
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME

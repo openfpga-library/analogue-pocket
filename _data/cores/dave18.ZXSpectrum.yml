@@ -1,11 +1,7 @@
 ---
 id: dave18.ZXSpectrum
 key: dave18ZXSpectrum
-repository:
-  name: OpenFPGA_ZX-Spectrum
-  owner:
-    login: dave18
-  html_url: https://github.com/dave18/OpenFPGA_ZX-Spectrum
+repository_key: rZGF2ZTE4L29wZW5mcGdhX3p4LXNwZWN0cnVt
 funding:
 platform_ids:
 - zxspectrum

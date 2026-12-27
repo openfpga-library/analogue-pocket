@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.System32_Analogizer
 key: RndMnkIIISystem32_Analogizer
-repository:
-  name: openfpga-System32
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/openfpga-System32
+repository_key: rcm5kbW5raWlpL29wZW5mcGdhLXN5c3RlbTMy
 funding:
   ko_fi: https://ko-fi.com/mmnbass
 platform_ids:

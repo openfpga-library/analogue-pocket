@@ -1,11 +1,7 @@
 ---
 id: HarpMudd.Tapper
 key: HarpMuddTapper
-repository:
-  name: HarpMudd.tapper
-  owner:
-    login: harpmudd
-  html_url: https://github.com/harpmudd/HarpMudd.tapper
+repository_key: raGFycG11ZGQvaGFycG11ZGQudGFwcGVy
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME

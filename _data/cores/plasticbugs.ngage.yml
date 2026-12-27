@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.ngage
 key: plasticbugsngage
-repository:
-  name: n-gage
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/n-gage
+repository_key: rcGxhc3RpY2J1Z3Mvbi1nYWdl
 funding:
 platform_ids:
 - ngage

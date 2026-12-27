@@ -1,11 +1,7 @@
 ---
 id: Miasmark.2600
 key: Miasmark2600
-repository:
-  name: openFPGA-2600
-  owner:
-    login: Miasmark
-  html_url: https://github.com/Miasmark/openFPGA-2600
+repository_key: rbWlhc21hcmsvb3BlbmZwZ2EtMjYwMA
 funding:
 platform_ids:
 - '2600'

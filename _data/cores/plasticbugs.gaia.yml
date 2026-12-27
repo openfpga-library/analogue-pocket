@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.gaia
 key: plasticbugsgaia
-repository:
-  name: analogue-pocket-gaiapolis
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-gaiapolis
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LWdhaWFwb2xpcw
 funding:
 platform_ids:
 - gaia

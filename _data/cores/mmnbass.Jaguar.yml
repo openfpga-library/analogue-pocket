@@ -1,11 +1,7 @@
 ---
 id: mmnbass.Jaguar
 key: mmnbassJaguar
-repository:
-  name: openfpga-Jaguar
-  owner:
-    login: mmnbass
-  html_url: https://github.com/mmnbass/openfpga-Jaguar
+repository_key: rbW1uYmFzcy9vcGVuZnBnYS1qYWd1YXI
 funding:
   ko_fi: https://ko-fi.com/mmnbass
 platform_ids:

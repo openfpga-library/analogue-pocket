@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.GG
 key: SpiritualizedGG
-repository:
-  name: openFPGA-GG
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-GG
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtZ2c
 funding:
 platform_ids:
 - gg

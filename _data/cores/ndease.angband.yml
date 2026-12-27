@@ -1,11 +1,7 @@
 ---
 id: ndease.angband
 key: ndeaseangband
-repository:
-  name: PocketAngband
-  owner:
-    login: ndease
-  html_url: https://github.com/ndease/PocketAngband
+repository_key: rbmRlYXNlL3BvY2tldGFuZ2JhbmQ
 funding:
 platform_ids:
 - angband

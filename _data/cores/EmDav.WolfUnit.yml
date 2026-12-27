@@ -1,11 +1,7 @@
 ---
 id: EmDav.WolfUnit
 key: EmDavWolfUnit
-repository:
-  name: openFPGA-MortalKombat3
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-MortalKombat3
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtbW9ydGFsa29tYmF0Mw
 funding:
 platform_ids:
 - wolfunit

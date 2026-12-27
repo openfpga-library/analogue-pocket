@@ -1,11 +1,7 @@
 ---
 id: mmmax4.pregx
 key: mmmax4pregx
-repository:
-  name: openFPGA-Konami-PreGX
-  owner:
-    login: mmmax4
-  html_url: https://github.com/mmmax4/openFPGA-Konami-PreGX
+repository_key: rbW1tYXg0L29wZW5mcGdhLWtvbmFtaS1wcmVneA
 funding:
 platform_ids:
 - pregx

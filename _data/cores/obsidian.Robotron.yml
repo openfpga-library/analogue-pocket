@@ -1,11 +1,7 @@
 ---
 id: obsidian.Robotron
 key: obsidianRobotron
-repository:
-  name: openFPGA-Robotron
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Robotron
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1yb2JvdHJvbg
 funding:
 platform_ids:
 - robotron

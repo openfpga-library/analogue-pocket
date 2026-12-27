@@ -1,11 +1,7 @@
 ---
 id: pram0d.strikeforce
 key: pram0dstrikeforce
-repository:
-  name: Distribution-OpenFPGA
-  owner:
-    login: Coin-OpCollection
-  html_url: https://github.com/Coin-OpCollection/Distribution-OpenFPGA
+repository_key: rY29pbi1vcGNvbGxlY3Rpb24vZGlzdHJpYnV0aW9uLW9wZW5mcGdh
 funding:
 platform_ids:
 - strikeforce

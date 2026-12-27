@@ -1,11 +1,7 @@
 ---
 id: syltendo.salamander
 key: syltendosalamander
-repository:
-  name: openfpga-salamander
-  owner:
-    login: syltendo
-  html_url: https://github.com/syltendo/openfpga-salamander
+repository_key: rc3lsdGVuZG8vb3BlbmZwZ2Etc2FsYW1hbmRlcg
 funding:
   github:
   - https://github.com/sponsors/jotego

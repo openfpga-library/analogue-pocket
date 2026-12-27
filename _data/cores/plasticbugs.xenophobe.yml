@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.xenophobe
 key: plasticbugsxenophobe
-repository:
-  name: analogue-pocket-xenophobe
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-xenophobe
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LXhlbm9waG9iZQ
 funding:
 platform_ids:
 - xenophobe

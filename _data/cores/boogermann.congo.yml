@@ -1,11 +1,7 @@
 ---
 id: boogermann.congo
 key: boogermanncongo
-repository:
-  name: arcade-congo
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-congo
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1jb25nbw
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN

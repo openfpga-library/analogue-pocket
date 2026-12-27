@@ -1,11 +1,7 @@
 ---
 id: EmDav.Battletoads
 key: EmDavBattletoads
-repository:
-  name: openFPGA-Battletoads
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-Battletoads
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtYmF0dGxldG9hZHM
 funding:
   buy_me_a_coffee: https://buymeacoffee.com/emdavfpgav
 platform_ids:

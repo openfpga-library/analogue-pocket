@@ -1,11 +1,7 @@
 ---
 id: kroy.CartTools
 key: kroyCartTools
-repository:
-  name: openfpga-carttools
-  owner:
-    login: kroy-the-rabbit
-  html_url: https://github.com/kroy-the-rabbit/openfpga-carttools
+repository_key: ra3JveS10aGUtcmFiYml0L29wZW5mcGdhLWNhcnR0b29scw
 funding:
   ko_fi: https://ko-fi.com/mincer_ray
 platform_ids:

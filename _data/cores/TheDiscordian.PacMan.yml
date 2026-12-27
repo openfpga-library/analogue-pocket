@@ -1,11 +1,7 @@
 ---
 id: TheDiscordian.PacMan
 key: TheDiscordianPacMan
-repository:
-  name: openfpga-pacman
-  owner:
-    login: TheDiscordian
-  html_url: https://github.com/TheDiscordian/openfpga-pacman
+repository_key: rdGhlZGlzY29yZGlhbi9vcGVuZnBnYS1wYWNtYW4
 funding:
 platform_ids:
 - pacman

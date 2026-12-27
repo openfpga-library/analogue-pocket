@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.IkariWarriors
 key: RndMnkIIIIkariWarriors
-repository:
-  name: IkariWarriors_Pocket
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/IkariWarriors_Pocket
+repository_key: rcm5kbW5raWlpL2lrYXJpd2FycmlvcnNfcG9ja2V0
 funding:
 platform_ids:
 - ikariwarriors

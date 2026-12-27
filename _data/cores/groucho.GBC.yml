@@ -1,11 +1,7 @@
 ---
 id: groucho.GBC
 key: grouchoGBC
-repository:
-  name: openfpga-GBC
-  owner:
-    login: GrouchoGlasses42
-  html_url: https://github.com/GrouchoGlasses42/openfpga-GBC
+repository_key: rZ3JvdWNob2dsYXNzZXM0Mi9vcGVuZnBnYS1nYmM
 funding:
 platform_ids:
 - gbc

@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.Gamate
 key: SpiritualizedGamate
-repository:
-  name: openFPGA-Gamate
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Gamate
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtZ2FtYXRl
 funding:
 platform_ids:
 - gamate

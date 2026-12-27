@@ -1,11 +1,7 @@
 ---
 id: somhi.flappybird
 key: somhiflappybird
-repository:
-  name: FlappyBird
-  owner:
-    login: somhi
-  html_url: https://github.com/somhi/FlappyBird
+repository_key: rc29taGkvZmxhcHB5YmlyZA
 funding:
 platform_ids:
 - flappybird

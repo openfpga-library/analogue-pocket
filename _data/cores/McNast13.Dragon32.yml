@@ -1,11 +1,7 @@
 ---
 id: McNast13.Dragon32
 key: McNast13Dragon32
-repository:
-  name: OpenFPGA_Dragon32
-  owner:
-    login: McNast13
-  html_url: https://github.com/McNast13/OpenFPGA_Dragon32
+repository_key: rbWNuYXN0MTMvb3BlbmZwZ2FfZHJhZ29uMzI
 funding:
 platform_ids:
 - dragon32

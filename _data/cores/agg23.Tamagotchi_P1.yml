@@ -1,11 +1,7 @@
 ---
 id: agg23.Tamagotchi_P1
 key: agg23Tamagotchi_P1
-repository:
-  name: fpga-tamagotchi
-  owner:
-    login: agg23
-  html_url: https://github.com/agg23/fpga-tamagotchi
+repository_key: rYWdnMjMvZnBnYS10YW1hZ290Y2hp
 funding:
   github:
   - https://github.com/sponsors/agg23

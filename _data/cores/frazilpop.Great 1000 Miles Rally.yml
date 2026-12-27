@@ -1,11 +1,7 @@
 ---
 id: frazilpop.Great 1000 Miles Rally
 key: frazilpopGreat_1000_Miles_Rally
-repository:
-  name: Great-1000-Miles-Rally-Pocket
-  owner:
-    login: Frazilpop
-  html_url: https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket
+repository_key: rZnJhemlscG9wL2dyZWF0LTEwMDAtbWlsZXMtcmFsbHktcG9ja2V0
 funding:
 platform_ids:
 - kaneko16

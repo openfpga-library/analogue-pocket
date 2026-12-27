@@ -1,11 +1,7 @@
 ---
 id: RetroDriven.SimCity
 key: RetroDrivenSimCity
-repository:
-  name: RetroDriven.SimCity
-  owner:
-    login: RetroDriven
-  html_url: https://github.com/RetroDriven/RetroDriven.SimCity
+repository_key: rcmV0cm9kcml2ZW4vcmV0cm9kcml2ZW4uc2ltY2l0eQ
 funding:
 platform_ids:
 - simcity

@@ -1,11 +1,7 @@
 ---
 id: obsidian.PocketTyrian
 key: obsidianPocketTyrian
-repository:
-  name: PocketTyrian
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/PocketTyrian
+repository_key: rb2JzaWRpYW4tZG90LWRldi9wb2NrZXR0eXJpYW4
 funding:
 platform_ids:
 - tyrian

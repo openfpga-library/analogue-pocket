@@ -1,11 +1,7 @@
 ---
 id: EmDav.WolfUnit+
 key: EmDavWolfUnit
-repository:
-  name: openFPGA-WolfUnit
-  owner:
-    login: finner
-  html_url: https://github.com/finner/openFPGA-WolfUnit
+repository_key: rZmlubmVyL29wZW5mcGdhLXdvbGZ1bml0
 funding:
 platform_ids:
 - wolfunit

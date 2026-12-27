@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.masterw
 key: plasticbugsmasterw
-repository:
-  name: analogue-pocket-masterw
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-masterw
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LW1hc3Rlcnc
 funding:
 platform_ids:
 - masterw

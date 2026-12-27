@@ -1,11 +1,7 @@
 ---
 id: Newsdee.Apple2e
 key: NewsdeeApple2e
-repository:
-  name: openfpga-apple2e
-  owner:
-    login: Newsdee
-  html_url: https://github.com/Newsdee/openfpga-apple2e
+repository_key: rbmV3c2RlZS9vcGVuZnBnYS1hcHBsZTJl
 funding:
 platform_ids:
 - apple2e

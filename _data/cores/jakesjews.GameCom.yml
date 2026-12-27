@@ -1,11 +1,7 @@
 ---
 id: jakesjews.GameCom
 key: jakesjewsGameCom
-repository:
-  name: Analogue_Pocket_GameCom
-  owner:
-    login: jakesjews
-  html_url: https://github.com/jakesjews/Analogue_Pocket_GameCom
+repository_key: ramFrZXNqZXdzL2FuYWxvZ3VlX3BvY2tldF9nYW1lY29t
 funding:
 platform_ids:
 - gamecom

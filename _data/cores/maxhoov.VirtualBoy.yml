@@ -1,11 +1,7 @@
 ---
 id: maxhoov.VirtualBoy
 key: maxhoovVirtualBoy
-repository:
-  name: VirtualBoyPocket
-  owner:
-    login: maxhoov
-  html_url: https://github.com/maxhoov/VirtualBoyPocket
+repository_key: rbWF4aG9vdi92aXJ0dWFsYm95cG9ja2V0
 funding:
 platform_ids:
 - virtualboy

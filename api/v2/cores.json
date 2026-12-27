@@ -5,6 +5,7 @@ layout: none
   "data": [
     {%- for core_hash in site.data.cores -%}
       {%- assign core = core_hash[1] -%}
+      {%- assign repository = site.data.repositories[core.repository_key] -%}
       {%- assign release = site.data.releases[core.key] | last -%}
       {%- assign platform_id = release.core.metadata.platform_ids | first -%}
       {%- assign platform = site.data.platforms[platform_id] %}
@@ -12,8 +13,8 @@ layout: none
       "identifier": {{ core.id | jsonify }},
       "repository": {
         "platform": "github",
-        "owner": {{ core.repository.owner.login | jsonify }},
-        "name": {{ core.repository.name | jsonify }}
+        "owner": {{ repository.owner.login | jsonify }},
+        "name": {{ repository.name | jsonify }}
       },
       "download_url": {{ release.download_url | jsonify }},
       "platform_id": {{ platform_id | jsonify }},

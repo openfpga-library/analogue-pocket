@@ -1,11 +1,7 @@
 ---
 id: antongale.slapfight_Analogizer
 key: antongaleslapfight_Analogizer
-repository:
-  name: Analogizer_arcade-slapfight
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer_arcade-slapfight
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXJfYXJjYWRlLXNsYXBmaWdodA
 funding:
 platform_ids:
 - slapfight

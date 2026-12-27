@@ -1,11 +1,7 @@
 ---
 id: zenibako.Butterscotch
 key: zenibakoButterscotch
-repository:
-  name: butterscotch-pocket
-  owner:
-    login: zenibako
-  html_url: https://github.com/zenibako/butterscotch-pocket
+repository_key: remVuaWJha28vYnV0dGVyc2NvdGNoLXBvY2tldA
 funding:
 platform_ids:
 - butterscotch

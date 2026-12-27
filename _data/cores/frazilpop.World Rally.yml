@@ -1,11 +1,7 @@
 ---
 id: frazilpop.World Rally
 key: frazilpopWorld_Rally
-repository:
-  name: World-Rally-Pocket
-  owner:
-    login: Frazilpop
-  html_url: https://github.com/Frazilpop/World-Rally-Pocket
+repository_key: rZnJhemlscG9wL3dvcmxkLXJhbGx5LXBvY2tldA
 funding:
 platform_ids:
 - wrally

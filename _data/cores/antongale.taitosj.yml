@@ -1,11 +1,7 @@
 ---
 id: antongale.taitosj
 key: antongaletaitosj
-repository:
-  name: arcade-taitosj
-  owner:
-    login: antongale
-  html_url: https://github.com/antongale/arcade-taitosj
+repository_key: rYW50b25nYWxlL2FyY2FkZS10YWl0b3Nq
 funding:
 platform_ids:
 - taitosj

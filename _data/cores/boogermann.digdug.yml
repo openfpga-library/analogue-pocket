@@ -1,11 +1,7 @@
 ---
 id: boogermann.digdug
 key: boogermanndigdug
-repository:
-  name: arcade-digdug
-  owner:
-    login: opengateware
-  html_url: https://github.com/opengateware/arcade-digdug
+repository_key: rb3BlbmdhdGV3YXJlL2FyY2FkZS1kaWdkdWc
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=N7HXKEL8VJ9CN

@@ -5,12 +5,13 @@ layout: none
   "data": [
     {%- for core_hash in site.data.cores %}
       {%- assign core = core_hash[1] %}
+      {%- assign repository = site.data.repositories[core.repository_key] %}
     {
       "id": {{ core.id | jsonify }},
       "repository": {
         "platform": "github",
-        "owner": {{ core.repository.owner.login | jsonify }},
-        "name": {{ core.repository.name | jsonify }},
+        "owner": {{ repository.owner.login | jsonify }},
+        "name": {{ repository.name | jsonify }},
         "funding": {{ core.funding | jsonify }}
       },
       "releases": [

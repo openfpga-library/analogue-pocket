@@ -1,11 +1,7 @@
 ---
 id: drizzt.MegaDrive
 key: drizztMegaDrive
-repository:
-  name: openfpga-MegaDrive
-  owner:
-    login: drizzt
-  html_url: https://github.com/drizzt/openfpga-MegaDrive
+repository_key: rZHJpenp0L29wZW5mcGdhLW1lZ2Fkcml2ZQ
 funding:
   github:
   - https://github.com/sponsors/drizzt

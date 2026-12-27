@@ -1,11 +1,7 @@
 ---
 id: cjchand.Mattel Football
 key: cjchandMattel_Football
-repository:
-  name: openfpga-mattel-football
-  owner:
-    login: cjchand
-  html_url: https://github.com/cjchand/openfpga-mattel-football
+repository_key: rY2pjaGFuZC9vcGVuZnBnYS1tYXR0ZWwtZm9vdGJhbGw
 funding:
 platform_ids:
 - mattel_football

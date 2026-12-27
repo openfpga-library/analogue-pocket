@@ -1,11 +1,7 @@
 ---
 id: danmorelle.Atari5200
 key: danmorelleAtari5200
-repository:
-  name: openfpga-Atari5200
-  owner:
-    login: danmorelle
-  html_url: https://github.com/danmorelle/openfpga-Atari5200
+repository_key: rZGFubW9yZWxsZS9vcGVuZnBnYS1hdGFyaTUyMDA
 funding:
 platform_ids:
 - '5200'

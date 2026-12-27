@@ -1,11 +1,7 @@
 ---
 id: Mazamars312.Amiga
 key: Mazamars312Amiga
-repository:
-  name: Analogue-Amiga
-  owner:
-    login: Mazamars312
-  html_url: https://github.com/Mazamars312/Analogue-Amiga
+repository_key: rbWF6YW1hcnMzMTIvYW5hbG9ndWUtYW1pZ2E
 funding:
 platform_ids:
 - amiga

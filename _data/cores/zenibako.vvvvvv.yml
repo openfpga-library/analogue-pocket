@@ -1,11 +1,7 @@
 ---
 id: zenibako.vvvvvv
 key: zenibakovvvvvv
-repository:
-  name: VVVVVV-pocket
-  owner:
-    login: zenibako
-  html_url: https://github.com/zenibako/VVVVVV-pocket
+repository_key: remVuaWJha28vdnZ2dnZ2LXBvY2tldA
 funding:
 platform_ids:
 - vvvvvv

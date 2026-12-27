@@ -1,11 +1,7 @@
 ---
 id: danimanx.KillerInstinct
 key: danimanxKillerInstinct
-repository:
-  name: LittleInstinct
-  owner:
-    login: DanimanX
-  html_url: https://github.com/DanimanX/LittleInstinct
+repository_key: rZGFuaW1hbngvbGl0dGxlaW5zdGluY3Q
 funding:
 platform_ids:
 - killerinstinct

@@ -1,11 +1,7 @@
 ---
 id: EmDav.CPS3ThirdStrike
 key: EmDavCPS3ThirdStrike
-repository:
-  name: openFPGA-CPS3
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-CPS3
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtY3BzMw
 funding:
 platform_ids:
 - cps3sf3

@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.GBA
 key: SpiritualizedGBA
-repository:
-  name: openFPGA-GBA
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-GBA
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2EtZ2Jh
 funding:
 platform_ids:
 - gba

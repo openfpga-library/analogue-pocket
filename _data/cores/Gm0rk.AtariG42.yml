@@ -1,11 +1,7 @@
 ---
 id: Gm0rk.AtariG42
 key: Gm0rkAtariG42
-repository:
-  name: arcade-atari-g42_pocket
-  owner:
-    login: Gm0rk
-  html_url: https://github.com/Gm0rk/arcade-atari-g42_pocket
+repository_key: rZ20wcmsvYXJjYWRlLWF0YXJpLWc0Ml9wb2NrZXQ
 funding:
 platform_ids:
 - atari_g42

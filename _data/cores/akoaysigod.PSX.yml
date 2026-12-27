@@ -1,11 +1,7 @@
 ---
 id: akoaysigod.PSX
 key: akoaysigodPSX
-repository:
-  name: pocket_psx_core
-  owner:
-    login: akoaysigod
-  html_url: https://github.com/akoaysigod/pocket_psx_core
+repository_key: rYWtvYXlzaWdvZC9wb2NrZXRfcHN4X2NvcmU
 funding:
 platform_ids:
 - psx

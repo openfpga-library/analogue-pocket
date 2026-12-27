@@ -1,11 +1,7 @@
 ---
 id: Spacemen3.PDP1
 key: Spacemen3PDP1
-repository:
-  name: PDP-1
-  owner:
-    login: spacemen3
-  html_url: https://github.com/spacemen3/PDP-1
+repository_key: rc3BhY2VtZW4zL3BkcC0x
 funding:
 platform_ids:
 - pdp1

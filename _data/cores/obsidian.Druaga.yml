@@ -1,11 +1,7 @@
 ---
 id: obsidian.Druaga
 key: obsidianDruaga
-repository:
-  name: openFPGA-Druaga
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Druaga
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1kcnVhZ2E
 funding:
 platform_ids:
 - druaga

@@ -1,11 +1,7 @@
 ---
 id: obsidian.Defender
 key: obsidianDefender
-repository:
-  name: openFPGA-Defender
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Defender
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1kZWZlbmRlcg
 funding:
 platform_ids:
 - defender

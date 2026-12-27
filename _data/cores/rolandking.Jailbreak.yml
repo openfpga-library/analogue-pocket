@@ -1,11 +1,7 @@
 ---
 id: rolandking.Jailbreak
 key: rolandkingJailbreak
-repository:
-  name: openFPGA-jailbreak
-  owner:
-    login: rolandking
-  html_url: https://github.com/rolandking/openFPGA-jailbreak
+repository_key: rcm9sYW5ka2luZy9vcGVuZnBnYS1qYWlsYnJlYWs
 funding:
 platform_ids:
 - jailbreak

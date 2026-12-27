@@ -1,11 +1,7 @@
 ---
 id: EmDav.ZN2RS
 key: EmDavZN2RS
-repository:
-  name: openFPGA-Capcom-ZN2
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN2
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtY2FwY29tLXpuMg
 funding:
 platform_ids:
 - zn2rs

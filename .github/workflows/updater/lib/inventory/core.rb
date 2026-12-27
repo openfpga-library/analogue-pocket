@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require 'base64'
+
 require_relative 'serializer'
 
 module Inventory
@@ -10,6 +12,11 @@ module Inventory
     # Mirrors how Jekyll derives the key of a data file from its name
     def self.data_key(id)
       id.gsub(/[^\w\s-]+|(?<=^|\b\s)\s+(?=$|\s?\b)/, '').gsub(/\s+/, '_')
+    end
+
+    def self.repository_key(repository)
+      slug = "#{repository.fetch('owner').fetch('login')}/#{repository.fetch('name')}".downcase
+      "r#{Base64.urlsafe_encode64(slug, padding: false)}"
     end
 
     def initialize(id, repository, releases = [], funding = nil)
@@ -51,7 +58,7 @@ module Inventory
       {
         'id' => @id,
         'key' => key,
-        'repository' => @repository,
+        'repository_key' => Core.repository_key(@repository),
         'funding' => @funding,
         'platform_ids' => metadata['platform_ids'],
         'author' => metadata['author'],

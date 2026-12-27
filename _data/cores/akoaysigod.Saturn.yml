@@ -1,11 +1,7 @@
 ---
 id: akoaysigod.Saturn
 key: akoaysigodSaturn
-repository:
-  name: pocket_saturn_core
-  owner:
-    login: akoaysigod
-  html_url: https://github.com/akoaysigod/pocket_saturn_core
+repository_key: rYWtvYXlzaWdvZC9wb2NrZXRfc2F0dXJuX2NvcmU
 funding:
 platform_ids:
 - saturn

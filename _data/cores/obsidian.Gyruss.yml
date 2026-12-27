@@ -1,11 +1,7 @@
 ---
 id: obsidian.Gyruss
 key: obsidianGyruss
-repository:
-  name: openFPGA-Gyruss
-  owner:
-    login: obsidian-dot-dev
-  html_url: https://github.com/obsidian-dot-dev/openFPGA-Gyruss
+repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1neXJ1c3M
 funding:
 platform_ids:
 - gyruss

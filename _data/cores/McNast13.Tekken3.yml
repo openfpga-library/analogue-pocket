@@ -1,11 +1,7 @@
 ---
 id: McNast13.Tekken3
 key: McNast13Tekken3
-repository:
-  name: Tekken3-Pocket-Core
-  owner:
-    login: McNast13
-  html_url: https://github.com/McNast13/Tekken3-Pocket-Core
+repository_key: rbWNuYXN0MTMvdGVra2VuMy1wb2NrZXQtY29yZQ
 funding:
   ko_fi: https://ko-fi.com/mcnast13
 platform_ids:

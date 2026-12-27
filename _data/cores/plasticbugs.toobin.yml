@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.toobin
 key: plasticbugstoobin
-repository:
-  name: toobin
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/toobin
+repository_key: rcGxhc3RpY2J1Z3MvdG9vYmlu
 funding:
 platform_ids:
 - toobin

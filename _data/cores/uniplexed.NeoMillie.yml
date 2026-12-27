@@ -1,11 +1,7 @@
 ---
 id: uniplexed.NeoMillie
 key: uniplexedNeoMillie
-repository:
-  name: neomillie
-  owner:
-    login: uniplexed
-  html_url: https://github.com/uniplexed/neomillie
+repository_key: rdW5pcGxleGVkL25lb21pbGxpZQ
 funding:
   custom:
   - https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628

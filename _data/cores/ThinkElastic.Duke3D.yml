@@ -1,11 +1,7 @@
 ---
 id: ThinkElastic.Duke3D
 key: ThinkElasticDuke3D
-repository:
-  name: Duke3D
-  owner:
-    login: openfpgaOS
-  html_url: https://github.com/openfpgaOS/Duke3D
+repository_key: rb3BlbmZwZ2Fvcy9kdWtlM2Q
 funding:
 platform_ids:
 - duke3d

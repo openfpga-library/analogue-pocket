@@ -1,11 +1,7 @@
 ---
 id: danifunker.MacLC
 key: danifunkerMacLC
-repository:
-  name: MacLC_pocket
-  owner:
-    login: danifunker
-  html_url: https://github.com/danifunker/MacLC_pocket
+repository_key: rZGFuaWZ1bmtlci9tYWNsY19wb2NrZXQ
 funding:
 platform_ids:
 - maclc

@@ -1,11 +1,7 @@
 ---
 id: frazilpop.Toaplan V2
 key: frazilpopToaplan_V2
-repository:
-  name: Toaplan-V2-Pocket
-  owner:
-    login: Frazilpop
-  html_url: https://github.com/Frazilpop/Toaplan-V2-Pocket
+repository_key: rZnJhemlscG9wL3RvYXBsYW4tdjItcG9ja2V0
 funding:
 platform_ids:
 - toaplan2

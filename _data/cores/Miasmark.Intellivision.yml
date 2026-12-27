@@ -1,11 +1,7 @@
 ---
 id: Miasmark.Intellivision
 key: MiasmarkIntellivision
-repository:
-  name: openFPGA-Intellivision
-  owner:
-    login: Miasmark
-  html_url: https://github.com/Miasmark/openFPGA-Intellivision
+repository_key: rbWlhc21hcmsvb3BlbmZwZ2EtaW50ZWxsaXZpc2lvbg
 funding:
 platform_ids:
 - intv

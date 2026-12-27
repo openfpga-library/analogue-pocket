@@ -1,11 +1,7 @@
 ---
 id: ericlewis.RadarScope
 key: ericlewisRadarScope
-repository:
-  name: openFPGA-RadarScope
-  owner:
-    login: ericlewis
-  html_url: https://github.com/ericlewis/openFPGA-RadarScope
+repository_key: rZXJpY2xld2lzL29wZW5mcGdhLXJhZGFyc2NvcGU
 funding:
 platform_ids:
 - radarscope

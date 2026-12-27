@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.atarisy2
 key: plasticbugsatarisy2
-repository:
-  name: analogue-pocket-atarisy2
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-atarisy2
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LWF0YXJpc3ky
 funding:
 platform_ids:
 - atarisy2

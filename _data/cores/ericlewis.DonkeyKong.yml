@@ -1,11 +1,7 @@
 ---
 id: ericlewis.DonkeyKong
 key: ericlewisDonkeyKong
-repository:
-  name: openFPGA-DonkeyKong
-  owner:
-    login: ericlewis
-  html_url: https://github.com/ericlewis/openFPGA-DonkeyKong
+repository_key: rZXJpY2xld2lzL29wZW5mcGdhLWRvbmtleWtvbmc
 funding:
 platform_ids:
 - donkeykong

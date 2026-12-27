@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.ModPlayer
 key: RndMnkIIIModPlayer
-repository:
-  name: ModPlayer_openfpgaos
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/ModPlayer_openfpgaos
+repository_key: rcm5kbW5raWlpL21vZHBsYXllcl9vcGVuZnBnYW9z
 funding:
 platform_ids:
 - modplayer

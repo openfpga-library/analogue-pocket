@@ -1,11 +1,7 @@
 ---
 id: ericlewis.Asteroids
 key: ericlewisAsteroids
-repository:
-  name: openfpga-asteroids
-  owner:
-    login: ericlewis
-  html_url: https://github.com/ericlewis/openfpga-asteroids
+repository_key: rZXJpY2xld2lzL29wZW5mcGdhLWFzdGVyb2lkcw
 funding:
 platform_ids:
 - asteroids

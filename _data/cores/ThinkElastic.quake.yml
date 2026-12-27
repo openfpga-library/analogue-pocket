@@ -1,11 +1,7 @@
 ---
 id: ThinkElastic.quake
 key: ThinkElasticquake
-repository:
-  name: Quake
-  owner:
-    login: openfpgaOS
-  html_url: https://github.com/openfpgaOS/Quake
+repository_key: rb3BlbmZwZ2Fvcy9xdWFrZQ
 funding:
 platform_ids:
 - quake

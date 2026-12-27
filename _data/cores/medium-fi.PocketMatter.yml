@@ -1,11 +1,7 @@
 ---
 id: medium-fi.PocketMatter
 key: medium-fiPocketMatter
-repository:
-  name: pocketmatter
-  owner:
-    login: medium-fi
-  html_url: https://github.com/medium-fi/pocketmatter
+repository_key: rbWVkaXVtLWZpL3BvY2tldG1hdHRlcg
 funding:
 platform_ids:
 - pocketmatter

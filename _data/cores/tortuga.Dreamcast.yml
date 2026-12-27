@@ -1,11 +1,7 @@
 ---
 id: tortuga.Dreamcast
 key: tortugaDreamcast
-repository:
-  name: pocket-dreamcast
-  owner:
-    login: tortugaveloz
-  html_url: https://github.com/tortugaveloz/pocket-dreamcast
+repository_key: rdG9ydHVnYXZlbG96L3BvY2tldC1kcmVhbWNhc3Q
 funding:
 platform_ids:
 - dreamcast

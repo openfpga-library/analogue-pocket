@@ -1,11 +1,7 @@
 ---
 id: EmDav.CapcomZN1
 key: EmDavCapcomZN1
-repository:
-  name: openFPGA-Capcom-ZN1
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtY2FwY29tLXpuMQ
 funding:
 platform_ids:
 - capzn1

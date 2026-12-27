@@ -1,11 +1,7 @@
 ---
 id: Interface2037.PocketWIDENES
 key: Interface2037PocketWIDENES
-repository:
-  name: PocketWIDE-NES
-  owner:
-    login: interface-2037
-  html_url: https://github.com/interface-2037/PocketWIDE-NES
+repository_key: raW50ZXJmYWNlLTIwMzcvcG9ja2V0d2lkZS1uZXM
 funding:
   buy_me_a_coffee: https://buymeacoffee.com/interface2037
 platform_ids:

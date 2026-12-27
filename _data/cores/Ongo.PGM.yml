@@ -1,11 +1,7 @@
 ---
 id: Ongo.PGM
 key: OngoPGM
-repository:
-  name: openfpga-PGM
-  owner:
-    login: OngoGablogian
-  html_url: https://github.com/OngoGablogian/openfpga-PGM
+repository_key: rb25nb2dhYmxvZ2lhbi9vcGVuZnBnYS1wZ20
 funding:
 platform_ids:
 - pgm

@@ -1,11 +1,7 @@
 ---
 id: EmDav.SegaXsmgp
 key: EmDavSegaXsmgp
-repository:
-  name: openFPGA-SegaXBoard
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-SegaXBoard
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2Etc2VnYXhib2FyZA
 funding:
 platform_ids:
 - sxsmgp

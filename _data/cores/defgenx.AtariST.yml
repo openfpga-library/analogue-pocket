@@ -1,11 +1,7 @@
 ---
 id: defgenx.AtariST
 key: defgenxAtariST
-repository:
-  name: openfpga-AtariST
-  owner:
-    login: defgenx
-  html_url: https://github.com/defgenx/openfpga-AtariST
+repository_key: rZGVmZ2VueC9vcGVuZnBnYS1hdGFyaXN0
 funding:
 platform_ids:
 - atarist

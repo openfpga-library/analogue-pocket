@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.alphamission
 key: RndMnkIIIalphamission
-repository:
-  name: PocketAlphaMission
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/PocketAlphaMission
+repository_key: rcm5kbW5raWlpL3BvY2tldGFscGhhbWlzc2lvbg
 funding:
 platform_ids:
 - alphamission

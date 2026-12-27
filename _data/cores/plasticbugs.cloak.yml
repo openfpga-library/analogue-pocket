@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.cloak
 key: plasticbugscloak
-repository:
-  name: analogue-pocket-cloak-dagger
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-cloak-dagger
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LWNsb2FrLWRhZ2dlcg
 funding:
 platform_ids:
 - cloak

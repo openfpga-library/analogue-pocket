@@ -1,11 +1,7 @@
 ---
 id: alfatreze.Tau Gallery
 key: alfatrezeTau_Gallery
-repository:
-  name: Tau-Gallery
-  owner:
-    login: alfatreze
-  html_url: https://github.com/alfatreze/Tau-Gallery
+repository_key: rYWxmYXRyZXplL3RhdS1nYWxsZXJ5
 funding:
 platform_ids:
 - tau_gallery

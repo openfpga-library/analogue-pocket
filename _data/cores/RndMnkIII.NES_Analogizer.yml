@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.NES_Analogizer
 key: RndMnkIIINES_Analogizer
-repository:
-  name: openfpga-NES-Analogizer
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/openfpga-NES-Analogizer
+repository_key: rcm5kbW5raWlpL29wZW5mcGdhLW5lcy1hbmFsb2dpemVy
 funding:
   patreon: https://www.patreon.com/RndMnkIII
   custom:

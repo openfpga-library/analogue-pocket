@@ -1,11 +1,7 @@
 ---
 id: frazilpop.Genesis
 key: frazilpopGenesis
-repository:
-  name: Genesis-Pocket
-  owner:
-    login: Frazilpop
-  html_url: https://github.com/Frazilpop/Genesis-Pocket
+repository_key: rZnJhemlscG9wL2dlbmVzaXMtcG9ja2V0
 funding:
 platform_ids:
 - genesis

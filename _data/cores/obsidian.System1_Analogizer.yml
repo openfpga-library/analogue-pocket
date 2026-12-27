@@ -1,11 +1,7 @@
 ---
 id: obsidian.System1_Analogizer
 key: obsidianSystem1_Analogizer
-repository:
-  name: Analogizer-openFPGA-AtariSystem1
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/Analogizer-openFPGA-AtariSystem1
+repository_key: rcm5kbW5raWlpL2FuYWxvZ2l6ZXItb3BlbmZwZ2EtYXRhcmlzeXN0ZW0x
 funding:
 platform_ids:
 - system1

@@ -1,11 +1,7 @@
 ---
 id: auricom79.OpenIce
 key: auricom79OpenIce
-repository:
-  name: openfpga-openice
-  owner:
-    login: auricom79
-  html_url: https://github.com/auricom79/openfpga-openice
+repository_key: rYXVyaWNvbTc5L29wZW5mcGdhLW9wZW5pY2U
 funding:
 platform_ids:
 - openice

@@ -1,11 +1,7 @@
 ---
 id: opengateware.irem_m92_Analogizer
 key: opengatewareirem_m92_Analogizer
-repository:
-  name: arcade-irem_m92_Analogizer
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/arcade-irem_m92_Analogizer
+repository_key: rcm5kbW5raWlpL2FyY2FkZS1pcmVtX205Ml9hbmFsb2dpemVy
 funding:
   ko_fi: https://ko-fi.com/boogermann
 platform_ids:

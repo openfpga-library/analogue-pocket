@@ -1,11 +1,7 @@
 ---
 id: Spiritualized.Supervision
 key: SpiritualizedSupervision
-repository:
-  name: openFPGA-Supervision
-  owner:
-    login: spiritualized1997
-  html_url: https://github.com/spiritualized1997/openFPGA-Supervision
+repository_key: rc3Bpcml0dWFsaXplZDE5OTcvb3BlbmZwZ2Etc3VwZXJ2aXNpb24
 funding:
 platform_ids:
 - supervision

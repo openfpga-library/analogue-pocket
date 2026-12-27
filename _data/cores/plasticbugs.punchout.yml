@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.punchout
 key: plasticbugspunchout
-repository:
-  name: analogue-pocket-punchout
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/analogue-pocket-punchout
+repository_key: rcGxhc3RpY2J1Z3MvYW5hbG9ndWUtcG9ja2V0LXB1bmNob3V0
 funding:
 platform_ids:
 - punchout

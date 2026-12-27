@@ -1,11 +1,7 @@
 ---
 id: Chainy.Screamer2
 key: ChainyScreamer2
-repository:
-  name: openfpga-screamer2
-  owner:
-    login: dennisbohn
-  html_url: https://github.com/dennisbohn/openfpga-screamer2
+repository_key: rZGVubmlzYm9obi9vcGVuZnBnYS1zY3JlYW1lcjI
 funding:
 platform_ids:
 - screamer2

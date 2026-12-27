@@ -1,11 +1,7 @@
 ---
 id: August.Mazinger
 key: AugustMazinger
-repository:
-  name: openfpga-cave
-  owner:
-    login: augustinwinter
-  html_url: https://github.com/augustinwinter/openfpga-cave
+repository_key: rYXVndXN0aW53aW50ZXIvb3BlbmZwZ2EtY2F2ZQ
 funding:
 platform_ids:
 - cave

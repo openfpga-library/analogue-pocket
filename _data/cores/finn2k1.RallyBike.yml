@@ -1,11 +1,7 @@
 ---
 id: finn2k1.RallyBike
 key: finn2k1RallyBike
-repository:
-  name: openFPGA-RallyBike
-  owner:
-    login: finner
-  html_url: https://github.com/finner/openFPGA-RallyBike
+repository_key: rZmlubmVyL29wZW5mcGdhLXJhbGx5YmlrZQ
 funding:
 platform_ids:
 - rallybike

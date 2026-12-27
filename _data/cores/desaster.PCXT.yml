@@ -1,11 +1,7 @@
 ---
 id: desaster.PCXT
 key: desasterPCXT
-repository:
-  name: openfpga-PCXT
-  owner:
-    login: desaster
-  html_url: https://github.com/desaster/openfpga-PCXT
+repository_key: rZGVzYXN0ZXIvb3BlbmZwZ2EtcGN4dA
 funding:
 platform_ids:
 - pcxt

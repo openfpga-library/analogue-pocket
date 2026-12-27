@@ -1,11 +1,7 @@
 ---
 id: RndMnkIII.GG_Analogizer
 key: RndMnkIIIGG_Analogizer
-repository:
-  name: openfpga-SMS
-  owner:
-    login: RndMnkIII
-  html_url: https://github.com/RndMnkIII/openfpga-SMS
+repository_key: rcm5kbW5raWlpL29wZW5mcGdhLXNtcw
 funding:
   github:
   - https://github.com/sponsors/drizzt

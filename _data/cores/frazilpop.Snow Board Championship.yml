@@ -1,11 +1,7 @@
 ---
 id: frazilpop.Snow Board Championship
 key: frazilpopSnow_Board_Championship
-repository:
-  name: Snow-Board-Championship-Pocket
-  owner:
-    login: Frazilpop
-  html_url: https://github.com/Frazilpop/Snow-Board-Championship-Pocket
+repository_key: rZnJhemlscG9wL3Nub3ctYm9hcmQtY2hhbXBpb25zaGlwLXBvY2tldA
 funding:
 platform_ids:
 - snowboar

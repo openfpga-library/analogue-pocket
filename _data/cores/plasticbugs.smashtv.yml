@@ -1,11 +1,7 @@
 ---
 id: plasticbugs.smashtv
 key: plasticbugssmashtv
-repository:
-  name: smashtv
-  owner:
-    login: plasticbugs
-  html_url: https://github.com/plasticbugs/smashtv
+repository_key: rcGxhc3RpY2J1Z3Mvc21hc2h0dg
 funding:
 platform_ids:
 - smashtv

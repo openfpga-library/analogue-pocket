@@ -1,11 +1,7 @@
 ---
 id: Rumbledethumps.RP6502
 key: RumbledethumpsRP6502
-repository:
-  name: rp6502
-  owner:
-    login: picocomputer
-  html_url: https://github.com/picocomputer/rp6502
+repository_key: rcGljb2NvbXB1dGVyL3JwNjUwMg
 funding:
 platform_ids:
 - rp6502

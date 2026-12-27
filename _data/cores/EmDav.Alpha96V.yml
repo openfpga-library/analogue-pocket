@@ -1,11 +1,7 @@
 ---
 id: EmDav.Alpha96V
 key: EmDavAlpha96V
-repository:
-  name: openFPGA-Alpha96V
-  owner:
-    login: emdavfpga-code
-  html_url: https://github.com/emdavfpga-code/openFPGA-Alpha96V
+repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtYWxwaGE5NnY
 funding:
 platform_ids:
 - alpha96v

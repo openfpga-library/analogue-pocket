@@ -1,11 +1,7 @@
 ---
 id: agg23.PokemonMini
 key: agg23PokemonMini
-repository:
-  name: openfpga-pokemonmini
-  owner:
-    login: agg23
-  html_url: https://github.com/agg23/openfpga-pokemonmini
+repository_key: rYWdnMjMvb3BlbmZwZ2EtcG9rZW1vbm1pbmk
 funding:
   github:
   - https://github.com/sponsors/agg23

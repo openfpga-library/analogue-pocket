@@ -1,11 +1,7 @@
 ---
 id: zenibako.pico8
 key: zenibakopico8
-repository:
-  name: pico8pocket
-  owner:
-    login: zenibako
-  html_url: https://github.com/zenibako/pico8pocket
+repository_key: remVuaWJha28vcGljbzhwb2NrZXQ
 funding:
 platform_ids:
 - pico8
