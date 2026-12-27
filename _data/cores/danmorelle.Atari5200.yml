@@ -1,7 +1,7 @@
 ---
 id: danmorelle.Atari5200
 key: danmorelleAtari5200
-repository_key: rZGFubW9yZWxsZS9vcGVuZnBnYS1hdGFyaTUyMDA
+repository_key: danmorelle/openfpga-atari5200
 funding:
 platform_ids:
 - '5200'

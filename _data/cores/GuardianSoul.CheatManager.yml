@@ -1,7 +1,7 @@
 ---
 id: GuardianSoul.CheatManager
 key: GuardianSoulCheatManager
-repository_key: rZ3VhcmRpYW5zb3VsL29wZW5mcGdhLWNoZWF0bWFuYWdlcg
+repository_key: guardiansoul/openfpga-cheatmanager
 funding:
   ko_fi: https://ko-fi.com/guardiansoul7
 platform_ids:

@@ -1,7 +1,7 @@
 ---
 id: bazset.DoCastleFamily
 key: bazsetDoCastleFamily
-repository_key: rYmF6c2V0L29wZW5mcGdhX2JhenNldA
+repository_key: bazset/openfpga_bazset
 funding:
 platform_ids:
 - docastlefamily

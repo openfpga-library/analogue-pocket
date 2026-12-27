@@ -34,8 +34,8 @@ class InventoryServiceTest < Minitest::Test
 
     assert_equal key, Inventory::Core.repository_key(variant)
     refute_equal key, Inventory::Core.repository_key(other)
-    assert_match(/\Ar[A-Za-z0-9_-]+\z/, key)
-    assert_equal key, Inventory::Core.data_key(key)
+    assert_equal 'author/openfpga.example', key
+    assert_raises(ArgumentError) { Inventory::Core.repository_key(@repository.merge('name' => '../escape')) }
   end
 
   def test_repository_is_shared_and_core_round_trips
@@ -44,10 +44,11 @@ class InventoryServiceTest < Minitest::Test
       @service.write_core(core)
     end
 
-    assert_equal 1, Dir[File.join(@directory, 'repositories', '*.yml')].length
+    assert_equal 1, Dir[File.join(@directory, 'repositories', '**', '*.yml')].length
     summary = YAML.safe_load_file(File.join(@directory, 'cores', 'author.one.yml'), permitted_classes: [Time])
     refute summary.key?('repository')
     assert_equal Inventory::Core.repository_key(@repository), summary['repository_key']
+    assert File.file?(File.join(@directory, 'repositories', 'author', 'openfpga.example.yml'))
 
     loaded = Inventory::InventoryService.new(@directory).core('author.one')
     assert_equal @repository, loaded.repository

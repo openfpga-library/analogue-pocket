@@ -1,7 +1,7 @@
 ---
 id: ericlewis.LunarLander
 key: ericlewisLunarLander
-repository_key: rZXJpY2xld2lzL29wZW5mcGdhLWx1bmFybGFuZGVy
+repository_key: ericlewis/openfpga-lunarlander
 funding:
 platform_ids:
 - lunarlander

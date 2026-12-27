@@ -1,7 +1,7 @@
 ---
 id: Mazamars312.PC Engine CD
 key: Mazamars312PC_Engine_CD
-repository_key: rbWF6YW1hcnMzMTIvb3BlbmZwZ2EtcGNlbmdpbmUtY2Q
+repository_key: mazamars312/openfpga-pcengine-cd
 funding:
 platform_ids:
 - pcecd

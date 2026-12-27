@@ -1,7 +1,7 @@
 ---
 id: EmDav.STV
 key: EmDavSTV
-repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2Etc3R2
+repository_key: emdavfpga-code/openfpga-stv
 funding:
 platform_ids:
 - stv

@@ -1,7 +1,7 @@
 ---
 id: EmDav.CPS3RedEarth
 key: EmDavCPS3RedEarth
-repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtY3BzMw
+repository_key: emdavfpga-code/openfpga-cps3
 funding:
 platform_ids:
 - cps3re

@@ -38,7 +38,7 @@ module Inventory
       releases_file = File.join(@releases_path, "#{core_id}.yml")
       releases = File.exist?(releases_file) ? load_yaml(releases_file) : []
 
-      repository = load_yaml(File.join(@repositories_path, "#{summary.fetch('repository_key')}.yml"))
+      repository = load_yaml(repository_path(summary.fetch('repository_key')))
       @cores_cache[core_id] = Core.new(core_id, repository, releases, summary['funding'])
     end
 
@@ -71,7 +71,7 @@ module Inventory
       return if core.releases.empty?
 
       @cores_cache[core.id] = core
-      write_yaml(File.join(@repositories_path, "#{Core.repository_key(core.repository)}.yml"), core.repository)
+      write_yaml(repository_path(Core.repository_key(core.repository)), core.repository)
       write_yaml(File.join(@cores_path, "#{core.id}.yml"), core.to_h)
       write_yaml(File.join(@releases_path, "#{core.id}.yml"), core.releases)
     end
@@ -91,6 +91,13 @@ module Inventory
     def write_yaml(path, data)
       FileUtils.mkdir_p(File.dirname(path))
       File.write(path, data.to_yaml)
+    end
+
+    def repository_path(repository_key)
+      owner, name = repository_key.split('/', 2)
+      raise ArgumentError, 'Invalid repository key' unless owner&.match?(/\A[a-z0-9-]+\z/) && name&.match?(/\A[a-z0-9_.-]+\z/)
+
+      File.join(@repositories_path, owner, "#{name}.yml")
     end
 
     def core_ids

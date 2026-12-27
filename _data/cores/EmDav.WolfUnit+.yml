@@ -1,7 +1,7 @@
 ---
 id: EmDav.WolfUnit+
 key: EmDavWolfUnit
-repository_key: rZmlubmVyL29wZW5mcGdhLXdvbGZ1bml0
+repository_key: finner/openfpga-wolfunit
 funding:
 platform_ids:
 - wolfunit

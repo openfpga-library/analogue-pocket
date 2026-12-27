@@ -1,7 +1,7 @@
 ---
 id: agg23.PC Engine
 key: agg23PC_Engine
-repository_key: rYWdnMjMvb3BlbmZwZ2EtcGNlbmdpbmU
+repository_key: agg23/openfpga-pcengine
 funding:
   github:
   - https://github.com/sponsors/agg23

@@ -1,7 +1,7 @@
 ---
 id: GuardianSoul.PlayStation
 key: GuardianSoulPlayStation
-repository_key: rZ3VhcmRpYW5zb3VsL29wZW5mcGdhLXBsYXlzdGF0aW9u
+repository_key: guardiansoul/openfpga-playstation
 funding:
   ko_fi: https://ko-fi.com/guardiansoul7
 platform_ids:

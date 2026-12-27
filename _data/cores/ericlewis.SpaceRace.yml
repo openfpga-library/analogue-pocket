@@ -1,7 +1,7 @@
 ---
 id: ericlewis.SpaceRace
 key: ericlewisSpaceRace
-repository_key: rZXJpY2xld2lzL29wZW5mcGdhLXNwYWNlcmFjZQ
+repository_key: ericlewis/openfpga-spacerace
 funding:
 platform_ids:
 - spacerace

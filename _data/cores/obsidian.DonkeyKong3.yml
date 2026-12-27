@@ -1,7 +1,7 @@
 ---
 id: obsidian.DonkeyKong3
 key: obsidianDonkeyKong3
-repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1kb25rZXlrb25nMw
+repository_key: obsidian-dot-dev/openfpga-donkeykong3
 funding:
 platform_ids:
 - dkong3

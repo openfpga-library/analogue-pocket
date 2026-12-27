@@ -1,7 +1,7 @@
 ---
 id: ericlewis.Genesis
 key: ericlewisGenesis
-repository_key: rb3BlbmdhdGV3YXJlL29wZW5mcGdhLWdlbmVzaXM
+repository_key: opengateware/openfpga-genesis
 funding:
 platform_ids:
 - genesis

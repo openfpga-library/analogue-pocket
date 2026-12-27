@@ -1,7 +1,7 @@
 ---
 id: akoaysigod.Saturn
 key: akoaysigodSaturn
-repository_key: rYWtvYXlzaWdvZC9wb2NrZXRfc2F0dXJuX2NvcmU
+repository_key: akoaysigod/pocket_saturn_core
 funding:
 platform_ids:
 - saturn

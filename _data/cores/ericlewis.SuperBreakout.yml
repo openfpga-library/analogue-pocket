@@ -1,7 +1,7 @@
 ---
 id: ericlewis.SuperBreakout
 key: ericlewisSuperBreakout
-repository_key: rZXJpY2xld2lzL29wZW5mcGdhLXN1cGVyYnJlYWtvdXQ
+repository_key: ericlewis/openfpga-superbreakout
 funding:
 platform_ids:
 - superbreakout

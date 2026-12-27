@@ -5,7 +5,9 @@ layout: none
   "data": [
     {%- for core_hash in site.data.cores %}
       {%- assign core = core_hash[1] %}
-      {%- assign repository = site.data.repositories[core.repository_key] %}
+      {%- assign repository_path = core.repository_key | split: '/' %}
+      {%- assign repository_owner = site.data.repositories[repository_path[0]] %}
+      {%- assign repository = repository_owner[repository_path[1]] %}
     {
       "id": {{ core.id | jsonify }},
       "repository": {

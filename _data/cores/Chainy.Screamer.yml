@@ -1,7 +1,7 @@
 ---
 id: Chainy.Screamer
 key: ChainyScreamer
-repository_key: rZGVubmlzYm9obi9vcGVuZnBnYS1zY3JlYW1lcg
+repository_key: dennisbohn/openfpga-screamer
 funding:
 platform_ids:
 - screamer

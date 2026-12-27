@@ -1,7 +1,7 @@
 ---
 id: BitBird.GBA
 key: BitBirdGBA
-repository_key: ra2V3YWxrZXIvZ2JhLWNvcmU
+repository_key: kewalker/gba-core
 funding:
 platform_ids:
 - gba

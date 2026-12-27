@@ -1,7 +1,7 @@
 ---
 id: rolandking.Athena
 key: rolandkingAthena
-repository_key: rcm9sYW5ka2luZy9vcGVuZnBnYS1hdGhlbmE
+repository_key: rolandking/openfpga-athena
 funding:
 platform_ids:
 - athena

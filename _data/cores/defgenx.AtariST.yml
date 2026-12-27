@@ -1,7 +1,7 @@
 ---
 id: defgenx.AtariST
 key: defgenxAtariST
-repository_key: rZGVmZ2VueC9vcGVuZnBnYS1hdGFyaXN0
+repository_key: defgenx/openfpga-atarist
 funding:
 platform_ids:
 - atarist

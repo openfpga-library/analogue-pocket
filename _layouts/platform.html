@@ -15,7 +15,9 @@ layout: page
   {%- assign platform_cores = sorted_cores | where_exp: "item", "item.platform_ids contains platform_id" -%}
 
   {%- for core in platform_cores -%}
-    {%- assign repository = site.data.repositories[core.repository_key] -%}
+    {%- assign repository_path = core.repository_key | split: '/' -%}
+    {%- assign repository_owner = site.data.repositories[repository_path[0]] -%}
+    {%- assign repository = repository_owner[repository_path[1]] -%}
     <div class="col">
       <div class="card h-100">
         {% capture platform_image %}/assets/images/platforms/{{ platform_id }}.png{% endcapture %}

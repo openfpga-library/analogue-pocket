@@ -1,7 +1,7 @@
 ---
 id: obsidian.System1
 key: obsidianSystem1
-repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1hdGFyaXN5c3RlbTE
+repository_key: obsidian-dot-dev/openfpga-atarisystem1
 funding:
 platform_ids:
 - system1

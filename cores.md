@@ -19,7 +19,9 @@ categories: ["Analogue Pocket"]
     {%- assign date_format = site.bootstrap.date_format | default: '%b %-d, %Y' -%}
     {%- include sorted_cores.html -%}
     {%- for core in sorted_cores -%}
-      {%- assign repository = site.data.repositories[core.repository_key] -%}
+      {%- assign repository_path = core.repository_key | split: '/' -%}
+      {%- assign repository_owner = site.data.repositories[repository_path[0]] -%}
+      {%- assign repository = repository_owner[repository_path[1]] -%}
       {%- assign platform_id = core.platform_ids | first -%}
       {%- assign platform = site.data.platforms[platform_id] -%}
       <tr class="d-table-row">

@@ -1,7 +1,7 @@
 ---
 id: ndease.nethack
 key: ndeasenethack
-repository_key: rbmRlYXNlL3BvY2tldG5ldGhhY2s
+repository_key: ndease/pocketnethack
 funding:
 platform_ids:
 - nethack

@@ -1,7 +1,7 @@
 ---
 id: EmDav.NamcoS2
 key: EmDavNamcoS2
-repository_key: rZW1kYXZmcGdhLWNvZGUvb3BlbmZwZ2EtbmFtY29zMg
+repository_key: emdavfpga-code/openfpga-namcos2
 funding:
 platform_ids:
 - namcos2

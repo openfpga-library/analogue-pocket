@@ -1,7 +1,7 @@
 ---
 id: defgenx.Saturn
 key: defgenxSaturn
-repository_key: rZGVmZ2VueC9vcGVuZnBnYS1zYXR1cm4
+repository_key: defgenx/openfpga-saturn
 funding:
 platform_ids:
 - saturn

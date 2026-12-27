@@ -1,7 +1,7 @@
 ---
 id: GuardianSoul.NintendoDS
 key: GuardianSoulNintendoDS
-repository_key: rZ3VhcmRpYW5zb3VsL29wZW5mcGdhLW5pbnRlbmRvZHM
+repository_key: guardiansoul/openfpga-nintendods
 funding:
   ko_fi: https://ko-fi.com/guardiansoul7
 platform_ids:

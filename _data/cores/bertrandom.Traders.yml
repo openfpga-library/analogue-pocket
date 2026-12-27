@@ -1,7 +1,7 @@
 ---
 id: bertrandom.Traders
 key: bertrandomTraders
-repository_key: rYmVydHJhbmRvbS90cmFkZXJzLXBvY2tldA
+repository_key: bertrandom/traders-pocket
 funding:
 platform_ids:
 - traders

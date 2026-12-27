@@ -1,7 +1,7 @@
 ---
 id: ericlewis.Asteroids
 key: ericlewisAsteroids
-repository_key: rZXJpY2xld2lzL29wZW5mcGdhLWFzdGVyb2lkcw
+repository_key: ericlewis/openfpga-asteroids
 funding:
 platform_ids:
 - asteroids

@@ -1,7 +1,7 @@
 ---
 id: Miasmark.7800
 key: Miasmark7800
-repository_key: rbWlhc21hcmsvb3BlbmZwZ2EtNzgwMA
+repository_key: miasmark/openfpga-7800
 funding:
 platform_ids:
 - '7800'

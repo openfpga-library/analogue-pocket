@@ -1,7 +1,7 @@
 ---
 id: syltendo.bomberman
 key: syltendobomberman
-repository_key: rc3lsdGVuZG8vb3BlbmZwZ2EtYm9tYmVybWFu
+repository_key: syltendo/openfpga-bomberman
 funding:
 platform_ids:
 - bomberman

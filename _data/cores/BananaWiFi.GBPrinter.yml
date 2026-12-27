@@ -1,7 +1,7 @@
 ---
 id: BananaWiFi.GBPrinter
 key: BananaWiFiGBPrinter
-repository_key: rYmFuYW5hd2lmaS9vcGVuZnBnYS1nYW1lLWJveS1wcmludGVy
+repository_key: bananawifi/openfpga-game-boy-printer
 funding:
 platform_ids:
 - gbprinter

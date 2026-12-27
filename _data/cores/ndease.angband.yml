@@ -1,7 +1,7 @@
 ---
 id: ndease.angband
 key: ndeaseangband
-repository_key: rbmRlYXNlL3BvY2tldGFuZ2JhbmQ
+repository_key: ndease/pocketangband
 funding:
 platform_ids:
 - angband

@@ -1,7 +1,7 @@
 ---
 id: obsidian.Joust2
 key: obsidianJoust2
-repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1qb3VzdDI
+repository_key: obsidian-dot-dev/openfpga-joust2
 funding:
 platform_ids:
 - joust2

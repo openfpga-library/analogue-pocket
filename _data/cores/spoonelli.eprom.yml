@@ -1,7 +1,7 @@
 ---
 id: spoonelli.eprom
 key: spoonellieprom
-repository_key: rc3Bvb25lbGxpL2F0YXJpLWR1YWwtNjhr
+repository_key: spoonelli/atari-dual-68k
 funding:
 platform_ids:
 - eprom

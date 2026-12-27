@@ -1,7 +1,7 @@
 ---
 id: Essemyth.Nibbler
 key: EssemythNibbler
-repository_key: rZXNzZW15dGgvb3BlbmZwZ2EtbmliYmxlcg
+repository_key: essemyth/openfpga-nibbler
 funding:
 platform_ids:
 - nibbler

@@ -1,7 +1,7 @@
 ---
 id: obsidian.AsteroidsDeluxe
 key: obsidianAsteroidsDeluxe
-repository_key: rb2JzaWRpYW4tZG90LWRldi9vcGVuZnBnYS1hc3Rlcm9pZHNkZWx1eGU
+repository_key: obsidian-dot-dev/openfpga-asteroidsdeluxe
 funding:
 platform_ids:
 - astdelux

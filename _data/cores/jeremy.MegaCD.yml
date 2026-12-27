@@ -1,7 +1,7 @@
 ---
 id: jeremy.MegaCD
 key: jeremyMegaCD
-repository_key: rbmV1dHJhbGluc29tbmlhYy9vcGVuZnBnYS1tZWdhY2Q
+repository_key: neutralinsomniac/openfpga-megacd
 funding:
 platform_ids:
 - megacd

@@ -1,7 +1,7 @@
 ---
 id: tortuga.DreamcastVMU
 key: tortugaDreamcastVMU
-repository_key: rdG9ydHVnYXZlbG96L3BvY2tldC1kcmVhbWNhc3Q
+repository_key: tortugaveloz/pocket-dreamcast
 funding:
 platform_ids:
 - dreamcast

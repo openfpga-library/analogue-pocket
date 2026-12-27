@@ -1,7 +1,7 @@
 ---
 id: danmorelle.Astrocade
 key: danmorelleAstrocade
-repository_key: rZGFubW9yZWxsZS9vcGVuZnBnYS1hc3Ryb2NhZGU
+repository_key: danmorelle/openfpga-astrocade
 funding:
 platform_ids:
 - astrocade

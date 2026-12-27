@@ -1,7 +1,7 @@
 ---
 id: mmnbass.System32
 key: mmnbassSystem32
-repository_key: rbW1uYmFzcy9vcGVuZnBnYS1zeXN0ZW0zMg
+repository_key: mmnbass/openfpga-system32
 funding:
   ko_fi: https://ko-fi.com/mmnbass
 platform_ids:

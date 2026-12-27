@@ -1,7 +1,7 @@
 ---
 id: TheDiscordian.PacMan
 key: TheDiscordianPacMan
-repository_key: rdGhlZGlzY29yZGlhbi9vcGVuZnBnYS1wYWNtYW4
+repository_key: thediscordian/openfpga-pacman
 funding:
 platform_ids:
 - pacman

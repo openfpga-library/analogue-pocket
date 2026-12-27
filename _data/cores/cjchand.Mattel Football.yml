@@ -1,7 +1,7 @@
 ---
 id: cjchand.Mattel Football
 key: cjchandMattel_Football
-repository_key: rY2pjaGFuZC9vcGVuZnBnYS1tYXR0ZWwtZm9vdGJhbGw
+repository_key: cjchand/openfpga-mattel-football
 funding:
 platform_ids:
 - mattel_football

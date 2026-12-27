@@ -1,7 +1,7 @@
 ---
 id: fbmrqs.PocketDreamConsole
 key: fbmrqsPocketDreamConsole
-repository_key: rZmJtcnFzL29wZW5mcGdhLXBvY2tldGRyZWFtY29uc29sZQ
+repository_key: fbmrqs/openfpga-pocketdreamconsole
 funding:
 platform_ids:
 - pdc

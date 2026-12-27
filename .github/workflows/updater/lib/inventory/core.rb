@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-require 'base64'
-
 require_relative 'serializer'
 
 module Inventory
@@ -15,8 +13,12 @@ module Inventory
     end
 
     def self.repository_key(repository)
-      slug = "#{repository.fetch('owner').fetch('login')}/#{repository.fetch('name')}".downcase
-      "r#{Base64.urlsafe_encode64(slug, padding: false)}"
+      owner = repository.fetch('owner').fetch('login')
+      name = repository.fetch('name')
+      raise ArgumentError, 'Invalid GitHub repository owner' unless owner.match?(/\A[A-Za-z0-9-]+\z/)
+      raise ArgumentError, 'Invalid GitHub repository name' unless name.match?(/\A[A-Za-z0-9_.-]+\z/)
+
+      "#{owner}/#{name}".downcase
     end
 
     def initialize(id, repository, releases = [], funding = nil)
