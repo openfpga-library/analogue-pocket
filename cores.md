@@ -21,7 +21,7 @@ categories: ["Analogue Pocket"]
     {%- for core in sorted_cores -%}
       {%- assign repository_path = core.repository_key | split: '/' -%}
       {%- assign repository_owner_key = repository_path | first -%}
-      {%- assign repository_name_key = repository_path | last -%}
+      {%- assign repository_name_key = repository_path | last | replace: '.', '' -%}
       {%- assign repository_owner = site.data.repositories[repository_owner_key] -%}
       {%- assign repository = repository_owner[repository_name_key] -%}
       {%- assign platform_id = core.platform_ids | first -%}
