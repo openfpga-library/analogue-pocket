@@ -1,0 +1,154 @@
+--- !ruby/object:Inventory::Core
+id: EmDav.NSS
+repository: !ruby/object:GitHub::Repository
+  name: openFPGA-NSS
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: emdavfpga-code
+  html_url: https://github.com/emdavfpga-code/openFPGA-NSS
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-28 05:06:23.000000000 Z
+  download_url: https://github.com/emdavfpga-code/openFPGA-NSS/releases/download/v0.4.0/EmDav.NSS_0.4.0_2026-12-27.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - nss
+      shortname: NSS
+      description: Nintendo Super System arcade board
+      author: EmDav
+      url: https://github.com/emdavfpga-code/openFPGA-NSS
+      version: 0.4.0
+      date_release: '2026-12-27'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: NSS System
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - nss
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cart Slot 1
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cart
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cart Slot 2
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cart
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cart Slot 3
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cart
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cabinet
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save Slot 1
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save Slot 2
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save Slot 3
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+  info: |
+    Nintendo Super System 0.4.0
+    Saves settings, records and games
+    on Quit or power-off.
+
+    In the menus:
+     Select = coin, A/B/X = Game 1/2/3
+     Y = instructions, L/R = page
+    During a paid game:
+     Select+R = coin
+     Select+L = instructions
+     Select+Start = restart
+
+    Screen codes: first digit = file
+    (0 system, 1-3 cartridge slot),
+    second digit = problem:
+     1 missing, 2 not the right file,
+     3 damaged, 4 memory check failed
+
+    SNES core: srg320, MiSTer-devel
+    Pocket SNES port: agg23
+    Pocket NSS port: EmDav
+    NSS board: TomSVR
+    Z80 (T80): Daniel Wallner
+    NSS research: nocash, DogP, MAME
+    License: GPL-3.0
+  requires_license: false
+funding: !ruby/object:GitHub::Funding
+  buy_me_a_coffee: https://buymeacoffee.com/emdavfpgav
