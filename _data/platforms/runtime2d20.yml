@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Computer
+name: Runtime2D20
+manufacturer: EmDav
+year: 2026
