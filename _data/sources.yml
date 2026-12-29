@@ -651,3 +651,4 @@
 - repository: rndmnkiii/openfpga-sms
 - repository: emdavfpga-code/openfpga-nss
 - repository: emdavfpga-code/openfpga-runtime2d
+- repository: emdavfpga-code/openfpga-genesishd
