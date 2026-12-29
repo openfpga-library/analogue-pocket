@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Media
+name: PocketMatinee
+manufacturer: interface2037
+year: 2026
