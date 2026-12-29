@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Konami 82 Multicore
+manufacturer: Konami
+year: 1981
