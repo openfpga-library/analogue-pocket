@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Computer
+name: Road Rash
+manufacturer: Electronic Arts
+year: 1996
