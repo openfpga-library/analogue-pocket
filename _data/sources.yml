@@ -585,6 +585,7 @@
     - Capcom6809/Capcom6809_Pocket.zip
     - Technos6502/Technos6502_Pocket.zip
     - IremM75/IremM75_Pocket.zip
+    - PlayChoice10/PlayChoice10_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
