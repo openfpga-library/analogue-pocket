@@ -1,0 +1,165 @@
+--- !ruby/object:Inventory::Core
+id: bazset.Technos6502
+repository: !ruby/object:GitHub::Repository
+  name: OpenFPGA_BAZSET
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: bazset
+  html_url: https://github.com/bazset/OpenFPGA_BAZSET
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-29 15:57:54.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/94564f210d2fdca680afbf9f2a7cf138812d1bf9/Technos6502/Technos6502_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - technos6502
+      shortname: Technos6502
+      description: Technos 6502 Multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Technos6502
+      version: 1.0.0
+      date_release: '2026-12-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Technos 6502 (Technos Japan, 1983-1988)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-29 16:00:28.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/003d9a6be0f9ab941fc27ee09f405fb40e4282e3/Technos6502/Technos6502_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - technos6502
+      shortname: Technos6502
+      description: Technos 6502 Multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Technos6502
+      version: 1.0.0
+      date_release: '2026-12-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Technos 6502 (Technos Japan, 1983-1988)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-29 16:00:56.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/9abe5fd8a4080c0778277d59847503913df7a3f7/Technos6502/Technos6502_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - technos6502
+      shortname: Technos6502
+      description: Technos 6502 Multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Technos6502
+      version: 1.0.0
+      date_release: '2026-12-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Technos 6502 (Technos Japan, 1983-1988)
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
+funding:
