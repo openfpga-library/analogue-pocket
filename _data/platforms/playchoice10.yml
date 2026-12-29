@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: PlayChoice-10 Multicore
+manufacturer: Nintendo
+year: 1986
