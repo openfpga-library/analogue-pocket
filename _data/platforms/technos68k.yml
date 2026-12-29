@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Technos 68000 Multicore
+manufacturer: Technos Japan
+year: 1989
