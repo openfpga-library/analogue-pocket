@@ -94,4 +94,48 @@ releases:
 
     Happy Gaming!
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-29 20:35:01.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/5daea96203615b844fa0bbd0da8a65052d9b674e/Mach_Breakers/MachBreakers_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - machbreakers
+      shortname: MachBreakers
+      description: Mach Breakers (Namco, 1995)
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET
+      version: 1.0.1
+      date_release: '2026-12-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Mach Brea ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: machbreakers.rom
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Mach Breakers (Namco, 1995)
+    NB-2 core: Kyle Lester (GPL-3)
+    Pocket port: BAZSET
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
 funding:
