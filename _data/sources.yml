@@ -652,3 +652,6 @@
 - repository: emdavfpga-code/openfpga-nss
 - repository: emdavfpga-code/openfpga-runtime2d
 - repository: emdavfpga-code/openfpga-genesishd
+- repository: interface-2037/pocketmatinee
+  assets:
+    - interface2037\.PocketMatinee_
