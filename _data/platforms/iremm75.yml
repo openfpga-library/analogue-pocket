@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Irem M75 Multicore
+manufacturer: Irem
+year: 1988
