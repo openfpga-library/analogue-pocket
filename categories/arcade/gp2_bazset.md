@@ -1,6 +1,6 @@
 ---
 layout: platform
-title: "Gals Panic II (Test)"
+title: "Gals Panic II"
 categories: ["Analogue Pocket", "Categories", "Arcade"]
 platform: "gp2_bazset"
 ---
