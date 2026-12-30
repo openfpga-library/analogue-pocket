@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Tehkan Z80 Multicore
+manufacturer: Tehkan
+year: 1983
