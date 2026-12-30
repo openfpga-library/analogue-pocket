@@ -598,6 +598,8 @@
     - NichibutsuArmedF/NichibutsuArmedF_Pocket.zip
     - DynamiteDuke/DynamiteDuke_Pocket.zip
     - TehkanZ80/TehkanZ80_Pocket.zip
+    - Atari68K/Atari68K_Pocket.zip
+    - Xexex/Xexex_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
@@ -673,3 +675,7 @@
   assets:
     - interface2037\.PocketMatinee_
 - repository: laserrapt0r/openfpga-roadrash
+- repository: kewalker/gbc-core
+  assets:
+    - ^BitBird\.GBC?_[0-9]+\.[0-9]+\.[0-9]+\.zip$
+    - ^BitBird\.GB_[0-9]+\.[0-9]+\.[0-9]+\.zip$
