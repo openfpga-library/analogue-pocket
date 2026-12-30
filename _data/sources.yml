@@ -594,6 +594,7 @@
     - CapcomZ80/CapcomZ80_Pocket.zip
     - SNK68/SNK68_Pocket.zip
     - Leland/Leland_Pocket.zip
+    - NichibutsuM68000/NichibutsuM68000_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
