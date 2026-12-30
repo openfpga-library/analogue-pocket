@@ -598,6 +598,7 @@
     - NichibutsuArmedF/NichibutsuArmedF_Pocket.zip
     - DynamiteDuke/DynamiteDuke_Pocket.zip
     - Atari68K/Atari68K_Pocket.zip
+    - Xexex/Xexex_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
