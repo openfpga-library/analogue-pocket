@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: SNK 68K Multicore
+manufacturer: SNK
+year: 1988
