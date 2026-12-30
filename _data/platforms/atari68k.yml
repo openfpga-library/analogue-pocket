@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Atari 68K Multicore
+manufacturer: Atari
+year: 1983
