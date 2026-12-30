@@ -1,0 +1,136 @@
+--- !ruby/object:Inventory::Core
+id: BitBird.GBC
+repository: !ruby/object:GitHub::Repository
+  name: gbc-core
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: kewalker
+  html_url: https://github.com/kewalker/gbc-core
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-30 17:48:07.000000000 Z
+  download_url: https://github.com/kewalker/gbc-core/releases/download/v0.1.0/BitBird.GBC_0.1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gbc
+      shortname: GBC
+      description: 'BitBird GBC: Game Boy and Game Boy Color.'
+      author: BitBird
+      url: https://github.com/kewalker/gbc-core
+      version: 0.1.0
+      date_release: '2026-12-30'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.2'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbc
+      - gb
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cart Backup
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cart Playtime
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbcstat
+    - !ruby/object:Analogue::Data::DataSlot
+      name: My palette
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - pal
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Playtime & RTC
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbcstat
+    - !ruby/object:Analogue::Data::DataSlot
+      name: GBC boot ROM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gbc_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: GB boot ROM
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Saved palette
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: my_palette.pal
+      extensions:
+      - pal
+    - !ruby/object:Analogue::Data::DataSlot
+      name: My border
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+  updaters:
+  info:
+  requires_license: false
+funding:
