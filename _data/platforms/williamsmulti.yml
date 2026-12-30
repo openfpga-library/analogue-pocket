@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Williams Multicore
+manufacturer: Williams
+year: 1980
