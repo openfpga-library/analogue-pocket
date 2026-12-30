@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Nichibutsu M68000 Multicore
+manufacturer: Nichibutsu
+year: 1985
