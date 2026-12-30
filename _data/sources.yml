@@ -602,6 +602,7 @@
     - Atari68K/Atari68K_Pocket.zip
     - Xexex/Xexex_Pocket.zip
     - Sega_VIC_Dual/SegaVICDual_Pocket.zip
+    - SeibuSPI/SeibuSPI_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
