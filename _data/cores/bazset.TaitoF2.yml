@@ -269,4 +269,58 @@ releases:
     unchanged. New ROMs are produced by the included Windows builder from your own
     MAME archives. No game ROMs included.\n"
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-29 21:28:14.000000000 Z
+  download_url: https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0089264d913643cbf50b0220636f4d73a643094c/Taito_F2/Taito_F2_Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - taitof2
+      shortname: TaitoF2
+      description: Taito F2 Multicore
+      author: bazset
+      url: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Taito_F2
+      version: 1.0.2
+      date_release: '2026-12-29'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Arcade Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+  updaters:
+  info: |
+    Taito F2 Multicore (Taito, 1988-1993)
+    MiSTer core: Martin Donlon and contributors
+    Pocket port: BAZSET
+    Follow me:
+    Patreon: https://www.patreon.com/bazset
+    X: https://x.com/bazset_
+
+    Happy Gaming!
+  requires_license: false
 funding:
