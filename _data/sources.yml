@@ -590,6 +590,7 @@
     - PacificNovelty/PacificNovelty_Pocket.zip
     - MidwayMCR/MidwayMCR_Pocket.zip
     - Williams/Williams_Pocket.zip
+    - CapcomZ80/CapcomZ80_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
