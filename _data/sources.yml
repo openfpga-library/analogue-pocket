@@ -676,3 +676,4 @@
 - repository: kewalker/gbc-core
   assets:
     - ^BitBird\.GBC?_[0-9]+\.[0-9]+\.[0-9]+\.zip$
+    - ^BitBird\.GB_[0-9]+\.[0-9]+\.[0-9]+\.zip$
