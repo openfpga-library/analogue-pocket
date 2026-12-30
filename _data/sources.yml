@@ -595,6 +595,7 @@
     - SNK68/SNK68_Pocket.zip
     - Leland/Leland_Pocket.zip
     - Konami_Scramble/KonamiScramble_Pocket.zip
+    - NichibutsuArmedF/NichibutsuArmedF_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
