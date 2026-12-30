@@ -597,6 +597,7 @@
     - Konami_Scramble/KonamiScramble_Pocket.zip
     - NichibutsuArmedF/NichibutsuArmedF_Pocket.zip
     - DynamiteDuke/DynamiteDuke_Pocket.zip
+    - TehkanZ80/TehkanZ80_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
