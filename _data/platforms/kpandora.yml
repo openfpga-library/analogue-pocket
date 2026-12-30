@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Kaneko Pandora Multicore
+manufacturer: Kaneko
+year: 1989
