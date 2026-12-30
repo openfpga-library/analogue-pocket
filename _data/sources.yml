@@ -588,6 +588,7 @@
     - PlayChoice10/PlayChoice10_Pocket.zip
     - Konami82/Konami82_Pocket.zip
     - PacificNovelty/PacificNovelty_Pocket.zip
+    - MidwayMCR/MidwayMCR_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
