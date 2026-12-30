@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Seibu Dynamite Duke Multicore
+manufacturer: Seibu Kaihatsu
+year: 1989
