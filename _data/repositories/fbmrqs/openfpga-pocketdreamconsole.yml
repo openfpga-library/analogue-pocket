@@ -1,0 +1,3 @@
+repository: fbmrqs/openfpga-pocketdreamconsole
+assets:
+  - ^fbmrqs\.PocketDreamConsole_.*\.zip$

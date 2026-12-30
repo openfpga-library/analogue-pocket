@@ -1,0 +1,3 @@
+repository: emdavfpga-code/openfpga-mortalkombat3
+assets:
+  - ^Mortal\.Kombat\.3\.Pocket\.core\.v[0-9.]+\.zip$

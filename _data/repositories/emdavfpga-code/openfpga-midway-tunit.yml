@@ -1,0 +1,6 @@
+repository: emdavfpga-code/openfpga-midway-tunit
+assets:
+  - ^mk-Pocket\.zip$
+  - ^nbajam-Pocket\.zip$
+  - ^nbajamte-Pocket\.zip$
+  - ^tunit-Pocket\.zip$

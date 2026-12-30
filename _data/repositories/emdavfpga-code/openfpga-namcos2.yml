@@ -1,0 +1,3 @@
+repository: emdavfpga-code/openfpga-namcos2
+assets:
+  - ^EmDav\.NamcoS2-v.*\.zip$

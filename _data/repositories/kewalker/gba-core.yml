@@ -1,0 +1,3 @@
+repository: kewalker/gba-core
+assets:
+  - ^BitBird\.GBA_[0-9]+\.[0-9]+\.[0-9]+\.zip$

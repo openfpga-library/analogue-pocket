@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - _data/sources.yml
+      - '_data/repositories/**/*.yml'
   schedule:
     # Run every 30 minutes
     - cron: '23,53 * * * *'

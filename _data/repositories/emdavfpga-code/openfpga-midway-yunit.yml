@@ -1,0 +1,7 @@
+repository: emdavfpga-code/openfpga-midway-yunit
+assets:
+  - ^yunit-Pocket\.zip$
+  - ^term2-Pocket\.zip$
+  - ^smashtv-Pocket\.zip$
+  - ^trog-Pocket\.zip$
+  - ^totcarn-Pocket\.zip$

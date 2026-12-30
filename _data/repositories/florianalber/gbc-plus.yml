@@ -1,0 +1,4 @@
+repository: florianalber/gbc-plus
+assets:
+  - florianalber\.GBCPlus_.*\.zip$
+  - florianalber\.GBPlus_.*\.zip$

@@ -1,0 +1,3 @@
+repository: picocomputer/rp6502
+assets:
+  - rp6502-.*-pocket\.zip

@@ -1,0 +1,3 @@
+repository: emdavfpga-code/openfpga-ssv
+assets:
+  - ^EmDav-SSV-Pocket-v[0-9.]+\.zip$

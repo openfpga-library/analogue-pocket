@@ -6,6 +6,8 @@ openFPGA Library is the premier destination for keeping track of cores built wit
 ## Adding a new core
 To submit a new core to the openFPGA library, simply complete the [New Core template](https://github.com/openfpga-library/analogue-pocket/issues/new?template=new-core.yml).
 
+Tracked repositories are stored individually in `_data/repositories/<owner>/<repository>.yml`, using lowercase GitHub owner and repository names. Each file contains a `repository` field with the same `owner/repository` value. Optional `assets` entries are regular expressions for release asset names; without filters, the updater uses `.zip` assets. Optional `contents` entries are paths to files in the repository; when provided, they are used instead of release assets.
+
 ## Installation
 You will need to install [Ruby](https://www.ruby-lang.org/en/documentation/installation/), then run the following command in the root of the project:
 

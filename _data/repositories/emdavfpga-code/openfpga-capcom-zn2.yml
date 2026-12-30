@@ -1,0 +1,3 @@
+repository: emdavfpga-code/openfpga-capcom-zn2
+assets:
+  - ^EmDav-Capcom-ZN2-Pocket-v[0-9.]+[.]zip$

@@ -1,0 +1,5 @@
+repository: spoonelli/atari-dual-68k
+assets:
+  - AtariDual68k-pocket-
+  - AtariDual68k-klaxp-
+  - AtariDual68k-guts-

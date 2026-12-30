@@ -1,0 +1,3 @@
+repository: emdavfpga-code/openfpga-segayboard
+assets:
+  - ^EmDav-SegaYBoard-v[0-9.]+-Pocket\.zip$

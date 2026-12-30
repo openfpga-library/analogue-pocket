@@ -10,15 +10,15 @@ module Inventory
   class InventoryService
     CORES_DIRECTORY = 'cores'
     PLATFORMS_DIRECTORY = 'platforms'
+    REPOSITORIES_DIRECTORY = 'repositories'
 
-    SOURCES_FILE = 'sources.yml'
-
-    attr_reader :data_path, :cores_path, :platforms_path, :cores_cache, :platforms_cache
+    attr_reader :data_path, :cores_path, :platforms_path, :repositories_path, :cores_cache, :platforms_cache
 
     def initialize(data_path)
       @data_path = data_path
       @cores_path = File.join(data_path, CORES_DIRECTORY)
       @platforms_path = File.join(data_path, PLATFORMS_DIRECTORY)
+      @repositories_path = File.join(data_path, REPOSITORIES_DIRECTORY)
       @cores_cache = {}
       @platforms_cache = {}
     end
@@ -46,9 +46,8 @@ module Inventory
     end
 
     def sources
-      sources_path = File.join(@data_path, SOURCES_FILE)
-      sources = YAML.safe_load_file(sources_path)
-      sources.map do |source|
+      Dir.glob(File.join(@repositories_path, '*', '*.yml')).sort.map do |path|
+        source = YAML.safe_load_file(path)
         repository = source['repository']
         contents = source['contents'] || []
         assets = contents.empty? ? source['assets'] || [/\.zip$/] : []

@@ -1,0 +1,3 @@
+repository: guardiansoul/openfpga-cheatmanager
+assets:
+  - GuardianSoul\.CheatManager_.*\.zip$

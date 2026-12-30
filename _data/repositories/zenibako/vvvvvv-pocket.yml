@@ -1,0 +1,3 @@
+repository: zenibako/vvvvvv-pocket
+assets:
+  - ^vvvvvv-openfpga\.zip$

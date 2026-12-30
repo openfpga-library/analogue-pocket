@@ -1,0 +1,3 @@
+repository: auricom79/openfpga-openice
+assets:
+  - ^auricom79\.OpenIce_.*\.zip$

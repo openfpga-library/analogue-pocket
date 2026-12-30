@@ -75,7 +75,7 @@ jobs:
         uses: actions/github-script@v9
         env:
           TEMPLATE_PATH: ".github/ISSUE_TEMPLATE/new-core.yml"
-          SOURCES_PATH: "_data/sources.yml"
+          REPOSITORIES_PATH: "_data/repositories"
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           result-encoding: json

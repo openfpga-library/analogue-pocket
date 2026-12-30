@@ -2,6 +2,7 @@ module.exports = ({ github, context, core }) => {
   const issueParser = require("@github/issue-parser");
   const yaml = require("js-yaml");
   const fs = require("fs");
+  const path = require("path");
 
   const issue = context.payload.issue.body;
   const templatePath = process.env.TEMPLATE_PATH;
@@ -14,16 +15,18 @@ module.exports = ({ github, context, core }) => {
   const result = issueParser.parseIssue(issue, template);
   const repository = result.repository?.toLowerCase();
   const filter = result["asset-filter"];
-  const path = result["content-path"];
+  const contentPath = result["content-path"];
 
-  const sourcesPath = process.env.SOURCES_PATH;
-  const sources = yaml.load(
-    fs.readFileSync(sourcesPath, "utf8")
-  );
+  if (!repository || !/^[a-z0-9_.-]+\/[a-z0-9_.-]+$/.test(repository) ||
+      repository.split("/").some((part) => part === "." || part === "..")) {
+    throw new Error(`Invalid repository: ${repository}`);
+  }
 
-  const source = sources.find(
-    (source) => source.repository === repository
-  );
+  const [owner, name] = repository.split("/");
+  const sourcePath = path.join(process.env.REPOSITORIES_PATH, owner, `${name}.yml`);
+  const source = fs.existsSync(sourcePath)
+    ? yaml.load(fs.readFileSync(sourcePath, "utf8"))
+    : null;
 
   // Add the source if it doesn't exist
   if (!source) {
@@ -32,20 +35,17 @@ module.exports = ({ github, context, core }) => {
     };
 
     if (filter) source.assets = [filter];
-    if (path) source.contents = [path];
+    if (contentPath) source.contents = [contentPath];
 
-    sources.push(source);
-
-    fs.writeFileSync(sourcesPath,
-      yaml.dump(sources, { noRefs: true })
-    );
+    fs.mkdirSync(path.dirname(sourcePath), { recursive: true });
+    fs.writeFileSync(sourcePath, yaml.dump(source, { noRefs: true }));
 
     return { exists: false };
   }
 
   const exists = (
     (filter && source.assets?.includes(filter)) ||
-    (path && source.contents?.includes(path)) ||
+    (contentPath && source.contents?.includes(contentPath)) ||
     !source.assets && !source.contents
   );
 
@@ -61,11 +61,9 @@ module.exports = ({ github, context, core }) => {
   }
 
   if (filter) (source.assets ||= []).push(filter);
-  if (path) (source.contents ||= []).push(path);
+  if (contentPath) (source.contents ||= []).push(contentPath);
 
-  fs.writeFileSync(sourcesPath,
-    yaml.dump(sources, { noRefs: true })
-  );
+  fs.writeFileSync(sourcePath, yaml.dump(source, { noRefs: true }));
 
   return { exists: false };
 };
