@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Arcade Multi
+name: Capcom Z80 Multicore
+manufacturer: Capcom
+year: 1984
