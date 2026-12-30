@@ -1,5 +1,5 @@
 --- !ruby/object:Analogue::Platform
 category: Arcade Multi
-name: Taito F2
+name: Taito F2 Multicore
 manufacturer: Taito
 year: 1988
