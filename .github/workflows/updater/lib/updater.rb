@@ -83,9 +83,12 @@ class Updater < Thor
   desc 'generate-pages', 'Generate Jekyll pages from openFPGA cores'
   def generate_pages
     @inventory_service.cores.each do |core|
-      core.releases.each do |release|
-        platform_id = release.core.metadata.platform_ids.first
+      release = core.releases.last
+      next if release.nil?
+
+      release.core.metadata.platform_ids.each do |platform_id|
         platform = @inventory_service.platform(platform_id)
+        next if platform.nil?
 
         category_page = Jekyll::CategoryPage.new(platform.category)
         @jekyll_service.create_category_page(category_page)
