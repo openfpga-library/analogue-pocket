@@ -687,3 +687,4 @@
     - ^BitBird\.GBC?_[0-9]+\.[0-9]+\.[0-9]+\.zip$
     - ^BitBird\.GB_[0-9]+\.[0-9]+\.[0-9]+\.zip$
 - repository: syltendo/openfpga-toaplan-v1
+- repository: rndmnkiii/quake2-analogizer-ps2lite
