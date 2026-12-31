@@ -1240,4 +1240,190 @@ releases:
     of AI: code, tests and documentation were written by Claude (Anthropic)\r\nusing
     Claude Code, directed by laserrapt0r.\r\n"
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-31 14:37:10.000000000 Z
+  download_url: https://github.com/laserrapt0r/openfpga-megarace2/releases/download/v1.0.2/megarace2-pocket-v1.0.2.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - megarace2
+      shortname: MegaRace2
+      description: MegaRace 2 (DOS, 1996) on openfpgaOS. Bring your own files.
+      author: laserrapt0r
+      url: https://github.com/laserrapt0r/openfpga-megarace2
+      version: 1.0.2
+      date_release: '2026-12-31'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.2'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: OS Binary
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: OS Config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Application
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - elf
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CD image .gog
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gog
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game files .zip
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - zip
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 1
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 2
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 3
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Settings and Saves
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+  info: "MegaRace 2 for Analogue Pocket (openfpgaOS app)\r\n================================================\r\n\r\nThis
+    package contains NO game data. You need your own copy of the DOS game\r\nMegaRace
+    2 (Cryo Interactive / Mindscape, 1996), as sold by\r\nGOG.com. It is not affiliated
+    with or endorsed by the rights holders.\r\n\r\n1. Unzip this package to the root
+    of your SD card and merge the folders.\r\n2. Install the game on a computer. English,
+    French and\r\n   German work. For each language put two files into Assets/megarace2/common/\r\n
+    \  on the SD card. XX is en, fr or de:\r\n     megarace2-XX.gog   the file MEGARACE2.gog,
+    unmodified (about 860 MB)\r\n     megarace2-XX.zip   a ZIP file you make yourself.
+    It must contain M.EXE, all\r\n                     *.INI, *.DIG, *.HLZ and *.DAT
+    files and the folders CARS,\r\n                     DATA640, MUSIC, OBJS, RESO,
+    SFX, SOURIS and TEXTE.\r\n   Zipping the whole game folder without MEGARACE2.gog
+    works as well.\r\n3. Start the core \"MegaRace 2\" and choose the entry of your
+    language. One\r\n   language is enough. Each language has its own settings and
+    saved games.\r\n\r\nTested: version 1.01 from GOG.com\r\n  de  MEGARACE2.gog  899244032
+    bytes  MD5 ae6092ebf8704a9fb207cb8351136239\r\n      M.EXE            1112031
+    bytes  MD5 f8649e7e36fa77ee3d812288df3bac55\r\n  en  MEGARACE2.gog  913346560
+    bytes  MD5 707cae769d3fb7783fa482c2ba9c2625\r\n      M.EXE            1110335
+    bytes  MD5 a6c3421d5dedfc84b56f11b5b24c3475\r\n  fr  MEGARACE2.gog  872980480
+    bytes  MD5 6c272fd4e9e00e9a507c4f65c254f013\r\n      M.EXE            1112015
+    bytes  MD5 9b0bc7842f73d18b6d84ff32c7699004\r\nM.EXE must be exactly one of these
+    versions.\r\n\r\nThe high picture size (\"Graphikausschnitt: Hoch\") is the default.
+    You can change\r\nit in the game's setup screen.\r\n\r\nControls\r\n               Race
+    \                      Menus\r\n  D-pad, stick steer                      move
+    the pointer\r\n  A            accelerate                 click, \"Yes\" to questions\r\n
+    \ B            brake                      back (Esc), \"No\" to questions\r\n
+    \ R / L        fire forward / backward\r\n  X / Y        next front / rear weapon
+    \  X: right click\r\n  Start        pause bar, skip a video    back (Esc)\r\n
+    \ Select       fire backward              Enter\r\n  In the pause bar the D-pad
+    moves the pointer and A clicks.\r\n  Docked: the triggers accelerate and brake.\r\n
+    \ The button layout expects the game's default keys.\r\n\r\nUSB keyboard and mouse
+    in the dock: the mouse operates the menus, the keyboard\r\nuses the game's keys
+    (arrows, Space / Enter: fire, Tab / right Shift: weapons,\r\nEsc: pause bar, back).
+    Names can be typed. Layout by game language: QWERTY,\r\nQWERTZ (de), AZERTY (fr).
+    Pointer speed: Core Settings > Mouse speed (Dock).\r\n\r\nAnalogizer: Core Settings
+    > Enable Analogizer, then signal type and timing\r\n(Y/C PAL only together with
+    576i PAL). SNAC Adapter: PlayStation controller on\r\nthe adapter. Use both only
+    with the adapter inserted, never with a game\r\ncartridge in the slot.\r\n\r\nCore
+    Settings > Races and videos: 400 lines (default) or 480 lines.\r\nCore Settings
+    > Cheat: ... : top speed, no damage, endless ammo, money, start\r\ntrack, laps,
+    track map, quit = finish. All off by default, no restart needed.\r\n\r\nSettings
+    and saved games are stored in Saves/. The game can only save between two\r\nraces
+    of a championship. The picture on the right shows what is in a slot.\r\n\r\nNaming
+    saved games: click a slot in the load/save screen and leave the pointer\r\non
+    its name. L and R change the last letter, A adds one, B deletes one; or type\r\nthe
+    name on a keyboard. Select or Enter renames the saved game in this slot. A\r\nnew
+    saved game gets its name when you save it. Replays are named the same way\r\nafter
+    a race; there, Select and Enter save the replay.\r\n\r\nHow it works: the core
+    translates the original program into RISC-V code while\r\nit runs and answers
+    its DOS, BIOS, VGA and sound calls. No game code is\r\nincluded.\r\n\r\nLicense:
+    GPL-3.0-or-later, (C) 2026 laserrapt0r. Source code:\r\n  https://github.com/laserrapt0r/openfpga-megarace2\r\n\r\nThird-party
+    parts\r\n  mr25.rbf_r, loader.bin, os.bin: openfpgaOS, (c) 2026 ThinkElastic,
+    Apache\r\n  License 2.0, https://github.com/openfpgaOS; mr25.rbf_r and os.bin
+    are\r\n  modified, see fpga/ in the source code - full texts in\r\n  Cores/laserrapt0r.MegaRace2/LICENSE.txt.\r\n
+    \ megarace2.elf contains musl libc (MIT), the openfpgaOS SDK runtime\r\n  (Apache-2.0)
+    and libgcc (GPL-3.0-or-later with the GCC Runtime Library\r\n  Exception). It
+    uses polynomial coefficients from Cephes by Stephen L. Moshier\r\n  (https://www.netlib.org/cephes/).\r\n\r\nUse
+    of AI: code, tests and documentation were written by Claude (Anthropic)\r\nusing
+    Claude Code, directed by laserrapt0r.\r\n"
+  requires_license: false
 funding:
