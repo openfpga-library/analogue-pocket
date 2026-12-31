@@ -138,4 +138,5 @@ releases:
     (Pocket lock). Supports sleep / wake and Memories. Settings are also in the core menu.
     Based on the openFPGA core template (https://github.com/open-fpga/core-template).
   requires_license: false
-funding:
+funding: !ruby/object:GitHub::Funding
+  buy_me_a_coffee: https://buymeacoffee.com/interface2037
