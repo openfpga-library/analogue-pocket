@@ -1,0 +1,134 @@
+--- !ruby/object:Inventory::Core
+id: syltendo.Toaplan V1
+repository: !ruby/object:GitHub::Repository
+  name: openfpga-toaplan-v1
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: syltendo
+  html_url: https://github.com/syltendo/openfpga-toaplan-v1
+releases:
+- !ruby/object:Inventory::Release
+  date: 2026-12-26 00:57:43.000000000 Z
+  download_url: https://github.com/syltendo/openfpga-toaplan-v1/releases/download/v0.1.0/toaplan1-pocket-v0.1.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - toaplan1
+      shortname: Toaplan V1
+      description: Toaplan V1 arcade games (Truxton / Tatsujin, Out Zone, Hellfire,
+        Fire Shark, Zero Wing, Demon's World and Vimana, with Zero Wing (1P), Same!
+        Same! Same!, Korea, Demon's World set and Vimana (Japan) alternatives) for
+        the Analogue Pocket, a Pocket port of Erin Olafson's (va7deo) MiSTer core,
+        built on Jotego's jtframe framework. Pauses on a plain black background while
+        the Pocket menu is open.
+      author: syltendo
+      url: https://github.com/syltendo/openfpga-truxton
+      version: 0.1.0
+      date_release: '2026-12-26'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Load Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CRT config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info:
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-31 07:49:00.000000000 Z
+  download_url: https://github.com/syltendo/openfpga-toaplan-v1/releases/download/v0.2.0/toaplan1-pocket-v0.2.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - toaplan1
+      shortname: Toaplan V1
+      description: Toaplan V1 arcade games for the Analogue Pocket, with quality-of-life
+        options inspired by the modern re-releases. Beta.
+      author: syltendo
+      url: https://github.com/syltendo/openfpga-toaplan-v1
+      version: 0.2.0
+      date_release: '2026-12-31'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Load Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CRT config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 1
+      filename: crtcfg.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    Eight Toaplan V1 arcade games: Truxton, Out Zone, Hellfire, Fire Shark, Zero Wing, Demon's World, Vimana and Rally Bike, plus alternatives. No ROMs are included.
+
+    Core Settings include, depending on the game, Weapon Assist, Auto Bomb, Hitbox, Orientation, and Start Stage / Start Loop.
+
+    Based on Erin Olafson's (va7deo) MiSTer core, built on Jotego's jtframe. Platform banner by dyreschlock. Pocket port by syltendo.
+
+    Beta
+  requires_license: false
+funding:
