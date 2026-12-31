@@ -564,4 +564,144 @@ releases:
     use only.\r\nMade with AI: written by Claude (Anthropic).\r\nDetails: ROADRASH_INSTALL.txt,
     LICENSE.txt\r\n"
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2026-12-31 14:37:01.000000000 Z
+  download_url: https://github.com/laserrapt0r/openfpga-roadrash/releases/download/v0.6.6/roadrash-pocket-v0.6.6.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - roadrash
+      shortname: RoadRash
+      description: Road Rash (Windows, 1996) on openfpgaOS. Bring your own CD.
+      author: laserrapt0r
+      url: https://github.com/laserrapt0r/openfpga-roadrash
+      version: 0.6.6
+      date_release: '2026-12-31'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.2'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: true
+        platform_index: 0
+      filename:
+      extensions:
+      - json
+    - !ruby/object:Analogue::Data::DataSlot
+      name: OS Binary
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: OS Config
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Application
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - elf
+    - !ruby/object:Analogue::Data::DataSlot
+      name: CD image
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - iso
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 1
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 2
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Language
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - txt
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Unused 3
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - ini
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Saves
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+  info: "Road Rash for Analogue Pocket\r\nNo game data included. Not affiliated with
+    or\r\nendorsed by the rights holders.\r\n\r\nYou need an ISO image of your own
+    Windows CD\r\n(Electronic Arts, 1996) on the SD card as\r\n  Assets/roadrash/common/roadrash.iso\r\n\r\nRace
+    controls\r\n  D-pad    steer, accelerate, brake\r\n  R / L    accelerate / brake\r\n
+    \ A / B    kick / nitro\r\n  X / Y    punch / backhand\r\n  Select   get off the
+    bike\r\n  Start    quit the race (press twice)\r\nMenus: A or Select enters, B
+    or Start goes back.\r\n\r\nSaving: Big Game Mode, Restroom,\r\n\"Save Game As...\".
+    Six slots.\r\nCheats, FPS counter: Core Settings in the\r\nPocket menu.\r\n\r\nLicense:
+    GPL-3.0-or-later, (C) 2026 laserrapt0r\r\ngithub.com/laserrapt0r/openfpga-roadrash\r\nBased
+    on openfpgaOS by ThinkElastic. The FPGA\r\nbuild has a part for non-commercial
+    use only.\r\nMade with AI: written by Claude (Anthropic).\r\nDetails: ROADRASH_INSTALL.txt,
+    LICENSE.txt\r\n"
+  requires_license: false
 funding:
