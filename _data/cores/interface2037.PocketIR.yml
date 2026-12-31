@@ -86,4 +86,5 @@ releases:
     Turns the Analogue Pocket's infrared LED into a universal TV/AV remote.
     Based on the openFPGA core template (https://github.com/open-fpga/core-template).
   requires_license: false
-funding:
+funding: !ruby/object:GitHub::Funding
+  buy_me_a_coffee: https://buymeacoffee.com/interface2037
