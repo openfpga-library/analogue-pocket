@@ -605,6 +605,7 @@
     - SeibuSPI/SeibuSPI_Pocket.zip
     - KanekoPandora/KanekoPandora_Pocket.zip
     - BallySente/BallySente_Pocket.zip
+    - TaitoZ/TaitoZ_Pocket.zip
 - repository: florianalber/gba-plus
   assets:
     - florianalber\.GBAPlus_.*\.zip$
