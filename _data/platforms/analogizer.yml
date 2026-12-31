@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Analogizer
+name: Analogizer
+manufacturer: RndMnkIII
+year: 2024
