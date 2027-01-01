@@ -689,3 +689,6 @@
 - repository: syltendo/openfpga-toaplan-v1
 - repository: rndmnkiii/quake2-analogizer-ps2lite
 - repository: rndmnkiii/openfpga-c64
+- repository: alfatreze/dethrace-rewired
+  assets:
+    - ^alfatreze\.DethraceRewired_.*\.zip$
