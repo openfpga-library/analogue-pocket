@@ -1,0 +1,95 @@
+--- !ruby/object:Inventory::Core
+id: alfatreze.DethraceRewired
+repository: !ruby/object:GitHub::Repository
+  name: dethrace-rewired
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: alfatreze
+  html_url: https://github.com/alfatreze/dethrace-rewired
+releases:
+- !ruby/object:Inventory::Release
+  date: 2027-01-01 21:48:40.000000000 Z
+  download_url: https://github.com/alfatreze/dethrace-rewired/releases/download/v0.9.4/alfatreze.DethraceRewired_0.9.4_2027-01-01.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - dethrace_clash
+      shortname: DethraceRewired
+      description: 'Dethrace Rewired: your own copy of Carmageddon on the Pocket'
+      author: alfatreze
+      url: https://github.com/alfatreze/dethrace-rewired
+      version: 0.9.4
+      date_release: '2027-01-01'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '2.2'
+      sleep_supported: false
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game program
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: clashg2.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game data
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: carma.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Music
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: clashm.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Saved games
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: clashg2.sav
+      extensions:
+      - sav
+  updaters: !ruby/object:Analogue::Updaters
+    previous:
+    - !ruby/object:Analogue::Updaters::Previous
+      shortname: ClashG2
+      author: Dethrace
+      platform_id: dethrace_clash
+    declare_ai:
+    - Claude Code
+  info: |
+    Carmageddon (1997), played by the Dethrace engine on a chip made for it.
+
+    You need your own copy of the PC game. Nothing of it is in this download.
+
+    Before the first start, make carma.bin and clashm.bin from your copy:
+    * dethrace.tau-six2eight.com, in the browser of a computer
+    * or the Dethrace Rewired plugin in Pocket Sync
+
+    Options, MODS has night races, looks, cheats and other handling.
+    The game saves by itself after a race.
+
+    Engine: Dethrace by Dethrace Labs, GPL 3.
+    Source code: github.com/alfatreze/dethrace-rewired
+  requires_license: false
+funding:
