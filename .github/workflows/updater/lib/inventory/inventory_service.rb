@@ -35,7 +35,7 @@ module Inventory
         GitHub::Repository, GitHub::Repository::Owner, GitHub::Funding,
         Analogue::Core, Analogue::Core::Metadata, Analogue::Core::Framework, Analogue::Core::Framework::Dock, Analogue::Core::Framework::Hardware,
         Analogue::Data, Analogue::Data::DataSlot, Analogue::Data::DataSlot::Parameters,
-        Analogue::Updaters, Analogue::Updaters::License
+        Analogue::Updaters, Analogue::Updaters::License, Analogue::Updaters::Previous
       ]
 
       @cores_cache[core_id] = YAML.safe_load_file(path, permitted_classes: permitted_classes)
