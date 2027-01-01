@@ -789,5 +789,186 @@ releases:
 
     '
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2027-01-01 21:26:28.000000000 Z
+  download_url: https://github.com/florianalber/gbc-plus/releases/download/v1.6.0/florianalber.GBPlus_1.6.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gb
+      - cheats
+      shortname: GBPlus
+      description: Game Boy
+      author: florianalber
+      url: https://github.com/florianalber/gbc-plus
+      version: 1.6.0
+      date_release: '2027-01-01'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gb
+      - gbc
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: SGB Border
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sgb
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Palette
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gbp
+    - !ruby/object:Analogue::Data::DataSlot
+      name: DMG BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gb_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: SGB BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: sgb_boot.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge Save Backup
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge Memory
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sta
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cheats
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cht
+      - txt
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cheat Manager
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - cht
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Play Time
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - time
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Macro
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: macro.bin
+      extensions:
+      - bin
+  updaters:
+  info: |
+    GB Plus
+
+    Game Boy core for Analogue Pocket. Fork of budude2's openfpga-GBC,
+    the port of the MiSTer Gameboy core by the MiSTer community. Open
+    boot ROMs built in (SameBoy, MIT), no BIOS needed.
+
+    Buttons: hold X to rewind, Y is fast forward, L + R loads the last
+    Memory of a cartridge, Select + X plays the macro file.
+
+    Settings:
+    * Load Last Memory: brings back the newest Memory of a cartridge
+    * Fast Forward Mode: fast forward while Y is held, or Y switches it
+    * Fast Forward Speed: speed on Y, 0.5x is slow motion
+    * Picture Brightness: darker than the lowest step of the Pocket
+    * Fill Screen: stretches the picture over the whole TV in the Dock
+    * Show Time: clock or play time in the top left corner
+    * Enable SGB: Super Game Boy colors and borders, restarts the game
+    * Enable Border: the Super Game Boy border around the picture
+    * Custom Palette: the four colors of a palette file
+    * Margin: a smaller picture with a frame around it
+    * Autofire: a held A or B is pressed again and again
+    * Cheats: switches the codes of a cheat file on or off
+    * Cartridge Mode: Direct is for repro cartridges that save to flash
+    * Protect Cartridge Save: never writes to the save of a cartridge,
+      so the game cannot save while it is on
+
+    Also: cartridges from the slot with a copy of their save on the SD
+    card, link cable, rumble, save states, sleep.
+
+    Source and issue tracker:
+    https://github.com/florianalber/gbc-plus
+  requires_license: false
 funding: !ruby/object:GitHub::Funding
   ko_fi: https://ko-fi.com/budude2
