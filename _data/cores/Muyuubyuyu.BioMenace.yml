@@ -1,0 +1,261 @@
+--- !ruby/object:Inventory::Core
+id: Muyuubyuyu.BioMenace
+repository: !ruby/object:GitHub::Repository
+  name: openfpga-biomenace
+  owner: !ruby/object:GitHub::Repository::Owner
+    login: NuffnungToolz
+  html_url: https://github.com/NuffnungToolz/openfpga-biomenace
+releases:
+- !ruby/object:Inventory::Release
+  date: 2027-01-02 11:20:54.000000000 Z
+  download_url: https://github.com/NuffnungToolz/openfpga-biomenace/releases/download/v0.2.0/Muyuubyuyu.BioMenace_0.2.0.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - biomenace
+      shortname: BioMenace
+      description: Bio Menace, all three episodes, 1993, Apogee Software
+      author: Muyuubyuyu
+      url: https://github.com/NuffnungToolz/openfpga-biomenace
+      version: 0.2.0
+      date_release: '2027-01-02'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: PCXT BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - rom
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: EC00 BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Floppy A
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+      - ima
+      - dsk
+      - vfd
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Floppy B
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+      - ima
+      - dsk
+      - vfd
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: biomenace.vhd
+      extensions:
+      - vhd
+      - img
+    - !ruby/object:Analogue::Data::DataSlot
+      name: IDE 0-1
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vhd
+      - img
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Settings
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: settings.dat
+      extensions:
+      - dat
+  updaters:
+  info:
+  requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2027-01-02 15:25:04.000000000 Z
+  download_url: https://github.com/NuffnungToolz/openfpga-biomenace/releases/download/v0.3.0/Muyuubyuyu.BioMenace_0.3.0_2027-01-02.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - biomenace
+      shortname: BioMenace
+      description: Bio Menace, all three episodes, 1993, Apogee Software
+      author: Muyuubyuyu
+      url: https://github.com/NuffnungToolz/openfpga-biomenace
+      version: 0.3.0
+      date_release: '2027-01-02'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: PCXT BIOS
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: boot.bin
+      extensions:
+      - rom
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: EC00 BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Floppy A
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+      - ima
+      - dsk
+      - vfd
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Floppy B
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - img
+      - ima
+      - dsk
+      - vfd
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Game
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: biomenace.vhd
+      extensions:
+      - vhd
+      - img
+    - !ruby/object:Analogue::Data::DataSlot
+      name: IDE 0-1
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - vhd
+      - img
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Settings
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: settings.dat
+      extensions:
+      - dat
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Original games
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: bmfreew.zip
+      extensions:
+      - zip
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Setup
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: setup.bin
+      extensions:
+      - bin
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai:
+    - Claude
+  info: |
+    Bio Menace (Apogee, 1993) with all
+    three episodes, played like a console
+    game.
+
+    The first start sets up the games and
+    takes about a minute. Your saved games
+    are in the file
+    Assets/biomenace/common/biomenace.vhd
+
+    Start: game menu, save and load
+    Select: menu of the core
+
+    (c) 1993, 2005 Apogee Software, Ltd.
+    Released as freeware in 2005.
+
+    github.com/NuffnungToolz/
+    openfpga-biomenace
+  requires_license: false
+funding:
