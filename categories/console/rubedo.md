@@ -1,6 +1,6 @@
 ---
 layout: platform
 title: "Rubedo"
-categories: ["Analogue Pocket", "Categories", "Homebrew"]
+categories: ["Analogue Pocket", "Categories", "Console"]
 platform: "rubedo"
 ---
