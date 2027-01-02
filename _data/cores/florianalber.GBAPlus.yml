@@ -683,4 +683,131 @@ releases:
     Third-party components retain their original licenses and notices. See LICENSE
     and NOTICE in the source repository.
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2027-01-01 22:38:29.000000000 Z
+  download_url: https://github.com/florianalber/gba-plus/releases/download/v0.6.1/florianalber.GBAPlus_0.6.1.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - gba
+      shortname: GBAPlus
+      description: 'GBA Plus: K3V GBA fork with rewind and 2x fast forward'
+      author: florianalber
+      url: https://github.com/florianalber/gba-plus
+      version: 0.6.1
+      date_release: '2027-01-01'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.2'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: true
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - gba
+    - !ruby/object:Analogue::Data::DataSlot
+      name: BIOS
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename: gba_bios.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+      - srm
+    - !ruby/object:Analogue::Data::DataSlot
+      name: RTC
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rtc
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Macro
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename: macro.bin
+      extensions:
+      - bin
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Cartridge Save Backup
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Play Time
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - time
+  updaters:
+  info: |
+    GBA Plus
+
+    Open-source Game Boy Advance FPGA core for Analogue Pocket.
+    Fork of K3V GBA (https://github.com/K3v-68/k3v-gba).
+
+    Buttons: hold X to rewind (about 15 seconds), Y is fast forward,
+    Select + X starts or stops a macro.
+
+    Settings:
+    * Fast Forward Mode: fast forward while Y is held, or Y switches it
+    * Fast Forward Speed: speed on Y, 0.5x is slow motion
+    * Reduce Slowdown: a faster CPU for games that stutter
+    * Picture Brightness: darker than the lowest step of the Pocket
+    * Fill Screen: stretches the picture over the whole screen or TV
+    * Show Time: clock or play time in the top left corner
+    * Boktai Sunlight: light on the solar sensor of the Boktai games
+    * Protect Cartridge Save: never writes to the save chip of a
+      cartridge, so the game cannot save while it is on
+
+    Also: GBA cartridges from the slot with a copy of their save on the SD
+    card, link cable for two players, gyro and tilt games on buttons, rumble
+    through a DS Rumble Pak, automatic RTC, save states, sleep.
+
+    Not supported: link cable for more than two players, GameCube link and
+    wireless adapter, fast-forward and slow-motion audio, button turbo.
+
+    Source and issue tracker:
+    https://github.com/florianalber/gba-plus
+
+    See LICENSE and NOTICE in the source repository for third-party code.
+  requires_license: false
 funding:

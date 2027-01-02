@@ -133,4 +133,5 @@ releases:
   updaters:
   info:
   requires_license: false
-funding:
+funding: !ruby/object:GitHub::Funding
+  ko_fi: https://ko-fi.com/bitbirdgames
