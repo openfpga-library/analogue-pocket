@@ -692,3 +692,4 @@
 - repository: alfatreze/dethrace-rewired
   assets:
     - ^alfatreze\.DethraceRewired_.*\.zip$
+- repository: nathan-tagg/rubedo
