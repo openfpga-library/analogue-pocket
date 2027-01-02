@@ -1,0 +1,5 @@
+--- !ruby/object:Analogue::Platform
+category: Homebrew
+name: Rubedo
+manufacturer: Homebrew
+year: 2026
