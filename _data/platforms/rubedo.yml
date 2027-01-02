@@ -1,5 +1,5 @@
 --- !ruby/object:Analogue::Platform
-category: Homebrew
+category: Console
 name: Rubedo
-manufacturer: Homebrew
+manufacturer: Nathan Tagg
 year: 2026

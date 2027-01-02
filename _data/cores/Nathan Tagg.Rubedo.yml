@@ -108,4 +108,91 @@ releases:
   updaters:
   info:
   requires_license: false
+- !ruby/object:Inventory::Release
+  date: 2027-01-02 08:07:40.000000000 Z
+  download_url: https://github.com/nathan-tagg/rubedo/releases/download/v0.2.29/Rubedo-0.2.29-Analogue-Pocket.zip
+  core: !ruby/object:Analogue::Core
+    metadata: !ruby/object:Analogue::Core::Metadata
+      platform_ids:
+      - rubedo
+      shortname: Rubedo
+      description: An original game console with its own 3D hardware.
+      author: Nathan Tagg
+      url: https://github.com/nathan-tagg/rubedo
+      version: 0.2.29
+      date_release: '2026-12-31'
+    framework: !ruby/object:Analogue::Core::Framework
+      version_required: '1.1'
+      sleep_supported: true
+      dock: !ruby/object:Analogue::Core::Framework::Dock
+        supported: true
+        analog_output: false
+      hardware: !ruby/object:Analogue::Core::Framework::Hardware
+        link_port: false
+  data: !ruby/object:Analogue::Data
+    data_slots:
+    - !ruby/object:Analogue::Data::DataSlot
+      name: ROM
+      required: true
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - rom
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Save
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: true
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - sav
+    - !ruby/object:Analogue::Data::DataSlot
+      name: Data
+      required: false
+      parameters: !ruby/object:Analogue::Data::DataSlot::Parameters
+        core_specific_file: false
+        instance_json: false
+        platform_index: 0
+      filename:
+      extensions:
+      - dat
+  updaters: !ruby/object:Analogue::Updaters
+    previous: []
+    declare_ai: []
+  info: |
+    Run the Rubedo Builder plugin to build roms
+    for the following games:
+
+    Banjo-Kazooie (U) (V1.0).z64
+    BattleTanx - Global Assault (U).z64
+    Body Harvest (U).z64
+    Conker's Bad Fur Day (U).z64
+    Diddy Kong Racing (U) (M2) (V1.1).z64
+    Doom 64 (U) (V1.1).z64
+    Dr. Mario 64 (U).z64
+    F-ZERO X (U).z64
+    GoldenEye 007 (U).z64
+    Harvest Moon 64 (U).z64
+    Legend of Zelda, The - Majora's Mask (U).z64
+    Legend of Zelda, The - Ocarina of Time (USA).n64
+    Mario Golf (U).z64
+    Mario Kart 64 (U).z64
+    Mischief Makers (U).z64
+    Paper Mario (U).z64
+    Perfect Dark (U) (V1.1).z64
+    Pokemon Snap (U).z64
+    Snowboard Kids (U).z64
+    Snowboard Kids 2 (U).z64
+    Star Fox 64 (U) (V1.1).z64
+    Super Mario 64 (U).z64
+    Super Smash Bros. (U).z64
+    Half-Life, Star Wars Episode I Racer: Steam folder
+    Myst: MYST.cue and MYST.bin (1993 CD)
+    Bugdom, Cro-Mag Rally, Nanosaur: no file
+  requires_license: false
 funding:
