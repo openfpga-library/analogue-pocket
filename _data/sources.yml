@@ -693,3 +693,6 @@
   assets:
     - ^alfatreze\.DethraceRewired_.*\.zip$
 - repository: nathan-tagg/rubedo
+- repository: nuffnungtoolz/openfpga-biomenace
+  assets:
+    - Muyuubyuyu\.BioMenace_
